@@ -1,0 +1,340 @@
+{
+  "subject": "stats nba scorers",
+  "counts": {
+    "pass": 66,
+    "warn": 0,
+    "block": 0
+  },
+  "checks": [
+    {
+      "status": "pass",
+      "check": "ORL@WSH 2026-11-28: home score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@WSH 2026-11-28: away score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@WSH 2026-11-28: has a winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "BKN@CHA 2026-11-28: home score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "BKN@CHA 2026-11-28: away score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "BKN@CHA 2026-11-28: has a winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "IND@CHI 2026-11-28: home score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "IND@CHI 2026-11-28: away score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "IND@CHI 2026-11-28: has a winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "OKC@MIL 2026-11-28: home score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "OKC@MIL 2026-11-28: away score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "OKC@MIL 2026-11-28: has a winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHI@HOU 2026-11-28: home score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHI@HOU 2026-11-28: away score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHI@HOU 2026-11-28: has a winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@WSH 2026-11-28: box score for both teams",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@WSH 2026-11-28: ORL box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@WSH 2026-11-28: ORL player points add up to 116",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@WSH 2026-11-28: ORL top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@WSH 2026-11-28: WSH box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@WSH 2026-11-28: WSH player points add up to 91",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@WSH 2026-11-28: WSH top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "BKN@CHA 2026-11-28: box score for both teams",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "BKN@CHA 2026-11-28: BKN box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "BKN@CHA 2026-11-28: BKN player points add up to 118",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "BKN@CHA 2026-11-28: BKN top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "BKN@CHA 2026-11-28: CHA box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "BKN@CHA 2026-11-28: CHA player points add up to 116",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "BKN@CHA 2026-11-28: CHA top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "IND@CHI 2026-11-28: box score for both teams",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "IND@CHI 2026-11-28: IND box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "IND@CHI 2026-11-28: IND player points add up to 107",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "IND@CHI 2026-11-28: IND top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "IND@CHI 2026-11-28: CHI box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "IND@CHI 2026-11-28: CHI player points add up to 108",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "IND@CHI 2026-11-28: CHI top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "OKC@MIL 2026-11-28: box score for both teams",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "OKC@MIL 2026-11-28: OKC box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "OKC@MIL 2026-11-28: OKC player points add up to 111",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "OKC@MIL 2026-11-28: OKC top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "OKC@MIL 2026-11-28: MIL box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "OKC@MIL 2026-11-28: MIL player points add up to 119",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "OKC@MIL 2026-11-28: MIL top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHI@HOU 2026-11-28: box score for both teams",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHI@HOU 2026-11-28: PHI box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHI@HOU 2026-11-28: PHI player points add up to 93",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHI@HOU 2026-11-28: PHI top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHI@HOU 2026-11-28: HOU box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHI@HOU 2026-11-28: HOU player points add up to 131",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHI@HOU 2026-11-28: HOU top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "box scores loaded for every final",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers.mp4: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers.mp4: file size",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers.mp4: duration",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers.mp4: 1080x1920",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers.mp4: has audio",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers.mp4: H.264 video",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers_cover.jpg: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers_cover.jpg: dimensions",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers_cover.jpg: not empty",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers_cover.jpg: has visible content",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: hashtag limit",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags or fewer",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    }
+  ]
+}

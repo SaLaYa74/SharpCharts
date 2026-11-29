@@ -1443,5 +1443,10 @@
     "at": "2026-11-28T07:00-08:00",
     "detail": "ucl-giants-2027-md5 already posted",
     "status": "skipped"
+  },
+  "2026-11-29:archive_am": {
+    "at": "2026-11-29T06:00-08:00",
+    "detail": "8 snapshot files",
+    "status": "done"
   }
 }

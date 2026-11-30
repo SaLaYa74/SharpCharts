@@ -212,3 +212,15 @@ scatter (Fri Nov 20) 4,741 views, 16 shares (previous ~231).
 margins must cancel road margins exactly; neutral-site games count for records only. `light.scatter` gained `flip_y`.
 
 **Watch:** two runs (Nov 24, Dec 1). Both under ~500 views → retire it. Beats the Friday scatter → keep both.
+
+## 2026-11-29: weekly review (owner: "Apply all")
+
+**Numbers (7 days):** followers 18 → 28. Scatters carried the week: CFP yards 32.3K, NBA home/road 15.8K (new),
+NFL scatter 8.6K (381 the week before), NBA scatter 7.4K with 66 shares. Single-game cards flopped over the holiday:
+Thanksgiving board 1,466, USC-UCLA 737 / 247, Packers-Rams 242, McCarthy joke 151 (2.4 s watch). Rodgers waivers 4,770.
+
+**Changed (1837c52):** `st_homeroad` (NFL home vs road, Saturdays 10:00 from Dec 5); `cfp_day` replaces cfp_game1-4
+(one scatter of every team still alive per playoff game day, title game falls back to the head-to-head card; tested
+by replaying the 2025 first round); `ucl_giants` retired (41 views). Owner style rule: less text on cards.
+
+**Watch:** st_homeroad vs st_scatter; Selection Sunday Dec 6 (sel_field is the anchor).

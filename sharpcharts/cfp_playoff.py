@@ -420,6 +420,55 @@ def cfp_gameday(out_dir, idx=0, today=None):
         tally_bg=RED if wb > wa else INK), cap, rep, hold=6.0)
 
 
-X.BUILDERS.update({"sel_field": sel_field, "sel_snub": sel_snub, "sel_bracket": sel_bracket})
+def cfp_day(out_dir, today=None):
+    """Nov 29 roundtable (owner: "Apply all"): ONE post per playoff game day instead of a head-to-head card per game
+    (single-game cards got 240-740 views over Thanksgiving week; the everyone-on-one-chart scatters got 8-32K).
+    Every team still alive on the total offense vs total defense scatter, today's games in the caption. With fewer
+    than 4 teams left (the title game) it falls back to the head-to-head card."""
+    today = today or _today()
+    y = _season(today)
+    games = sorted((e for e in cfp_games(today) if _known(e)), key=lambda e: e["date"])
+    if not games:
+        raise NoContent("No playoff game today.")
+    if all(e["competitions"][0]["status"]["type"].get("state") != "pre" for e in games):
+        raise NoContent("Today's playoff games have all started.")
+    key = f"cfp-day-{today:%Y-%m-%d}"
+    already_posted(key)
+    F = saved_field(y)
+    if not F:
+        raise DataError("No saved Selection Sunday field (media/*_sel_*/field.json).")
+    out = set()                                   # losers of every finished playoff game so far
+    for d in _days(date(y, 12, 10), today):
+        for e in cfp_games(d):
+            st = e["competitions"][0]["status"]["type"]
+            if st.get("completed"):
+                out |= {c["team"]["id"] for c in _sides(e) if not c.get("winner")}
+    alive = [i for i in F["field"] if i not in out]
+    if len(alive) < 4:
+        return cfp_gameday(out_dir, 0, today)
+    rep = C.Report(f"cfp day {today}")
+    today_ids = {c["team"]["id"] for e in games for c in _sides(e)}
+    rep.require(today_ids <= set(alive), "playoff: today's teams are all still alive", f"{today_ids - set(alive)}")
+    seeds = F.get("seeds") or {}
+    rows = [{"id": i, "name": F["names"][i], "rank": seeds.get(i, k + 1)} for k, i in enumerate(alive)]
+    label = (lambda r: f"{r['rank']}-seed {r['name']}") if seeds else (lambda r: r["name"])
+    rnd = _round(games[0])
+    post = X.top25_yards_scatter(out_dir, rows, date.fromisoformat(F["released"]),
+                                 f"College Football Playoff, {len(alive)} teams still alive", rep,
+                                 group=f"{len(alive)} teams still alive", key=key, reel_name="cfp_day", label=label,
+                                 tags_extra=" #cfbplayoff", sizes=(len(alive),))
+    sd = lambda i: f"({seeds[i]}) " if i in seeds else ""
+    lines = []
+    for e in games:
+        kick = datetime.fromisoformat(e["date"].replace("Z", "+00:00")).astimezone(ET)
+        a, b = sorted((c["team"]["id"] for c in _sides(e)), key=lambda i: seeds.get(i, 99))
+        lines.append(f"🏈 {sd(a)}{F['names'][a]} vs {sd(b)}{F['names'][b]}, {kick:%-I:%M %p} ET".replace(":00 ", " "))
+    post.caption = (f"Playoff {rnd} day. Today:\n" + "\n".join(lines) + "\n\nWhere does every team still alive "
+                    "stand? 👇\n\n" + post.caption)
+    C.caption(post.checks, post.caption)
+    return post
+
+
+X.BUILDERS.update({"sel_field": sel_field, "sel_snub": sel_snub, "sel_bracket": sel_bracket, "cfp_day": cfp_day})
 for _k in range(4):
     X.BUILDERS[f"cfp_game{_k + 1}"] = (lambda k: lambda out_dir: cfp_gameday(out_dir, k))(_k)

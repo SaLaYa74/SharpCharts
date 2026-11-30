@@ -362,7 +362,7 @@ def _rank_check(rep, table, label, better):
 
 
 def top25_yards_scatter(out_dir, rows, released, poll_label, rep, group="Top 25", key=None, reel_name="cfp_yards",
-                        label=None, tags_extra=""):
+                        label=None, tags_extra="", sizes=(12, 25)):
     """group/key/reel_name/label let Selection Sunday reuse this for the 12-team field (rows carry the seed as 'rank')."""
     QUADS = ("ELITE AT BOTH", "DEFENSE FIRST", "ALL OFFENSE", "NEITHER")
     off, dfn = _ncaa_yards(21), _ncaa_yards(22)
@@ -392,7 +392,7 @@ def top25_yards_scatter(out_dir, rows, released, poll_label, rep, group="Top 25"
                       "oypg": o["ypg"], "dypg": d["ypg"], "color": color}
         last = max(last or when, when)
         time.sleep(0.3)
-    rep.require(len(t) == len(rows) and len(t) in (12, 25), f"cfp yards scatter: all {len(rows)} teams plotted",
+    rep.require(len(t) == len(rows) and len(t) in sizes, f"cfp yards scatter: all {len(rows)} teams plotted",
                 f"{len(t)} of {len(rows)}")
     if not rep.ok:
         raise DataError("CFP yards scatter: ESPN and NCAA.com disagree; see checks.")

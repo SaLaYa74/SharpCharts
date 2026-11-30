@@ -479,5 +479,61 @@ def nba_homeroad(out_dir):
         (0, 0), HR_QUADS, p=p, hl_color=color, flip_y=False), cap, rep, hold=5.0)
 
 
-BUILDERS_CTX = {"st_scatter": nfl_scatter, "st_offense": nfl_offense, "st_margin": nfl_dominant, "st_board": nfl_board, "st_fantasy": nfl_fantasy_week}
+def nfl_homeroad(ctx, out_dir, sizes=None):
+    """Nov 29 roundtable (owner: "Apply all"): the NFL version of the NBA home/road chart (15,832 views, Nov 24).
+    Every team's average point margin at home (x) vs on the road (y). Verified nflverse finals (each score checked
+    against ESPN); neutral-site games (London, Germany, etc.) count for the record only. Same split check as the NBA:
+    league-wide home margins must cancel road margins exactly."""
+    from .logos import logo_uri
+    rep = C.Report("stats nfl homeroad").extend(ctx.report)
+    t = nfl_teams(ctx, rep)                                    # records must match the season records
+    s = {a: {"h": [], "r": []} for a in t}
+    games = [g for g in ctx.finals if g.get("location") != "Neutral"]
+    for g in games:
+        m = g["home_score"] - g["away_score"]
+        s[g["home_team"]]["h"].append(m)
+        s[g["away_team"]]["r"].append(-m)
+    if min(min(len(r["h"]), len(r["r"])) for r in s.values()) < 3:
+        raise NoContent("Too early: some NFL teams have fewer than 3 home or 3 road games.")
+    rep.require(sum(len(r["h"]) for r in s.values()) == sum(len(r["r"]) for r in s.values()) == len(games),
+                "nfl: one home and one road team per game", "home/road game counts differ")
+    rep.require(sum(sum(r["h"]) for r in s.values()) == -sum(sum(r["r"]) for r in s.values()),
+                "nfl: league-wide home margins cancel road margins", "a game's margin is counted wrong")
+    for a, r in s.items():
+        r["hm"], r["rm"] = sum(r["h"]) / len(r["h"]), sum(r["r"]) / len(r["r"])
+        rep.require(-45 <= r["hm"] <= 45 and -45 <= r["rm"] <= 45, f"nfl: {a} margins plausible",
+                    f"{r['hm']:+.1f} home, {r['rm']:+.1f} road")
+    if not rep.ok:
+        raise DataError("NFL home/road checks failed: " + "; ".join(i["detail"] for i in rep.blocked)[:300])
+    nm = lambda a: D.TEAMS[a][0]
+    q = lambda hp, rp: sorted((a for a, r in s.items() if (r["hm"] > 0) == hp and (r["rm"] > 0) == rp),
+                              key=lambda a: -(s[a]["hm"] - s[a]["rm"]))
+    both, home, road, bad = q(True, True), q(True, False), q(False, True), q(False, False)
+    gap = max(s, key=lambda a: (s[a]["hm"] - s[a]["rm"], a))
+    wk = ctx.thru_week
+    if len(home) >= 3:
+        title, hl, color = "{hl} Teams Are Only Good at Home", str(len(home)), RED
+        intro = f"{len(home)} NFL teams outscore opponents at home, then get outscored on the road 🏠✈️\n\n"
+    else:
+        title, hl, color = "{hl} Teams Are Good Home AND Away", str(len(both)), GREEN
+        intro = f"Only {len(both)} NFL teams outscore opponents both at home AND on the road 🏠✈️\n\n"
+    lst = lambda xs: ", ".join(nm(a) for a in xs)
+    cap = (intro
+           + (f"🟢 Good home AND away: {lst(both)}\n" if both else "")
+           + (f"🏠 Only good at home: {lst(home)}\n" if home else "")
+           + (f"✈️ Better on the road: {lst(road)}\n" if road else "")
+           + (f"🔴 Outscored everywhere: {lst(bad)}\n" if bad else "")
+           + f"\nBiggest home-field edge: {nm(gap)}, {s[gap]['hm']:+.1f} a game at home vs {s[gap]['rm']:+.1f} on the road."
+           f"\n\nHome-field heroes or road frauds? Where's your team? 👇"
+           f"\n\n📤 Send this to the fan who only brags after home wins."
+           f"\n\nAverage point margin per game at home and on the road, thru Week {wk} (neutral-site games left out)."
+           f"\n{NFL_DATA}\n{NFL_TAGS} #homefield")
+    pts = [{"x": r["hm"], "y": r["rm"], "abbr": a, "logo": logo_uri(a), "color": D.TEAMS[a][1]} for a, r in s.items()]
+    return _post(out_dir, f"{ctx.season}-wk{wk:02d}-st-homeroad", "st_homeroad", lambda p: L.scatter(
+        title, hl, f"Average point margin at home vs on the road · thru Week {wk}", pts,
+        "Point margin per game at HOME →", "Point margin per game on the ROAD →", "nflverse · scores verified vs ESPN",
+        (0, 0), HR_QUADS, p=p, hl_color=color, flip_y=False), cap, rep, hold=5.0)
+
+
+BUILDERS_CTX = {"st_scatter": nfl_scatter, "st_homeroad": nfl_homeroad, "st_offense": nfl_offense, "st_margin": nfl_dominant, "st_board": nfl_board, "st_fantasy": nfl_fantasy_week}
 BUILDERS = {"nba_scatter": nba_scatter, "nba_homeroad": nba_homeroad, "nba_scorers": nba_scorers, "nba_offense": nba_offense, "nba_margin": nba_dominant, "nba_board": nba_board}

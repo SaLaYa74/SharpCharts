@@ -40,6 +40,9 @@ JOBS = [
     # (fantasy usage, margins, offense bars, Find Your Team boards: ~60-140 reach, no shares) retired.
     Job("nba_scorers", "nba_scorers", EVERY_DAY, "09:30", live=True, start="2026-11-01", note="Reel: last night's top NBA scorers"),
     Job("st_scatter",  "st_scatter",  (WED,), "12:00", live=True, note="Reel: NFL offense vs defense, every team as a logo"),
+    # Nov 29 roundtable: NFL home vs road margin chart, Saturdays (the NBA version got 15.8K views on Nov 24).
+    Job("st_homeroad", "st_homeroad", (SAT,), "10:00", live=True, start="2026-12-05",
+        note="Reel: NFL home vs road point margin, every team as a logo"),
     Job("nba_scatter", "nba_scatter", (FRI,), "15:00", live=True, start="2026-11-07", note="Reel: NBA offense vs defense, every team as a logo"),
     # Jarvis Nov 24 (roundtable, owner: "Apply all"): the NBA scatter broke out (4,741 views, 16 shares, Nov 20), so a
     # second everyone-on-one-chart NBA Reel on Tuesdays: home vs road point margin ("who's only good at home?").
@@ -56,14 +59,10 @@ JOBS = [
         note="Reel: Selection Sunday, first team OUT vs last team IN, head to head"),
     Job("sel_bracket", "sel_bracket", (SUN, MON), "15:00", live=True, start="2026-12-06", big=True,
         note="Reel: Selection Sunday, all four first-round games on paper + upset alerts + byes"),
-    Job("cfp_game1",   "cfp_game1",   EVERY_DAY, "06:00", live=True, start="2026-12-18", big=True,
-        note="Reel: playoff game day, head-to-head card for the day's 1st game (none = skip)"),
-    Job("cfp_game2",   "cfp_game2",   EVERY_DAY, "08:30", live=True, start="2026-12-18", big=True,
-        note="Reel: playoff game day, 2nd game"),
-    Job("cfp_game3",   "cfp_game3",   EVERY_DAY, "11:00", live=True, start="2026-12-18", big=True,
-        note="Reel: playoff game day, 3rd game"),
-    Job("cfp_game4",   "cfp_game4",   EVERY_DAY, "13:30", live=True, start="2026-12-18", big=True,
-        note="Reel: playoff game day, 4th game"),
+    # Nov 29 roundtable (owner: "Apply all"): one chart per playoff game day instead of a card per game (single-game
+    # cards: 240-740 views; everyone-on-one-chart scatters: 8-32K). Title game day falls back to the head-to-head card.
+    Job("cfp_day",     "cfp_day",     EVERY_DAY, "08:00", live=True, start="2026-12-18", big=True,
+        note="Reel: playoff game day, every team still alive on the offense vs defense scatter + today's games"),
     # Nov 25 (owner: "a post about USC versus UCLA and show the odds... with and without Ty Dieffenbach"; "post it at
     # 9am PST thanksgiving day"). One-off, owner approved the preview. The builder refuses within 2 hours of kickoff.
     # Nov 25 (owner: "post about this wednesday night game (rams vs packers)... a post out tmrw morning about the
@@ -91,8 +90,9 @@ JOBS = [
              "ESPN box scores; falls back to points per game if the yards sources disagree)"),
     # Nov 6 (owner: "throw in some soccer... Champions League... the big names only"): the giants' table the morning
     # after each matchday finishes, the superstar scorers race the following Monday. Both idle between matchdays.
-    Job("ucl_giants",  "ucl_giants",  EVERY_DAY, "07:00", live=True, start="2026-11-08",
-        note="Reel: Champions League table, biggest clubs only (ESPN, checked vs UEFA)"),
+    # RETIRED Nov 29 (roundtable, owner: "Apply all"): the Matchday 5 table got 41 views. Builder kept in ucl.py.
+    # Job("ucl_giants",  "ucl_giants",  EVERY_DAY, "07:00", live=True, start="2026-11-08",
+    # note="Reel: Champions League table, biggest clubs only (ESPN, checked vs UEFA)"),
     Job("ucl_scorers", "ucl_scorers", (MON,), "12:00", live=True, start="2026-11-09",
         note="Reel: Champions League goals, stars at the biggest clubs (UEFA, checked vs ESPN)"),
     # ---- Background: multi-sport line archive (never posts)

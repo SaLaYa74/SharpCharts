@@ -1468,5 +1468,10 @@
     "at": "2026-11-30T06:00-08:00",
     "detail": "8 snapshot files",
     "status": "done"
+  },
+  "2026-11-30:nba_scorers": {
+    "at": "2026-11-30T09:30-08:00",
+    "detail": "https://www.instagram.com/reel/DgX8nzjg35z/",
+    "status": "posted"
   }
 }

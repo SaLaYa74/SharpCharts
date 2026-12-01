@@ -85,6 +85,11 @@ JOBS = [
     # Jarvis Nov 16: the CFP Top 25 as an offense-vs-defense logo scatter, Thursdays after each new ranking (the CFP
     # Reel and the NFL scatter are this page's best formats). Every team's points match ESPN vs NCAA.com or it blocks.
     # big=True (Nov 25): Thanksgiving has 4 posts; the page's best format must never be the one the daily cap drops.
+    # Dec 1 (owner: "something similar but for college football", after an NFL "record vs winning teams" chart did 8.3K
+    # likes): every CFP Top 25 team's record vs the rest of the Top 25. Wed after Tuesday's ranking; Mon after the final
+    # (Selection Sunday) ranking. One post per ranking; idles after the season's last ranking.
+    Job("cfp_resume",  "cfp_resume",  (WED, MON), "15:00", live=True, start="2026-12-02", big=True,
+        note="Reel: who's beaten anybody good? CFP Top 25 record vs the rest of the Top 25"),
     Job("cfp_scatter", "cfp_scatter", (THU,), "12:00", live=True, start="2026-11-19", big=True,
         note="Reel: CFP Top 25 national rank in total offense vs total defense, logo scatter (NCAA.com, checked vs "
              "ESPN box scores; falls back to points per game if the yards sources disagree)"),

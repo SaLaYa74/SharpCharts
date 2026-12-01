@@ -98,8 +98,9 @@ JOBS = [
     # RETIRED Nov 29 (roundtable, owner: "Apply all"): the Matchday 5 table got 41 views. Builder kept in ucl.py.
     # Job("ucl_giants",  "ucl_giants",  EVERY_DAY, "07:00", live=True, start="2026-11-08",
     # note="Reel: Champions League table, biggest clubs only (ESPN, checked vs UEFA)"),
-    Job("ucl_scorers", "ucl_scorers", (MON,), "12:00", live=True, start="2026-11-09",
-        note="Reel: Champions League goals, stars at the biggest clubs (UEFA, checked vs ESPN)"),
+    # RETIRED Dec 1 (owner: "apply both"): Matchday 5 scorers got 152 views, 2.5 s watch. Builder kept in ucl.py.
+    # Job("ucl_scorers", "ucl_scorers", (MON,), "12:00", live=True, start="2026-11-09",
+    # note="Reel: Champions League goals, stars at the biggest clubs (UEFA, checked vs ESPN)"),
     # ---- Background: multi-sport line archive (never posts)
     Job("archive_am",   "archive",  EVERY_DAY, "06:00", live=True, note="Save lines + results"),
     Job("archive_pm",   "archive",  EVERY_DAY, "14:00", live=True, note="Save lines closer to game time"),

@@ -224,3 +224,8 @@ Thanksgiving board 1,466, USC-UCLA 737 / 247, Packers-Rams 242, McCarthy joke 15
 by replaying the 2025 first round); `ucl_giants` retired (41 views). Owner style rule: less text on cards.
 
 **Watch:** st_homeroad vs st_scatter; Selection Sunday Dec 6 (sel_field is the anchor).
+
+## 2026-12-01: two quick fixes (owner: "apply both")
+- Follow prompt on every card (yellow pill under the chart): ~100K views/week but followers flat at 28. Measure
+  followers per 1K reach before vs after (first card with it: nba_homeroad, Dec 1).
+- ucl_scorers retired (152 views, 2.5 s watch), like the UCL table before it.

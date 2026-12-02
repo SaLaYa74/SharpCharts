@@ -1509,6 +1509,11 @@
     "detail": "6 snapshot files",
     "status": "done"
   },
+  "2026-12-02:archive_pm": {
+    "at": "2026-12-02T14:00-08:00",
+    "detail": "6 snapshot files",
+    "status": "done"
+  },
   "2026-12-02:nba_scorers": {
     "at": "2026-12-02T09:30-08:00",
     "detail": "https://www.instagram.com/reel/DgdGN3-OK3Y/",

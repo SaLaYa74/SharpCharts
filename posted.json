@@ -1211,6 +1211,16 @@
     "scheduled": "09:30",
     "trial": false
   },
+  "nba-2026-12-01-scorers": {
+    "images": 1,
+    "job": "nba_scorers",
+    "media": "reel",
+    "media_id": "17961466179492786",
+    "permalink": "https://www.instagram.com/reel/DgdGN3-OK3Y/",
+    "posted_at": "2026-12-02T17:32:09+00:00",
+    "scheduled": "09:30",
+    "trial": false
+  },
   "nba-2027-w2644-best": {
     "images": 1,
     "job": "nba_best",

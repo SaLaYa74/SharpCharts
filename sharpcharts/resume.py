@@ -104,7 +104,9 @@ def cfp_resume(out_dir):
     perfect = [r for r in rows if r["w"] and not r["l"]]
     best = rows[0]
     title, hl = "Who's Beaten\n{hl}?", "Anybody Good"
-    sub = f"Record vs the rest of the CFP Top 25 · ranking of {released:%b} {released.day}"
+    # Dec 2 (owner: "make it extra obvious because people miss this sort of thing"): fans read "vs ranked teams" as
+    # ranked WHEN THEY PLAYED (Texas 5-0) instead of ranked NOW (Texas 3-2). Say it on the card and in the caption.
+    sub = f"Record vs teams ranked NOW ({released:%b} {released.day} CFP Top 25), not when they played"
     nm = lambda r: f"No. {r['rank']} {r['name']}"
     wl = lambda r: f"{nm(r)} ({r['w']}-{r['l']})"
     perfect_s = ", ".join(wl(r) for r in perfect) or "nobody"
@@ -116,6 +118,9 @@ def cfp_resume(out_dir):
         f"🏆 Most Top 25 wins: {nm(best)}, {best['w']}-{best['l']}",
         f"🟢 Perfect vs the Top 25: {perfect_s}",
         f"🔴 No wins vs the Top 25: {none_s}",
+        "",
+        "Heads up: this counts teams in THIS WEEK'S Top 25, not teams that were ranked when they played. A win over a "
+        "team that's fallen out doesn't count; a loss to a team that's climbed in does.",
         "",
         "Whose résumé is the real deal, and whose is built on cupcakes? 👇",
         "📤 Send this to the fan who swears their team has a playoff résumé.",

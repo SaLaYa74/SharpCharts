@@ -1529,6 +1529,11 @@
     "detail": "Kickoff has passed.",
     "status": "skipped"
   },
+  "2026-12-02:rodgers_waivers": {
+    "at": "2026-12-02T16:45-08:00",
+    "detail": "news-2026-11-25-rodgers-waivers already posted",
+    "status": "duplicate"
+  },
   "2026-12-02:st_scatter": {
     "at": "2026-12-02T12:00-08:00",
     "detail": "https://www.instagram.com/reel/DgdXVoMB89w/",

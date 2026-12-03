@@ -911,6 +911,16 @@
     "scheduled": "12:00",
     "trial": false
   },
+  "cfp-yards-2026-12-01": {
+    "images": 1,
+    "job": "cfp_scatter",
+    "media": "reel",
+    "media_id": "18149770252585356",
+    "permalink": "https://www.instagram.com/reel/Dgf8Q0NhPj3/",
+    "posted_at": "2026-12-03T20:02:48+00:00",
+    "scheduled": "12:00",
+    "trial": false
+  },
   "nba-2026-10-25-night": {
     "images": 1,
     "job": "nba_night",

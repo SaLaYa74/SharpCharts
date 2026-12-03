@@ -67,21 +67,24 @@ JOBS = [
     # 9am PST thanksgiving day"). One-off, owner approved the preview. The builder refuses within 2 hours of kickoff.
     # Nov 25 (owner: "post about this wednesday night game (rams vs packers)... a post out tmrw morning about the
     # thanksgiving games... take advantage of these holiday games"). Stats only; each refuses after kickoff.
-    Job("rams_packers", "rams_packers", (WED,), "16:15", live=True, start="2026-11-25", big=True,
-        note="Reel: Packers at Rams tale of the tape (Wed night, Netflix)"),
+    # RETIRED Dec 3 (Jarvis check-in): the Nov 25-27 one-offs below had no end date, so they kept waking up every week;
+    # usc_ucla errored on Dec 3 (ESPN drops its matchup predictor after the game). Their games are over and every one
+    # has posted or skipped. Builders kept in sharpcharts/ (rivalry.py etc.).
+    # Job("rams_packers", "rams_packers", (WED,), "16:15", live=True, start="2026-11-25", big=True,
+    #     note="Reel: Packers at Rams tale of the tape (Wed night, Netflix)"),
     # Nov 25 breaking news (owner: "potential suitors for aaron rodgers now that he just got cut... major hot topic";
     # "a funny one about mike mccarthy... over or under 5 meetings"). One-offs; Wednesday tops out at the 5-post max.
-    Job("rodgers_waivers", "rodgers_waivers", (WED,), "16:45", live=True, start="2026-11-25", big=True,
-        note="Reel: Rodgers on waivers, who claims him? (his 2026, teams that need a QB)"),
-    Job("mccarthy_ou", "mccarthy_ou", (WED,), "19:00", live=True, start="2026-11-25", big=True,
-        note="Reel: over/under 5.5 meetings McCarthy slept through (joke poll, all claims attributed)"),
-    Job("thanksgiving", "thanksgiving", (THU,), "07:00", live=True, start="2026-11-26", big=True,
-        note="Reel: all three Thanksgiving games on one board"),
-    Job("usc_ucla",    "usc_ucla",    (THU,), "09:00", live=True, start="2026-11-26", big=True,
-        note="Reel: USC at UCLA, 'UCLA's QB is hurt. Vegas noticed.' (line vs injury news, model vs market, with/without Ty)"),
+    # Job("rodgers_waivers", "rodgers_waivers", (WED,), "16:45", live=True, start="2026-11-25", big=True,
+    #     note="Reel: Rodgers on waivers, who claims him? (his 2026, teams that need a QB)"),
+    # Job("mccarthy_ou", "mccarthy_ou", (WED,), "19:00", live=True, start="2026-11-25", big=True,
+    #     note="Reel: over/under 5.5 meetings McCarthy slept through (joke poll, all claims attributed)"),
+    # Job("thanksgiving", "thanksgiving", (THU,), "07:00", live=True, start="2026-11-26", big=True,
+    #     note="Reel: all three Thanksgiving games on one board"),
+    # Job("usc_ucla",    "usc_ucla",    (THU,), "09:00", live=True, start="2026-11-26", big=True,
+    #     note="Reel: USC at UCLA, 'UCLA's QB is hurt. Vegas noticed.' (line vs injury news, model vs market, with/without Ty)"),
     # Owner: "Maybe another on friday night." Season side by side vs the line; refuses within 2 hours of kickoff.
-    Job("usc_ucla_fri", "usc_ucla_tape", (FRI,), "18:00", live=True, start="2026-11-27", big=True,
-        note="Reel: USC vs UCLA tale of the tape vs the latest line, split-color card"),
+    # Job("usc_ucla_fri", "usc_ucla_tape", (FRI,), "18:00", live=True, start="2026-11-27", big=True,
+    #     note="Reel: USC vs UCLA tale of the tape vs the latest line, split-color card"),
     # Jarvis Nov 16: the CFP Top 25 as an offense-vs-defense logo scatter, Thursdays after each new ranking (the CFP
     # Reel and the NFL scatter are this page's best formats). Every team's points match ESPN vs NCAA.com or it blocks.
     # big=True (Nov 25): Thanksgiving has 4 posts; the page's best format must never be the one the daily cap drops.

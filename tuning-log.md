@@ -229,3 +229,20 @@ by replaying the 2025 first round); `ucl_giants` retired (41 views). Owner style
 - Follow prompt on every card (yellow pill under the chart): ~100K views/week but followers flat at 28. Measure
   followers per 1K reach before vs after (first card with it: nba_homeroad, Dec 1).
 - ucl_scorers retired (152 views, 2.5 s watch), like the UCL table before it.
+
+## 2026-12-03: Thursday check-in (Jarvis)
+
+**Numbers (4 days):** followers 33 (28 on Nov 29, 10 at the Nov 14 reset). NBA home/road (Tue) 31.0K views / 14.3K reach /
+116 shares; cfp_resume, the first "who's beaten anybody good?" (Wed) 26.5K views / 11.8K reach / 21 comments / 15.7 s watch;
+NFL scatter 5.4K; nba_scorers avg 532 views, 4.3 s watch; last UCL scorers 165.
+
+**Fixed:** the Nov 25-27 one-offs (rams_packers, rodgers_waivers, mccarthy_ou, thanksgiving, usc_ucla, usc_ucla_fri) had
+no end date and kept waking up every week. usc_ucla errored today (`KeyError: 'predictor'`: ESPN drops its matchup
+predictor once the game is over). All six are commented out in schedule.py with a dated note; builders kept.
+`autopost.py --list` shows only the live formats.
+
+**Not changed:** formats. Wed and Thu are already at their 3-post max, and the Dec 5 checkpoint is Friday.
+
+**Watch:** today's cfp_scatter (Dec 3) vs Nov 19's 30.5K; Dec 5 checkpoint (followers 10 → 33 so far, recommend keeping
+the page); first st_homeroad Sat Dec 5; Selection Sunday Dec 6. nba_scorers is now the page's weakest daily slot
+(~400 reach): candidate for trimming at the Monday review if the scatters keep carrying the page.

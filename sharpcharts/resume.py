@@ -131,6 +131,9 @@ def cfp_resume(out_dir):
         X.TAGS + " #cfbplayoff",
     ])
     C.caption(rep, cap)
+    from . import teamreply as TR
+    TR.save(out_dir, "cfb", [(r["id"], r["name"], f"No. {r['rank']} {r['name']}: {r['w']}-{r['l']} vs teams in this week's "
+                              f"CFP Top 25 (ranked now, not when they played).") for r in rows], what="record vs the Top 25")
     return _post(out_dir, key, "cfp_resume", lambda p: chart(
         title, hl, sub, rows, "CFP ranking · ESPN schedules", p=p), cap, rep, hold=7.0)
 

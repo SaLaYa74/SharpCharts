@@ -386,6 +386,15 @@ def _scatter(out_dir, key, name, t, team_name, logo, color, league, thru_label, 
         f"Best defense: {team_name(dfn)}, {t[dfn]['papg']:.1f} allowed.\n\n"
         f"{ask}\n\n{share}"
         f"\n\nPoints scored and allowed per game, {thru_label}.\n{data_line}\n{tags}")
+    # Dec 4: comment-your-team replies (sharpcharts/comments.py) answer with exactly what this chart shows.
+    from . import teamreply as TR
+    o_rank = {a: 1 + sum(t[b]["ppg"] > t[a]["ppg"] for b in t) for a in t}
+    d_rank = {a: 1 + sum(t[b]["papg"] < t[a]["papg"] for b in t) for a in t}
+    quad = lambda a: ("good at both" if t[a]["ppg"] > avg and t[a]["papg"] < avg else "defense first" if t[a]["papg"] < avg
+                      else "all offense" if t[a]["ppg"] > avg else "below average at both")
+    TR.save(out_dir, league, [(a, team_name(a), f"{team_name(a)}: {t[a]['ppg']:.1f} points a game ({TR.ordinal(o_rank[a])}) "
+                               f"and {t[a]['papg']:.1f} allowed ({TR.ordinal(d_rank[a])} fewest), {quad(a)} ({thru_label}).")
+                              for a in t], what="points scored vs allowed")
     return _post(out_dir, key, name, lambda p: L.scatter(
         title, str(n), (f"Every team at .500 or better vs the NFL average · {thru_label}" if race else
                         f"Above the {league.upper()} average on offense and defense · {thru_label}"), pts,
@@ -471,6 +480,9 @@ def nba_homeroad(out_dir):
            f"\n\nHome-court heroes or road frauds? Where's your team? 👇"
            f"\n\n📤 Send this to the fan who only brags after home wins."
            f"\n\nAverage point margin per game at home and on the road, {tl}.\n{NBA_DATA}\n{NBA_TAGS} #homecourt")
+    from . import teamreply as TR
+    TR.save(out_dir, "nba", [(a, nm(a), f"{nm(a)}: {r['hm']:+.1f} a game at home, {r['rm']:+.1f} on the road ({'good everywhere' if r['hm'] > 0 and r['rm'] > 0 else 'only good at home' if r['hm'] > 0 else 'better on the road' if r['rm'] > 0 else 'outscored everywhere'}, {tl}).") for a, r in s.items()],
+            what="home vs road margin")
     pts = [{"x": r["hm"], "y": r["rm"], "abbr": a, "logo": logo_uri(a, "nba"),
             "color": N.teams().get(a, {}).get("color", "#3A4A6B")} for a, r in s.items()]
     return _post(out_dir, N._week_key(thru, "homeroad"), "nba_homeroad", lambda p: L.scatter(
@@ -528,6 +540,9 @@ def nfl_homeroad(ctx, out_dir, sizes=None):
            f"\n\n📤 Send this to the fan who only brags after home wins."
            f"\n\nAverage point margin per game at home and on the road, thru Week {wk} (neutral-site games left out)."
            f"\n{NFL_DATA}\n{NFL_TAGS} #homefield")
+    from . import teamreply as TR
+    TR.save(out_dir, "nfl", [(a, nm(a), f"{nm(a)}: {r['hm']:+.1f} a game at home, {r['rm']:+.1f} on the road ({'good everywhere' if r['hm'] > 0 and r['rm'] > 0 else 'only good at home' if r['hm'] > 0 else 'better on the road' if r['rm'] > 0 else 'outscored everywhere'}, thru Week {wk}).") for a, r in s.items()],
+            what="home vs road margin")
     pts = [{"x": r["hm"], "y": r["rm"], "abbr": a, "logo": logo_uri(a), "color": D.TEAMS[a][1]} for a, r in s.items()]
     return _post(out_dir, f"{ctx.season}-wk{wk:02d}-st-homeroad", "st_homeroad", lambda p: L.scatter(
         title, hl, f"Average point margin at home vs on the road · thru Week {wk}", pts,

@@ -428,6 +428,10 @@ def top25_yards_scatter(out_dir, rows, released, poll_label, rep, group="Top 25"
         f"\n{TAGS}{tags_extra}")
     C.caption(rep, cap)
     key = key or f"cfp-yards-{released:%Y-%m-%d}"
+    from . import teamreply as TR
+    lab = lambda i: label(t[i]) if label else f"No. {t[i]['rank']} {t[i]['name']}"
+    TR.save(out_dir, "cfb", [(i, t[i]["name"], f"{lab(i)}: {th(t[i]['orank'])} in total offense, {th(t[i]['drank'])} in "
+                              f"total defense (of {nfbs} FBS teams).") for i in t], what="total offense and defense ranks")
     lim = ELITE_RANK + 0.5
     of = "the Top 25" if group == "Top 25" else f"the {len(t)}"
     return _post(out_dir, key, reel_name, lambda p: L.scatter(

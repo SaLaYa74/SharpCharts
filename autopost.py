@@ -249,6 +249,22 @@ def has_builder(name):
                                                         ST.BUILDERS_CTX, V2.BUILDERS, R.BUILDERS, P.BUILDERS))
 
 
+def reply_to_comments(in_ci, live_allowed):
+    """Dec 4: reply to "comment your team" comments on recent charts (live CI runs only, every run). Never fails the
+    run. Returns replies sent."""
+    if not (in_ci and live_allowed):
+        return 0
+    try:
+        from sharpcharts import comments as M
+        n = M.run(load(POSTED), log=print)
+        if n:
+            summary(f"💬 Replied to {n} team comment{'s' * (n > 1)}")
+        return n
+    except Exception as e:
+        print(f"  ! comment replies skipped: {type(e).__name__}: {e}")
+        return 0
+
+
 def due_jobs(now, runs):
     out = []
     for job in JOBS:
@@ -314,6 +330,8 @@ def main():
         todo = [(job, True)]
     if not todo:
         print(f"Nothing due at {now:%a %H:%M} PT.")
+        if reply_to_comments(in_ci, live_allowed) and in_ci:     # most runs post nothing; replies still go out
+            git_push(f"Replies {now:%Y-%m-%d %H:%M} PT", ["state"])
         return
 
     runner = Runner(live_allowed, in_ci, args.force)
@@ -338,6 +356,8 @@ def main():
         summary(f"{icon} **{job.name}**: {status}: {detail}")
         if status in ("blocked-final", "error"):
             failed.append(job.name)
+
+    reply_to_comments(in_ci, live_allowed)
 
     # Nov 16: write only this run's jobs into the latest file (an overlapping run may have saved since we loaded it),
     # and never turn a "posted" record into anything else.

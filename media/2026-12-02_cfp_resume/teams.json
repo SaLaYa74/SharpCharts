@@ -1,0 +1,249 @@
+{
+ "league": "cfb",
+ "what": "record vs the Top 25",
+ "teams": [
+  {
+   "label": "Georgia",
+   "names": [
+    "bulldogs",
+    "dawgs",
+    "georgia",
+    "georgia bulldogs",
+    "go dawgs",
+    "uga"
+   ],
+   "line": "No. 1 Georgia: 4-1 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Florida",
+   "names": [
+    "florida",
+    "florida gators",
+    "gators",
+    "go gators"
+   ],
+   "line": "No. 19 Florida: 4-2 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Utah",
+   "names": [
+    "utah",
+    "utah utes",
+    "utes"
+   ],
+   "line": "No. 2 Utah: 3-0 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Tennessee",
+   "names": [
+    "go vols",
+    "tennessee",
+    "tennessee volunteers",
+    "vols",
+    "volunteers"
+   ],
+   "line": "No. 5 Tennessee: 3-1 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Texas",
+   "names": [
+    "hook 'em",
+    "hook em",
+    "longhorns",
+    "texas",
+    "texas longhorns"
+   ],
+   "line": "No. 3 Texas: 3-2 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Oklahoma",
+   "names": [
+    "boomer sooner",
+    "oklahoma",
+    "oklahoma sooners",
+    "sooners"
+   ],
+   "line": "No. 15 Oklahoma: 3-2 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "USC",
+   "names": [
+    "fight on",
+    "southern cal",
+    "trojans",
+    "usc",
+    "usc trojans"
+   ],
+   "line": "No. 12 USC: 3-3 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Texas Tech",
+   "names": [
+    "red raiders",
+    "texas tech",
+    "texas tech red raiders",
+    "wreck 'em",
+    "wreck em"
+   ],
+   "line": "No. 9 Texas Tech: 2-0 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Notre Dame",
+   "names": [
+    "fighting irish",
+    "irish",
+    "notre dame",
+    "notre dame fighting irish"
+   ],
+   "line": "No. 4 Notre Dame: 2-1 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "BYU",
+   "names": [
+    "byu",
+    "byu cougars"
+   ],
+   "line": "No. 8 BYU: 2-1 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Iowa",
+   "names": [
+    "hawkeyes",
+    "iowa",
+    "iowa hawkeyes"
+   ],
+   "line": "No. 10 Iowa: 2-1 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "UCLA",
+   "names": [
+    "bruins",
+    "ucla",
+    "ucla bruins"
+   ],
+   "line": "No. 14 UCLA: 2-1 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Oregon",
+   "names": [
+    "ducks",
+    "oregon",
+    "oregon ducks"
+   ],
+   "line": "No. 17 Oregon: 2-2 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Washington",
+   "names": [
+    "huskies",
+    "washington",
+    "washington huskies"
+   ],
+   "line": "No. 22 Washington: 2-2 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Ohio State",
+   "names": [
+    "buckeyes",
+    "go bucks",
+    "ohio state",
+    "ohio state buckeyes"
+   ],
+   "line": "No. 20 Ohio State: 2-3 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Auburn",
+   "names": [
+    "auburn",
+    "auburn tigers",
+    "tigers",
+    "war eagle"
+   ],
+   "line": "No. 23 Auburn: 2-3 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Miami",
+   "names": [
+    "hurricanes",
+    "miami",
+    "miami hurricanes",
+    "the u"
+   ],
+   "line": "No. 6 Miami: 1-1 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Indiana",
+   "names": [
+    "hoosiers",
+    "indiana",
+    "indiana hoosiers"
+   ],
+   "line": "No. 11 Indiana: 1-2 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Alabama",
+   "names": [
+    "alabama",
+    "alabama crimson tide",
+    "bama",
+    "crimson tide",
+    "roll tide"
+   ],
+   "line": "No. 13 Alabama: 1-3 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Kentucky",
+   "names": [
+    "kentucky",
+    "kentucky wildcats"
+   ],
+   "line": "No. 24 Kentucky: 1-3 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Wisconsin",
+   "names": [
+    "badgers",
+    "wisconsin",
+    "wisconsin badgers"
+   ],
+   "line": "No. 25 Wisconsin: 1-3 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Ole Miss",
+   "names": [
+    "hotty toddy",
+    "ole miss",
+    "ole miss rebels",
+    "rebels"
+   ],
+   "line": "No. 21 Ole Miss: 1-4 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Wake Forest",
+   "names": [
+    "deacs",
+    "demon deacons",
+    "wake",
+    "wake forest",
+    "wake forest demon deacons"
+   ],
+   "line": "No. 7 Wake Forest: 0-1 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Houston",
+   "names": [
+    "houston",
+    "houston cougars"
+   ],
+   "line": "No. 18 Houston: 0-2 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  },
+  {
+   "label": "Arizona",
+   "names": [
+    "arizona",
+    "arizona wildcats"
+   ],
+   "line": "No. 16 Arizona: 0-3 vs teams in this week's CFP Top 25 (ranked now, not when they played)."
+  }
+ ]
+}

@@ -1593,5 +1593,10 @@
     "at": "2026-12-04T09:30-08:00",
     "detail": "Only 3 NBA games on 2026-12-03.",
     "status": "skipped"
+  },
+  "2026-12-05:archive_am": {
+    "at": "2026-12-05T06:00-08:00",
+    "detail": "8 snapshot files",
+    "status": "done"
   }
 }

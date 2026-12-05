@@ -1603,5 +1603,10 @@
     "at": "2026-12-05T09:30-08:00",
     "detail": "Only 2 NBA games on 2026-12-04.",
     "status": "skipped"
+  },
+  "2026-12-05:st_homeroad": {
+    "at": "2026-12-05T10:00-08:00",
+    "detail": "https://www.instagram.com/reel/Dgk3_8GNVcv/",
+    "status": "posted"
   }
 }

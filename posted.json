@@ -821,6 +821,16 @@
     "scheduled": "12:00",
     "trial": false
   },
+  "2026-wk12-st-homeroad": {
+    "images": 1,
+    "job": "st_homeroad",
+    "media": "reel",
+    "media_id": "18137918371787893",
+    "permalink": "https://www.instagram.com/reel/Dgk3_8GNVcv/",
+    "posted_at": "2026-12-05T18:01:44+00:00",
+    "scheduled": "10:00",
+    "trial": false
+  },
   "2026-wk12-st-scatter": {
     "images": 1,
     "job": "st_scatter",

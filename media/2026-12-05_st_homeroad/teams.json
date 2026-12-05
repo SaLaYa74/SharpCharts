@@ -1,0 +1,290 @@
+{
+ "league": "nfl",
+ "what": "home vs road margin",
+ "teams": [
+  {
+   "label": "Seahawks",
+   "names": [
+    "seahawks",
+    "seattle",
+    "seattle seahawks"
+   ],
+   "line": "Seahawks: +3.5 a game at home, +4.8 on the road (good everywhere, thru Week 12)."
+  },
+  {
+   "label": "Patriots",
+   "names": [
+    "new england",
+    "new england patriots",
+    "patriots"
+   ],
+   "line": "Patriots: +8.5 a game at home, -0.8 on the road (only good at home, thru Week 12)."
+  },
+  {
+   "label": "Rams",
+   "names": [
+    "los angeles rams",
+    "rams"
+   ],
+   "line": "Rams: +9.0 a game at home, +9.8 on the road (good everywhere, thru Week 12)."
+  },
+  {
+   "label": "49ers",
+   "names": [
+    "49ers",
+    "san francisco",
+    "san francisco 49ers"
+   ],
+   "line": "49ers: +11.3 a game at home, +0.0 on the road (only good at home, thru Week 12)."
+  },
+  {
+   "label": "Panthers",
+   "names": [
+    "carolina",
+    "carolina panthers",
+    "panthers"
+   ],
+   "line": "Panthers: -9.8 a game at home, +8.7 on the road (better on the road, thru Week 12)."
+  },
+  {
+   "label": "Bears",
+   "names": [
+    "bears",
+    "chicago",
+    "chicago bears"
+   ],
+   "line": "Bears: +7.0 a game at home, +5.4 on the road (good everywhere, thru Week 12)."
+  },
+  {
+   "label": "Bengals",
+   "names": [
+    "bengals",
+    "cincinnati",
+    "cincinnati bengals"
+   ],
+   "line": "Bengals: +7.6 a game at home, +7.6 on the road (good everywhere, thru Week 12)."
+  },
+  {
+   "label": "Buccaneers",
+   "names": [
+    "buccaneers",
+    "tampa bay",
+    "tampa bay buccaneers"
+   ],
+   "line": "Buccaneers: -3.8 a game at home, +3.8 on the road (better on the road, thru Week 12)."
+  },
+  {
+   "label": "Lions",
+   "names": [
+    "detroit",
+    "detroit lions",
+    "lions"
+   ],
+   "line": "Lions: +3.5 a game at home, +4.5 on the road (good everywhere, thru Week 12)."
+  },
+  {
+   "label": "Saints",
+   "names": [
+    "new orleans",
+    "new orleans saints",
+    "saints"
+   ],
+   "line": "Saints: -8.2 a game at home, -1.0 on the road (outscored everywhere, thru Week 12)."
+  },
+  {
+   "label": "Texans",
+   "names": [
+    "houston",
+    "houston texans",
+    "texans"
+   ],
+   "line": "Texans: -0.5 a game at home, +10.0 on the road (better on the road, thru Week 12)."
+  },
+  {
+   "label": "Bills",
+   "names": [
+    "bills",
+    "buffalo",
+    "buffalo bills"
+   ],
+   "line": "Bills: +10.2 a game at home, +9.4 on the road (good everywhere, thru Week 12)."
+  },
+  {
+   "label": "Colts",
+   "names": [
+    "colts",
+    "indianapolis",
+    "indianapolis colts"
+   ],
+   "line": "Colts: -4.7 a game at home, -15.8 on the road (outscored everywhere, thru Week 12)."
+  },
+  {
+   "label": "Ravens",
+   "names": [
+    "baltimore",
+    "baltimore ravens",
+    "ravens"
+   ],
+   "line": "Ravens: -9.8 a game at home, -1.5 on the road (outscored everywhere, thru Week 12)."
+  },
+  {
+   "label": "Jaguars",
+   "names": [
+    "jacksonville",
+    "jacksonville jaguars",
+    "jaguars"
+   ],
+   "line": "Jaguars: +26.2 a game at home, +6.6 on the road (good everywhere, thru Week 12)."
+  },
+  {
+   "label": "Browns",
+   "names": [
+    "browns",
+    "cleveland",
+    "cleveland browns"
+   ],
+   "line": "Browns: +1.8 a game at home, -7.3 on the road (only good at home, thru Week 12)."
+  },
+  {
+   "label": "Steelers",
+   "names": [
+    "pittsburgh",
+    "pittsburgh steelers",
+    "steelers"
+   ],
+   "line": "Steelers: +13.0 a game at home, -7.2 on the road (only good at home, thru Week 12)."
+  },
+  {
+   "label": "Falcons",
+   "names": [
+    "atlanta",
+    "atlanta falcons",
+    "falcons"
+   ],
+   "line": "Falcons: -11.8 a game at home, +1.0 on the road (better on the road, thru Week 12)."
+  },
+  {
+   "label": "Titans",
+   "names": [
+    "tennessee",
+    "tennessee titans",
+    "titans"
+   ],
+   "line": "Titans: -12.0 a game at home, -8.3 on the road (outscored everywhere, thru Week 12)."
+  },
+  {
+   "label": "Jets",
+   "names": [
+    "jets",
+    "new york jets"
+   ],
+   "line": "Jets: -5.0 a game at home, -3.0 on the road (outscored everywhere, thru Week 12)."
+  },
+  {
+   "label": "Chargers",
+   "names": [
+    "chargers",
+    "los angeles chargers"
+   ],
+   "line": "Chargers: -13.3 a game at home, -8.6 on the road (outscored everywhere, thru Week 12)."
+  },
+  {
+   "label": "Cardinals",
+   "names": [
+    "arizona",
+    "arizona cardinals",
+    "cardinals"
+   ],
+   "line": "Cardinals: -20.0 a game at home, -6.0 on the road (outscored everywhere, thru Week 12)."
+  },
+  {
+   "label": "Raiders",
+   "names": [
+    "las vegas",
+    "las vegas raiders",
+    "raiders"
+   ],
+   "line": "Raiders: -2.8 a game at home, -5.0 on the road (outscored everywhere, thru Week 12)."
+  },
+  {
+   "label": "Dolphins",
+   "names": [
+    "dolphins",
+    "miami",
+    "miami dolphins"
+   ],
+   "line": "Dolphins: -9.4 a game at home, -9.5 on the road (outscored everywhere, thru Week 12)."
+  },
+  {
+   "label": "Vikings",
+   "names": [
+    "minnesota",
+    "minnesota vikings",
+    "vikings"
+   ],
+   "line": "Vikings: +5.0 a game at home, +7.8 on the road (good everywhere, thru Week 12)."
+  },
+  {
+   "label": "Packers",
+   "names": [
+    "green bay",
+    "green bay packers",
+    "packers"
+   ],
+   "line": "Packers: +0.2 a game at home, -1.5 on the road (only good at home, thru Week 12)."
+  },
+  {
+   "label": "Eagles",
+   "names": [
+    "eagles",
+    "philadelphia",
+    "philadelphia eagles"
+   ],
+   "line": "Eagles: -5.8 a game at home, -8.0 on the road (outscored everywhere, thru Week 12)."
+  },
+  {
+   "label": "Commanders",
+   "names": [
+    "commanders",
+    "washington",
+    "washington commanders"
+   ],
+   "line": "Commanders: +2.8 a game at home, -2.4 on the road (only good at home, thru Week 12)."
+  },
+  {
+   "label": "Giants",
+   "names": [
+    "giants",
+    "new york giants"
+   ],
+   "line": "Giants: +3.3 a game at home, -0.8 on the road (only good at home, thru Week 12)."
+  },
+  {
+   "label": "Cowboys",
+   "names": [
+    "cowboys",
+    "dallas",
+    "dallas cowboys"
+   ],
+   "line": "Cowboys: +3.3 a game at home, +1.4 on the road (good everywhere, thru Week 12)."
+  },
+  {
+   "label": "Chiefs",
+   "names": [
+    "chiefs",
+    "kansas city",
+    "kansas city chiefs"
+   ],
+   "line": "Chiefs: +18.0 a game at home, +2.5 on the road (good everywhere, thru Week 12)."
+  },
+  {
+   "label": "Broncos",
+   "names": [
+    "broncos",
+    "denver",
+    "denver broncos"
+   ],
+   "line": "Broncos: +6.4 a game at home, -4.7 on the road (only good at home, thru Week 12)."
+  }
+ ]
+}

@@ -921,6 +921,16 @@
     "scheduled": "09:30",
     "trial": false
   },
+  "cfp-sel-grid-2026": {
+    "images": 1,
+    "job": "sel_grid",
+    "media": "reel",
+    "media_id": "18102816074661034",
+    "permalink": "https://www.instagram.com/reel/Dgn4cTRylQY/",
+    "posted_at": "2026-12-06T22:03:24+00:00",
+    "scheduled": "13:00",
+    "trial": false
+  },
   "cfp-sel-snub-2026": {
     "images": 1,
     "job": "sel_snub",

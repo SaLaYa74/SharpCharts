@@ -1619,6 +1619,11 @@
     "detail": "8 snapshot files",
     "status": "done"
   },
+  "2026-12-06:archive_pm": {
+    "at": "2026-12-06T14:00-08:00",
+    "detail": "8 snapshot files",
+    "status": "done"
+  },
   "2026-12-06:nba_scorers": {
     "at": "2026-12-06T09:30-08:00",
     "detail": "Only 2 NBA games on 2026-12-05.",
@@ -1630,9 +1635,9 @@
     "status": "posted"
   },
   "2026-12-06:sel_grid": {
-    "at": "2026-12-06T13:45-08:00",
-    "detail": "spacing posts: the last one went out at 13:16 PT (at least 40 minutes apart)",
-    "status": "waiting"
+    "at": "2026-12-06T14:00-08:00",
+    "detail": "https://www.instagram.com/reel/Dgn4cTRylQY/",
+    "status": "posted"
   },
   "2026-12-06:sel_snub": {
     "at": "2026-12-06T13:15-08:00",

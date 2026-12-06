@@ -28,6 +28,7 @@ from sharpcharts import archive
 from sharpcharts import cfp as CFP
 from sharpcharts import cfp_playoff  # noqa: F401  registers Selection Sunday + game-day builders in CFP.BUILDERS
 from sharpcharts import season_grid  # noqa: F401  registers sel_grid (Dominant or Lucky?) in CFP.BUILDERS
+from sharpcharts import sos  # noqa: F401  registers the strength-of-schedule posts + Stories in CFP.BUILDERS
 from sharpcharts import checks as C
 from sharpcharts import nba as NBA
 from sharpcharts import stats as ST

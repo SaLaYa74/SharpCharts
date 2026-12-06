@@ -62,6 +62,18 @@ JOBS = [
     # one-score games in gold, record in close games on the right. Sunday's 5th post (the big-day max).
     Job("sel_grid",    "sel_grid",    (SUN, MON), "13:00", live=True, start="2026-12-06", big=True,
         note="Reel: Dominant or Lucky? Every game of all 12 playoff teams' seasons, close games in gold"),
+    # Dec 5 (owner: "focus on strength of schedule... more fair... a combination of those... algorithms"; "both";
+    # "spread them out... Monday, Tuesday"; "throw one story on there or two"). Schedule = ESPN FPI, TeamRankings and
+    # SRS schedule ranks averaged. Each Story waits for its post, then shows its chart with a "NEW on our page" pill.
+    # A day of slack each (MON, TUE / TUE, WED): every job posts once, then stops at already_posted.
+    Job("sos_scatter", "sos_scatter", (MON, TUE), "10:00", live=True, start="2026-12-07", big=True,
+        note="Reel: Who's played anybody? Playoff field, schedule rank (3 computer ratings) vs margin"),
+    Job("sos_scatter_story", "sos_scatter_story", (MON, TUE), "10:20", live=True, start="2026-12-07",
+        note="Story: the schedule scatter, after it posts"),
+    Job("sos_conf",    "sos_conf",    (TUE, WED), "10:00", live=True, start="2026-12-08", big=True,
+        note="Reel: Which conference is actually weak? Non-conference record vs Power 4 teams"),
+    Job("sos_conf_story", "sos_conf_story", (TUE, WED), "10:20", live=True, start="2026-12-08",
+        note="Story: the conference card, after it posts"),
     Job("sel_bracket", "sel_bracket", (SUN, MON), "15:00", live=True, start="2026-12-06", big=True,
         note="Reel: Selection Sunday, all four first-round games on paper + upset alerts + byes"),
     # Nov 29 roundtable (owner: "Apply all"): one chart per playoff game day instead of a card per game (single-game

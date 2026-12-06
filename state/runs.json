@@ -1625,12 +1625,12 @@
     "status": "skipped"
   },
   "2026-12-06:sel_field": {
-    "at": "2026-12-06T11:45-08:00",
+    "at": "2026-12-06T12:00-08:00",
     "detail": "The bracket isn't out yet (ESPN's first-round games are still TBD).",
     "status": "waiting"
   },
   "2026-12-06:sel_snub": {
-    "at": "2026-12-06T11:45-08:00",
+    "at": "2026-12-06T12:00-08:00",
     "detail": "The bracket isn't out yet (ESPN's first-round games are still TBD).",
     "status": "waiting"
   }

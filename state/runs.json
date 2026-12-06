@@ -1630,13 +1630,13 @@
     "status": "posted"
   },
   "2026-12-06:sel_grid": {
-    "at": "2026-12-06T13:00-08:00",
-    "detail": "spacing posts: the last one went out at 12:32 PT (at least 40 minutes apart)",
+    "at": "2026-12-06T13:15-08:00",
+    "detail": "spacing posts: the last one went out at 13:16 PT (at least 40 minutes apart)",
     "status": "waiting"
   },
   "2026-12-06:sel_snub": {
-    "at": "2026-12-06T13:00-08:00",
-    "detail": "spacing posts: the last one went out at 12:32 PT (at least 40 minutes apart)",
-    "status": "waiting"
+    "at": "2026-12-06T13:15-08:00",
+    "detail": "https://www.instagram.com/reel/DgnzGhmxSVF/",
+    "status": "posted"
   }
 }

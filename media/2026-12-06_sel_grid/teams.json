@@ -1,0 +1,128 @@
+{
+ "league": "cfb",
+ "what": "season grid",
+ "teams": [
+  {
+   "label": "Georgia",
+   "names": [
+    "bulldogs",
+    "dawgs",
+    "georgia",
+    "georgia bulldogs",
+    "go dawgs",
+    "uga"
+   ],
+   "line": "(1) Georgia: 12-1, outscoring teams by 29.2 a game, 1-1 in one-score games (8 points or fewer)."
+  },
+  {
+   "label": "Utah",
+   "names": [
+    "utah",
+    "utah utes",
+    "utes"
+   ],
+   "line": "(2) Utah: 13-0, outscoring teams by 18.4 a game, 5-0 in one-score games (8 points or fewer)."
+  },
+  {
+   "label": "Notre Dame",
+   "names": [
+    "fighting irish",
+    "irish",
+    "notre dame",
+    "notre dame fighting irish"
+   ],
+   "line": "(3) Notre Dame: 11-1, outscoring teams by 26.1 a game, 1-1 in one-score games (8 points or fewer)."
+  },
+  {
+   "label": "Wake Forest",
+   "names": [
+    "deacs",
+    "demon deacons",
+    "wake",
+    "wake forest",
+    "wake forest demon deacons"
+   ],
+   "line": "(4) Wake Forest: 12-1, outscoring teams by 25.9 a game, 3-0 in one-score games (8 points or fewer)."
+  },
+  {
+   "label": "Texas",
+   "names": [
+    "hook 'em",
+    "hook em",
+    "longhorns",
+    "texas",
+    "texas longhorns"
+   ],
+   "line": "(5) Texas: 10-3, outscoring teams by 12.2 a game, 4-2 in one-score games (8 points or fewer)."
+  },
+  {
+   "label": "Tennessee",
+   "names": [
+    "go vols",
+    "tennessee",
+    "tennessee volunteers",
+    "vols",
+    "volunteers"
+   ],
+   "line": "(6) Tennessee: 10-2, outscoring teams by 16.6 a game, 1-2 in one-score games (8 points or fewer)."
+  },
+  {
+   "label": "Miami",
+   "names": [
+    "hurricanes",
+    "miami",
+    "miami hurricanes",
+    "the u"
+   ],
+   "line": "(7) Miami: 11-2, outscoring teams by 21.7 a game, 3-2 in one-score games (8 points or fewer)."
+  },
+  {
+   "label": "BYU",
+   "names": [
+    "byu",
+    "byu cougars",
+    "cougars"
+   ],
+   "line": "(8) BYU: 10-2, outscoring teams by 13.0 a game, 4-2 in one-score games (8 points or fewer)."
+  },
+  {
+   "label": "Indiana",
+   "names": [
+    "hoosiers",
+    "indiana",
+    "indiana hoosiers"
+   ],
+   "line": "(9) Indiana: 11-2, outscoring teams by 17.5 a game, 4-2 in one-score games (8 points or fewer)."
+  },
+  {
+   "label": "Texas Tech",
+   "names": [
+    "red raiders",
+    "texas tech",
+    "texas tech red raiders",
+    "wreck 'em",
+    "wreck em"
+   ],
+   "line": "(10) Texas Tech: 11-2, outscoring teams by 13.5 a game, 3-1 in one-score games (8 points or fewer)."
+  },
+  {
+   "label": "Iowa",
+   "names": [
+    "hawkeyes",
+    "iowa",
+    "iowa hawkeyes"
+   ],
+   "line": "(11) Iowa: 10-2, outscoring teams by 16.8 a game, 2-1 in one-score games (8 points or fewer)."
+  },
+  {
+   "label": "Boise State",
+   "names": [
+    "boise st",
+    "boise state",
+    "boise state broncos",
+    "broncos"
+   ],
+   "line": "(12) Boise State: 11-2, outscoring teams by 12.2 a game, 3-2 in one-score games (8 points or fewer)."
+  }
+ ]
+}

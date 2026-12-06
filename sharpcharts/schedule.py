@@ -11,6 +11,7 @@ from dataclasses import dataclass
 WINDOW_HOURS = 12
 MAX_POSTS_PER_DAY = 3      # feed posts + Reels per day (Stories don't count); earliest jobs win
 BIG_DAY_MAX = 5            # Nov 20: "big" jobs (Selection Sunday, playoff game days) may go up to this many
+MIN_GAP_MINUTES = 40      # Dec 5: posts (not Stories) at least this far apart, so a cleared data delay can't stack them
 
 MON, TUE, WED, THU, FRI, SAT, SUN = range(7)
 EVERY_DAY = (MON, TUE, WED, THU, FRI, SAT, SUN)

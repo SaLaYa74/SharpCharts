@@ -263,8 +263,14 @@ def _season_checks(rep, evs, conf, season):
     without changing who won); conferences match ESPN's standings."""
     so, sd, wl = X._ncaa_table(27), X._ncaa_table(28), _ncaa_wl()
     agg = defaultdict(lambda: [0, 0, 0, 0])
+    thru = X.ncaa_through()
+    late = defaultdict(int)
     for c in evs.values():
         a, b = c["competitors"]
+        if X.et_day(c["date"]) > thru:                 # NCAA.com hasn't added this game day yet
+            for x in (a, b):
+                late[x["team"]["id"]] += 1
+            continue
         for x, y in ((a, b), (b, a)):
             s = agg[x["team"]["id"]]
             s[0], s[1], s[2] = s[0] + 1, s[1] + int(x["score"]), s[2] + int(y["score"])
@@ -280,6 +286,7 @@ def _season_checks(rep, evs, conf, season):
         if k not in so or k not in sd or k not in wl:
             continue
         found += 1
+        X.lag_check(rep, names[t], late[t], thru)
         g, pf, pa, w = agg[t]
         rep.require(wl[k] == (w, g - w), f"sos: {names[t]} record matches NCAA.com", f"ESPN {w}-{g - w} vs NCAA.com {wl[k]}")
         rep.require(so[k][0] == g == sd[k][0] and abs(so[k][1] - pf) <= 8 and abs(sd[k][1] - pa) <= 8,
@@ -348,6 +355,8 @@ def sos_scatter(out_dir):
         pts.append({"x": i["avg"], "y": i["fbs_margin"], "abbr": i["short"][:4], "logo": i["logo"], "color": "#3A4A6B"})
     ax, ay = sum(q["x"] for q in pts) / len(pts), sum(q["y"] for q in pts) / len(pts)
     hard = sorted(info, key=lambda i: i["avg"])
+    nthru = X.ncaa_through()
+    lag_thru = nthru if any(X.et_day(g["date"]) > nthru for i in info for g in i["games"]) else None
     sd = lambda i: f"({i['seed']}) " if i["seeded"] else f"No. {i['seed']} "
     cap = "\n".join([
         f"Strength of schedule, settled by the computers 🤖 Toughest in the playoff field: {hard[0]['short']}. "
@@ -362,8 +371,9 @@ def sos_scatter(out_dir):
         "Who's played somebody, and who hasn't? 👇",
         "📤 Send this to the fan who says their team's schedule was brutal.", "",
         f"Schedule ranks: ESPN's FPI, TeamRankings, and the Simple Rating System (SRS, computed from every FBS score: "
-        f"margin adjusted for opponent). Margins: ESPN game-by-game scores; every team's points match NCAA.com and every "
-        f"record matches the final CFP ranking.",
+        f"margin adjusted for opponent). Margins: ESPN game-by-game scores; every team's points "
+        f"{'through ' + format(lag_thru, '%b') + ' ' + str(lag_thru.day) + ' ' if lag_thru else ''}match NCAA.com and "
+        f"every record matches the final CFP ranking.",
         X.TAGS + " #strengthofschedule"])
     C.caption(rep, cap)
     from . import teamreply as TR_

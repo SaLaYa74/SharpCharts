@@ -127,11 +127,14 @@ def build_rows(F, rep, ranking_records):
         else:
             rep.expect(False, f"grid: {name} isn't in the Top 25, record not on the ranking", f"schedule {w}-{l_}")
         key = X._ncaa_norm(name)
-        pf, pa = sum(g["pf"] for g in gs), sum(g["pa"] for g in gs)
+        thru = X.ncaa_through()                        # Dec 5: NCAA.com can be a day behind ESPN; compare through its date
+        upto = [g for g in gs if X.et_day(g["date"]) <= thru]
+        X.lag_check(rep, name, len(gs) - len(upto), thru)
+        pf, pa = sum(g["pf"] for g in upto), sum(g["pa"] for g in upto)
         ok = key in so and key in sd
-        rep.require(ok and so[key] == (len(gs), pf) and sd[key] == (len(gs), pa),
+        rep.require(ok and so[key] == (len(upto), pf) and sd[key] == (len(upto), pa),
                     f"grid: {name} games and points match NCAA.com",
-                    f"ESPN {len(gs)} g {pf}-{pa} vs NCAA.com {so.get(key)} / {sd.get(key)}")
+                    f"ESPN {len(upto)} g {pf}-{pa} (through {thru}) vs NCAA.com {so.get(key)} / {sd.get(key)}")
         close = [g for g in gs if abs(g["m"]) <= ONE_SCORE]
         short = SHORT.get(name) or team.get("shortDisplayName") or name
         rows.append({"id": tid, "name": name, "short": short, "seed": seeds[tid] if seeds else F["rank"][tid] or k + 1,
@@ -151,8 +154,11 @@ def build_rows(F, rep, ranking_records):
     return rows
 
 
-def _caption(rows, F):
+def _caption(rows, F, lag_thru=None):
     released = date.fromisoformat(F["released"])
+    match = (f"every team's games and points through {lag_thru:%b} {lag_thru.day} match NCAA.com's official FBS scoring "
+             f"tables (NCAA.com hadn't added the games since; those are checked against the final ranking's records)"
+             if lag_thru else "every team's games and points match NCAA.com's official FBS scoring tables")
     sd = lambda r: f"({r['seed']}) " if r["seeded"] else f"No. {r['seed']} "
     dom = max(rows, key=lambda r: r["margin"])
     edge = max(rows, key=lambda r: (r["close"][0], -r["close"][1], -r["margin"]))
@@ -174,9 +180,9 @@ def _caption(rows, F):
               "Who's for real, and who's been getting lucky? 👇",
               "📤 Send this to the fan whose team keeps winning by a field goal.", "",
               f"All 12 teams in the College Football Playoff field ({released:%B} {released.day} final ranking), "
-              f"{'in seed order' if rows[0]['seeded'] else 'in ranking order'}. Data: ESPN game-by-game scores; every "
-              "team's games and points match NCAA.com's official FBS scoring tables, every record matches the final "
-              "CFP ranking, and every game between two playoff teams is checked in both schedules.",
+              f"{'in seed order' if rows[0]['seeded'] else 'in ranking order'}. Data: ESPN game-by-game scores; "
+              f"{match}, every record matches the final CFP ranking, and every game between two playoff teams is checked "
+              "in both schedules.",
               X.TAGS + " #selectionsunday #cfbplayoff"]
     return "\n".join(lines), most_close
 
@@ -191,7 +197,9 @@ def sel_grid(out_dir):
     rows = build_rows(F, rep, F["records"])
     if not rep.ok:
         raise DataError("Season grid checks failed: " + "; ".join(i["detail"] for i in rep.blocked)[:300])
-    cap, _ = _caption(rows, F)
+    thru = X.ncaa_through()
+    lag = any(X.et_day(g["date"]) > thru for r in rows for g in r["games"])
+    cap, _ = _caption(rows, F, thru if lag else None)
     C.caption(rep, cap)
     from . import teamreply as TR
     TR.save(out_dir, "cfb", [(r["id"], r["name"],

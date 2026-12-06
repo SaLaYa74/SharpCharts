@@ -40,8 +40,15 @@ SCORE = "https://site.api.espn.com/apis/site/v2/sports/football/college-football
 CONF = re.compile(r"\b(ACC|Big Ten|Big 12|SEC|American|Conference USA|MAC|Mid-American|Mountain West|Pac-12|Sun Belt) "
                   r"Championship\b")
 SOURCE = "NCAA.com · checked vs ESPN"
-DATA = ("Data: final ranking from ESPN, checked against collegefootballplayoff.com; stats from NCAA.com's official FBS "
-        "tables, every team's games, points and yards matched against ESPN.")
+
+
+def data_line():
+    """The caption's data line, naming the ranking sources actually used (ESPN's feed, or the official site + NCAA.com
+    when ESPN's feed is behind)."""
+    return (f"Data: final ranking from {X.RANKING_SOURCE[0]}; stats from NCAA.com's official FBS tables, every team's "
+            "games, points and yards matched against ESPN.")
+
+
 GREEN, RED, INK = "#16A34A", "#DC2626", "#1F2937"
 
 
@@ -108,12 +115,14 @@ def profiles(teams, rep):
     X._rank_check(rep, off, "total offense", lambda a, b: a > b)
     X._rank_check(rep, dfn, "total defense", lambda a, b: a < b)
     out = {}
+    thru = X.ncaa_through()
     for tid, name in teams:
         k = X._ncaa_norm(name)
         if not rep.require(all(k in t for t in (off, dfn, so, sd)), f"ncaa: {name} found on NCAA.com", repr(k)):
             continue
         events, team = X._team_events(tid)
-        g = w = l_ = pf = pa = yf = ya = 0
+        g = w = l_ = pf = pa = yf = ya = late = 0
+        W = L_ = 0                                     # the full record (every game, incl. any NCAA.com hasn't added)
         last = None
         for e in events:
             c = e["competitions"][0]
@@ -122,10 +131,15 @@ def profiles(teams, rep):
             us = next(x for x in c["competitors"] if x["team"]["id"] == str(tid))
             them = next(x for x in c["competitors"] if x["team"]["id"] != str(tid))
             a, b = int(us["score"]["value"]), int(them["score"]["value"])
+            W, L_ = W + (a > b), L_ + (a < b)
+            if X.et_day(e["date"]) > thru:             # Dec 5: NCAA.com is a day behind; stats stop at its date
+                late += 1
+                continue
             g, pf, pa, w, l_ = g + 1, pf + a, pa + b, w + (a > b), l_ + (a < b)
             tot = X.box_yards(e["id"])
             yf, ya = yf + tot.pop(str(tid)), ya + next(iter(tot.values()))
             last = max(last or e["date"], e["date"])
+        X.lag_check(rep, name, late, thru)
         o, d, (gs, ps), (ga, pas) = off[k], dfn[k], so[k], sd[k]
         rep.require(g == o["g"] == d["g"] == gs == ga and pf == ps and pa == pas and w + l_ == g,
                     f"{name}: games and points match (ESPN vs NCAA.com)",
@@ -136,8 +150,8 @@ def profiles(teams, rep):
         rep.expect(yf == o["yds"] and ya == d["yds"], f"{name}: yards match exactly", diff)
         if not g:
             continue
-        out[tid] = {"name": name, "short": team.get("shortDisplayName") or name, "g": g, "w": w, "l": l_,
-                    "record": f"{w}-{l_}", "orank": o["rank"], "drank": d["rank"], "oypg": o["yds"] / o["g"],
+        out[tid] = {"name": name, "short": team.get("shortDisplayName") or name, "g": W + L_, "w": W, "l": L_,
+                    "record": f"{W}-{L_}", "orank": o["rank"], "drank": d["rank"], "oypg": o["yds"] / o["g"],
                     "dypg": d["yds"] / d["g"], "ppg": ps / gs, "papg": pas / ga, "logo": logo_uri(tid, "ncaa"),
                     "color": "#" + (team.get("color") or "3A4A6B"), "last": last}
     return out
@@ -302,7 +316,7 @@ def sel_snub(out_dir):
            f"({a['record']}, {rin_cap}) is IN as {how}. 😳{also}\n\nHead to head:\n{edge_text(a, b)}\n\n{verdict}\n\n"
            f"Did the committee get it right, or did {b['short']} get robbed? 👇\n\n📤 Send this to a {b['short']} fan."
            f"\n\nFinal College Football Playoff ranking ({date.fromisoformat(F['released']):%b %-d}). National ranks "
-           f"among all FBS teams; per-game stats through {_thru(P)}.\n{DATA}\n{X.TAGS} #selectionsunday")
+           f"among all FBS teams; per-game stats through {_thru(P)}.\n{data_line()}\n{X.TAGS} #selectionsunday")
     C.caption(rep, cap)
     left = {"logo": a["logo"], "name": a["short"], "sub": f"CFP {rin_txt} · {a['record']}", "tag": "IN",
             "tag_bg": GREEN, "tag_fg": "#fff"}
@@ -357,7 +371,7 @@ def sel_bracket(out_dir):
            + "\n\nByes: " + ", ".join(f"({S[i]}) {P[i]['short']}" for i in F["field"][:4])
            + "\n\nWhich lower seed pulls it off? Drop your upset pick 👇\n\n📤 Send this to the group chat."
            "\n\n5 categories: record, total offense rank, total defense rank, points per game, points allowed. "
-           f"Upset alert = the lower seed wins more of them. Stats through {_thru(P)}.\n{DATA}\n{X.TAGS} #selectionsunday")
+           f"Upset alert = the lower seed wins more of them. Stats through {_thru(P)}.\n{data_line()}\n{X.TAGS} #selectionsunday")
     C.caption(rep, cap)
     return _post(out_dir, key, "sel_bracket", lambda p: L.matchups(
         title, hl, "Each first-round game on paper: record, total offense and defense, points for and against",

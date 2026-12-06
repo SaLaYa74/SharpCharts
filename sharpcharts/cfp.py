@@ -12,6 +12,7 @@ import math
 import re
 import time
 from datetime import date, datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 from . import checks as C
 from . import light as L
@@ -25,7 +26,7 @@ OFFICIAL = "https://collegefootballplayoff.com/rankings"
 TOP = 10                     # the Reel counts down the Top 10; the caption lists all 25
 FRESH_DAYS = 5               # a ranking older than this is old news
 # How the official site spells schools that ESPN spells differently (compared lower-case).
-ALIASES = {"miami (fla.)": "miami", "miami (fl)": "miami", "southern california": "usc", "ole miss": "ole miss",
+ALIASES = {"miami (fla.)": "miami", "miami (fl)": "miami", "southern california": "usc", "southern cal": "usc", "ole miss": "ole miss",
            "brigham young": "byu", "louisiana state": "lsu", "texas christian": "tcu", "southern methodist": "smu",
            "central florida": "ucf", "mississippi": "ole miss", "nc state": "nc state"}
 TAGS = "#collegefootball #cfb #cfp #collegefootballplayoff"
@@ -66,11 +67,98 @@ def official_ranking():
     return (weeks[0] if weeks else ""), rows
 
 
+NCAA_RANKING = "https://www.ncaa.com/rankings/football/fbs/college-football-playoff"
+FBS_STANDINGS = "https://site.api.espn.com/apis/v2/sports/football/college-football/standings?group=80&season={}"
+MONTHS = {m: i + 1 for i, m in enumerate(("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"))}
+
+
+def _label_date(label, near):
+    """'Dec. 6' / 'Sept. 30' -> a date in the season that `near` is in."""
+    m = re.match(r"([A-Za-z]{3})[a-z]*\.? (\d{1,2})", label or "")
+    if not m or m.group(1).lower() not in MONTHS:
+        return None
+    mo, dy = MONTHS[m.group(1).lower()], int(m.group(2))
+    y = near.year + (1 if mo < 7 <= near.month else 0)
+    return date(y, mo, dy)
+
+
+def ncaa_ranking():
+    """(through-games date, [(rank, school, record)]) from NCAA.com's copy of the CFP ranking."""
+    s = _get(NCAA_RANKING).decode("utf-8", "replace")
+    i = s.find("Through Games")
+    m = re.search(r"([A-Z]{3})\.? (\d{1,2}), (\d{4})", re.sub(r"<[^>]+>", " ", s[i:i + 200])) if i >= 0 else None
+    if not m:
+        raise DataError("NCAA.com CFP ranking: 'Through Games' date not found")
+    through = date(int(m.group(3)), MONTHS[m.group(1).lower()], int(m.group(2)))
+    rows = []
+    for r in re.findall(r"<tr>(.*?)</tr>", s, re.S):
+        c = [html.unescape(re.sub(r"<[^>]+>", "", x)).strip() for x in re.findall(r"<td[^>]*>(.*?)</td>", r, re.S)]
+        if len(c) >= 3 and c[0].isdigit() and re.fullmatch(r"\d{1,2}-\d{1,2}", c[2]):
+            rows.append((int(c[0]), c[1], c[2]))
+    return through, rows
+
+
+RANKING_SOURCE = ["ESPN, checked against collegefootballplayoff.com"]     # what the latest checked_ranking used
+
+
+def _official_checked(rep, today, off_date, official, stale_espn):
+    """Dec 5 (Selection Sunday): ESPN's poll feed ran a day late after the Dec 1 ranking. When the official site shows a
+    newer ranking than ESPN, use the official one, checked team by team against NCAA.com's copy, with ESPN team ids."""
+    released = stale_espn[0]
+    rep.expect(False, "cfp: ESPN's ranking feed hasn't caught up", f"ESPN {released}, official {off_date}: "
+               "using collegefootballplayoff.com, checked against NCAA.com")
+    through, ncaa = ncaa_ranking()
+    rep.require([r for r, _, _ in official[:25]] == list(range(1, 26)), "cfp: official site lists ranks 1-25 in order",
+                f"ranks {[r for r, _, _ in official[:25]]}")
+    rep.require(0 <= (off_date - through).days <= 3, "cfp: NCAA.com's copy is the new ranking",
+                f"NCAA.com through games {through}, official ranking {off_date}")
+    rep.require(len(ncaa) >= 25, "cfp: NCAA.com lists 25 teams", f"{len(ncaa)}")
+    for (rk, school, rec), (nrk, nschool, nrec) in zip(official[:25], ncaa[:25]):
+        rep.require(rk == nrk and _norm(school) == _norm(nschool) and rec == nrec,
+                    f"cfp: #{rk} {school} {rec} matches NCAA.com", f"NCAA.com #{nrk} {nschool} {nrec}")
+    # FBS teams only (ESPN's teams list ignores the FBS filter and returns all 763 college teams): the standings feed.
+    teams = []
+
+    def walk(node):
+        teams.extend(e["team"] for e in node.get("standings", {}).get("entries", []))
+        for ch in node.get("children", []):
+            walk(ch)
+    walk(json.loads(_get(FBS_STANDINGS.format(off_date.year if off_date.month >= 7 else off_date.year - 1))))
+    rep.require(len(teams) >= 130, "cfp: ESPN's FBS team list is complete", f"{len(teams)} teams")
+    by = {}
+    for t in teams:
+        for n in {t.get("location"), t.get("shortDisplayName"), t.get("displayName"), t.get("nickname")} - {None}:
+            by.setdefault(_norm(n), set()).add(t["id"])
+    info = {t["id"]: t for t in teams}
+    prev = {r["id"]: r["rank"] for r in stale_espn[1]}
+    rows = []
+    for rk, school, rec in official[:25]:
+        ids = by.get(_norm(school), set())
+        if not rep.require(len(ids) == 1, f"cfp: {school} matches one ESPN team", f"{sorted(ids)}"):
+            continue
+        tid = ids.pop()
+        w, l_ = map(int, rec.split("-"))
+        rep.require(0 <= l_ <= w + l_ <= 15, f"cfp: {school} record plausible", rec)
+        t = info[tid]
+        rows.append({"rank": rk, "name": t.get("location") or school, "abbr": t.get("abbreviation", ""), "id": tid,
+                     "record": rec, "previous": prev.get(tid, 0)})
+    if not rep.ok:
+        raise DataError("CFP ranking: ESPN's feed is behind and the official site and NCAA.com disagree; see checks.")
+    if (today - off_date).days > FRESH_DAYS:
+        raise NoContent(f"Latest CFP ranking is from {off_date}; nothing new.")
+    RANKING_SOURCE[0] = "collegefootballplayoff.com, checked against NCAA.com"
+    return off_date, rows
+
+
 def checked_ranking(rep, today=None):
     """The ranking both sources agree on, or DataError/NoContent. Returns (release date, rows)."""
     today = today or datetime.now(timezone.utc).date()
     released, espn = espn_ranking()
     label, official = official_ranking()
+    off_date = _label_date(label, released)
+    RANKING_SOURCE[0] = "ESPN, checked against collegefootballplayoff.com"
+    if off_date and off_date > released:
+        return _official_checked(rep, today, off_date, official, (released, espn))
     rep.require(len(espn) == 25, "cfp: ESPN has 25 teams", f"{len(espn)} teams")
     rep.require([r for r, _, _ in official[:25]] == list(range(1, 26)), "cfp: official site lists ranks 1-25 in order",
                 f"ranks {[r for r, _, _ in official[:25]]}")
@@ -263,7 +351,7 @@ def top25_scatter(out_dir, rows, released, poll_label, rep):
         raise NoContent("No ranked team is above the Top 25 average on both sides.")
     best_o = max(t, key=lambda i: (t[i]["ppg"], -t[i]["rank"]))
     best_d = min(t, key=lambda i: (t[i]["papg"], t[i]["rank"]))
-    thru = datetime.fromisoformat(last.replace("Z", "+00:00")).astimezone(timezone(timedelta(hours=-5))).date()
+    thru = et_day(last)                                     # the last game counted, never past NCAA.com's date
     pts = [{"x": r["ppg"], "y": r["papg"], "abbr": r["name"][:4].upper(), "logo": logo_uri(i, "ncaa"), "color": r["color"]}
            for i, r in t.items()]
     n = len(both)
@@ -335,14 +423,19 @@ def box_yards(event_id):
     return dict(_BOX[event_id])
 
 
-def _espn_yards(team_id):
-    """(games, yards gained, yards allowed, last game date, color), summed from ESPN's box score of every completed game."""
+def _espn_yards(team_id, thru=None, late=None):
+    """(games, yards gained, yards allowed, last game date, color), summed from ESPN's box score of every completed game
+    (through `thru`, an Eastern date, when given; games after it are counted into late[0])."""
     events, team = _team_events(team_id)
     d = {"team": team}
     g = yf = ya = 0
     last = None
     for e in events:
         if not e["competitions"][0]["status"]["type"].get("completed"):
+            continue
+        if thru and et_day(e["date"]) > thru:
+            if late is not None:
+                late[0] += 1
             continue
         tot = box_yards(e["id"])
         if str(team_id) not in tot or len(tot) != 2:
@@ -352,6 +445,48 @@ def _espn_yards(team_id):
         ya += next(iter(tot.values()))
         last = max(last or e["date"], e["date"])
     return g, yf, ya, last, "#" + (d.get("team", {}).get("color") or "3A4A6B")
+
+
+ET = ZoneInfo("America/New_York")
+MAX_NCAA_LAG_DAYS = 3        # NCAA.com may trail ESPN by a day or two (one update a day); more than this = stale, block
+_THRU = {}
+
+
+def et_day(iso):
+    """A game's date in Eastern time (a Saturday-night game is already Sunday in UTC)."""
+    return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(ET).date()
+
+
+def ncaa_through():
+    """The last game day NCAA.com's FBS team stats include ("Through games Friday, December 04, 2026").
+
+    Dec 5: NCAA.com updates once a day, so the morning after a Saturday its tables can still stop at Friday while ESPN
+    has Saturday's games. Every NCAA.com comparison counts ESPN games only through this date, and any later game is
+    listed in the checks (Selection Sunday falls exactly in that gap). The scoring and yards tables must agree."""
+    if "d" not in _THRU:
+        found = set()
+        for stat in (27, 21):
+            s = _get(NCAA_STATS.format(stat, "")).decode("utf-8", "replace")
+            i = s.find("Through games")
+            m = re.search(r"([A-Z][a-z]+ \d{1,2}, \d{4})", re.sub(r"<[^>]+>", " ", s[i:i + 400])) if i >= 0 else None
+            if not m:
+                raise DataError(f"NCAA.com stat {stat}: 'Through games' date not found (page changed?)")
+            found.add(datetime.strptime(m.group(1), "%B %d, %Y").date())
+        if len(found) != 1:
+            raise DataError(f"NCAA.com tables are through different dates: {sorted(found)}; waiting for them to agree")
+        _THRU["d"] = found.pop()
+    return _THRU["d"]
+
+
+def lag_check(rep, name, late, thru, today=None):
+    """Games ESPN has that NCAA.com doesn't yet: fine for a day or two (listed in the checks), stale beyond that."""
+    if not late:
+        return
+    today = today or datetime.now(ET).date()
+    rep.expect(False, f"{name}: {late} game(s) since NCAA.com's last update aren't in its stats yet",
+               f"NCAA.com through {thru}; these stats stop there")
+    rep.require((today - thru).days <= MAX_NCAA_LAG_DAYS, f"{name}: NCAA.com is no more than {MAX_NCAA_LAG_DAYS} days behind",
+                f"NCAA.com through {thru}, today {today}")
 
 
 def _rank_check(rep, table, label, better):
@@ -371,12 +506,15 @@ def top25_yards_scatter(out_dir, rows, released, poll_label, rep, group="Top 25"
     _rank_check(rep, off, "total offense", lambda x, y: x > y)
     _rank_check(rep, dfn, "total defense", lambda x, y: x < y)
     nfbs = len(off)
+    thru = ncaa_through()
     t, last = {}, None
     for r in rows:
         k = _ncaa_norm(r["name"])
         if not rep.require(k in off and k in dfn, f"ncaa: {r['name']} found on NCAA.com", f"no NCAA.com row for {k!r}"):
             continue
-        g, yf, ya, when, color = _espn_yards(r["id"])
+        late = [0]
+        g, yf, ya, when, color = _espn_yards(r["id"], thru, late)
+        lag_check(rep, r["name"], late[0], thru)
         o, d = off[k], dfn[k]
         diff = f"ESPN {g} g, {yf} gained, {ya} allowed vs NCAA.com {o['g']} g, {o['yds']} gained, {d['yds']} allowed"
         # Nov 20: box scores lag official stat corrections by a few yards (Georgia 2,725 vs 2,719 allowed), so the two

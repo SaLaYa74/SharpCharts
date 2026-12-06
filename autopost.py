@@ -41,7 +41,7 @@ from sharpcharts import resume as RZ
 from sharpcharts import reels as R
 from sharpcharts import sports as S
 from sharpcharts import v2 as V2
-from sharpcharts.schedule import BIG_DAY_MAX, JOBS, MAX_POSTS_PER_DAY, WINDOW_HOURS, Job
+from sharpcharts.schedule import BIG_DAY_MAX, JOBS, MAX_POSTS_PER_DAY, MIN_GAP_MINUTES, WINDOW_HOURS, Job
 from sharpcharts.voice import humanize
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -218,6 +218,14 @@ class Runner:
         cap = BIG_DAY_MAX if job.big else MAX_POSTS_PER_DAY
         if n_today >= cap:
             return "waiting", f"already {n_today} posts today (max {cap})"
+        # Dec 5 (owner: "make sure the Selection Sunday posts go out... Big day"): if a data delay holds several posts and
+        # then clears at once, space them out instead of posting them back to back. Stories don't count.
+        if post.media != "story":
+            last = max((datetime.fromisoformat(v["posted_at"]) for v in load(POSTED).values()
+                        if v.get("media") != "story" and v.get("posted_at")), default=None)
+            if last and datetime.now(timezone.utc) - last < timedelta(minutes=MIN_GAP_MINUTES):
+                return "waiting", (f"spacing posts: the last one went out at {last.astimezone(PT):%H:%M} PT "
+                                   f"(at least {MIN_GAP_MINUTES} minutes apart)")
 
         from sharpcharts.instagram import Instagram
         ig = Instagram()
@@ -324,6 +332,7 @@ def main():
     args.target = args.target.split(":", 1)[-1]
     if args.target == "scheduled":
         todo = due_jobs(now, runs)
+        todo.sort(key=lambda jf: not jf[0].big)        # Dec 5: big-moment posts go first (and the spacing rule follows)
     else:
         match = [j for j in JOBS if j.name == args.target]
         job = match[0] if match else Job(args.target, args.target, tuple(range(7)), "00:00", live=False)

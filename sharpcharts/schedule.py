@@ -57,6 +57,11 @@ JOBS = [
         note="Reel: Selection Sunday, the 12-team field on the total offense vs defense scatter"),
     Job("sel_snub",    "sel_snub",    (SUN, MON), "11:30", live=True, start="2026-12-06", big=True,
         note="Reel: Selection Sunday, first team OUT vs last team IN, head to head"),
+    # Dec 5 (owner: "be creative... what can we throw out there that's new that would garner some attention tomorrow
+    # during the playoff bracket release?"): every game of all 12 playoff teams' seasons as squares, margin in each,
+    # one-score games in gold, record in close games on the right. Sunday's 5th post (the big-day max).
+    Job("sel_grid",    "sel_grid",    (SUN, MON), "13:00", live=True, start="2026-12-06", big=True,
+        note="Reel: Dominant or Lucky? Every game of all 12 playoff teams' seasons, close games in gold"),
     Job("sel_bracket", "sel_bracket", (SUN, MON), "15:00", live=True, start="2026-12-06", big=True,
         note="Reel: Selection Sunday, all four first-round games on paper + upset alerts + byes"),
     # Nov 29 roundtable (owner: "Apply all"): one chart per playoff game day instead of a card per game (single-game

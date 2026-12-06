@@ -7,7 +7,9 @@ Checks:
   - each team's overall W-L, counted from its ESPN schedule, must equal the record on the official CFP ranking
   - every Top 25 vs Top 25 game must appear in BOTH teams' schedules with opposite results
 """
+from datetime import datetime
 from html import escape
+from zoneinfo import ZoneInfo
 
 from . import cfp as X
 from . import checks as C
@@ -16,6 +18,7 @@ from .logos import logo_uri
 from .posts import DataError
 from .v2 import _post
 
+ET = ZoneInfo("America/New_York")
 GREEN, BLUE, GRAY, RED = "#16A34A", "#2563EB", "#9CA3AF", "#DC2626"
 SHORT = {"Southern California": "USC", "Louisiana State": "LSU", "Texas Christian": "TCU", "Brigham Young": "BYU",
          "Central Florida": "UCF", "Southern Methodist": "SMU", "Mississippi State": "Miss. State",
@@ -34,7 +37,10 @@ def _results(team_id, before):
     out = []
     for e in events:
         comp = e["competitions"][0]
-        if not comp["status"]["type"].get("completed") or e["date"][:10] >= before.isoformat():
+        # Dec 5: game days in Eastern time. A Saturday-night title game is already Sunday in UTC, so comparing UTC
+        # dates to the Selection Sunday ranking dropped it (and every title-game team's record would fail to match).
+        day = datetime.fromisoformat(e["date"].replace("Z", "+00:00")).astimezone(ET).date()
+        if not comp["status"]["type"].get("completed") or day >= before:
             continue
         me = next(c for c in comp["competitors"] if c["team"]["id"] == str(team_id))
         op = next(c for c in comp["competitors"] if c["team"]["id"] != str(team_id))

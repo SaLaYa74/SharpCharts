@@ -1613,5 +1613,10 @@
     "at": "2026-12-05T10:00-08:00",
     "detail": "https://www.instagram.com/reel/Dgk3_8GNVcv/",
     "status": "posted"
+  },
+  "2026-12-06:archive_am": {
+    "at": "2026-12-06T06:00-08:00",
+    "detail": "8 snapshot files",
+    "status": "done"
   }
 }

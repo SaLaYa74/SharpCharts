@@ -1,0 +1,640 @@
+{
+  "subject": "sos scatter",
+  "counts": {
+    "pass": 125,
+    "warn": 1,
+    "block": 0
+  },
+  "checks": [
+    {
+      "status": "pass",
+      "check": "grid: Georgia has no tied games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Georgia schedule adds up to its CFP record",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Georgia games and points match NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Utah has no tied games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Utah schedule adds up to its CFP record",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Utah games and points match NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Notre Dame has no tied games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Notre Dame schedule adds up to its CFP record",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Notre Dame games and points match NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Wake Forest has no tied games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Wake Forest schedule adds up to its CFP record",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Wake Forest games and points match NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Texas has no tied games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Texas schedule adds up to its CFP record",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Texas games and points match NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Tennessee has no tied games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Tennessee schedule adds up to its CFP record",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Tennessee games and points match NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Miami has no tied games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Miami schedule adds up to its CFP record",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Miami games and points match NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: BYU has no tied games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: BYU schedule adds up to its CFP record",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: BYU games and points match NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Indiana has no tied games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Indiana schedule adds up to its CFP record",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Indiana games and points match NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Texas Tech has no tied games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Texas Tech schedule adds up to its CFP record",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Texas Tech games and points match NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Iowa has no tied games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Iowa schedule adds up to its CFP record",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Iowa games and points match NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: Boise State has no tied games",
+      "detail": ""
+    },
+    {
+      "status": "warn",
+      "check": "grid: Boise State isn't in the Top 25, record not on the ranking",
+      "detail": "schedule 11-2"
+    },
+    {
+      "status": "pass",
+      "check": "grid: Boise State games and points match NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401869545 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401856849 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401869533 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401856809 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401858291 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401858226 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401858318 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401856704 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401869545 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401856704 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401858226 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401858291 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401858318 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401856809 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401856849 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: game 401869533 matches in both playoff teams' schedules",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "grid: every team has 1-15 games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: ESPN FPI updated after the last game of the season",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: SRS ratings converged",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia same games on ESPN's scoreboard and schedule",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia found once on TeamRankings",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia record on TeamRankings is up to date",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia has ESPN FPI and SRS schedule ranks",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Utah same games on ESPN's scoreboard and schedule",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Utah found once on TeamRankings",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Utah record on TeamRankings is up to date",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Utah has ESPN FPI and SRS schedule ranks",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Notre Dame same games on ESPN's scoreboard and schedule",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Notre Dame found once on TeamRankings",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Notre Dame record on TeamRankings is up to date",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Notre Dame has ESPN FPI and SRS schedule ranks",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Wake Forest same games on ESPN's scoreboard and schedule",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Wake Forest found once on TeamRankings",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Wake Forest record on TeamRankings is up to date",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Wake Forest has ESPN FPI and SRS schedule ranks",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas same games on ESPN's scoreboard and schedule",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas found once on TeamRankings",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas record on TeamRankings is up to date",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas has ESPN FPI and SRS schedule ranks",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Tennessee same games on ESPN's scoreboard and schedule",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Tennessee found once on TeamRankings",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Tennessee record on TeamRankings is up to date",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Tennessee has ESPN FPI and SRS schedule ranks",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Miami same games on ESPN's scoreboard and schedule",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Miami found once on TeamRankings",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Miami record on TeamRankings is up to date",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Miami has ESPN FPI and SRS schedule ranks",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: BYU same games on ESPN's scoreboard and schedule",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: BYU found once on TeamRankings",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: BYU record on TeamRankings is up to date",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: BYU has ESPN FPI and SRS schedule ranks",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Indiana same games on ESPN's scoreboard and schedule",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Indiana found once on TeamRankings",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Indiana record on TeamRankings is up to date",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Indiana has ESPN FPI and SRS schedule ranks",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas Tech same games on ESPN's scoreboard and schedule",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas Tech found once on TeamRankings",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas Tech record on TeamRankings is up to date",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas Tech has ESPN FPI and SRS schedule ranks",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Iowa same games on ESPN's scoreboard and schedule",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Iowa found once on TeamRankings",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Iowa record on TeamRankings is up to date",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Iowa has ESPN FPI and SRS schedule ranks",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Boise State same games on ESPN's scoreboard and schedule",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Boise State found once on TeamRankings",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Boise State record on TeamRankings is up to date",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Boise State has ESPN FPI and SRS schedule ranks",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: ESPN FPI vs TeamRankings broadly agree on the field (rank correlation)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: ESPN FPI vs SRS broadly agree on the field (rank correlation)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: TeamRankings vs SRS broadly agree on the field (rank correlation)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: hashtag limit",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags or fewer",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_scatter.mp4: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_scatter.mp4: file size",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_scatter.mp4: duration",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_scatter.mp4: 1080x1920",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_scatter.mp4: has audio",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_scatter.mp4: H.264 video",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_scatter_cover.jpg: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_scatter_cover.jpg: dimensions",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_scatter_cover.jpg: not empty",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_scatter_cover.jpg: has visible content",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: hashtag limit",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags or fewer",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    }
+  ]
+}

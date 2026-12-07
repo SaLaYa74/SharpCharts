@@ -1,0 +1,128 @@
+{
+ "league": "cfb",
+ "what": "strength of schedule",
+ "teams": [
+  {
+   "label": "Georgia",
+   "names": [
+    "bulldogs",
+    "dawgs",
+    "georgia",
+    "georgia bulldogs",
+    "go dawgs",
+    "uga"
+   ],
+   "line": "(1) Georgia: schedule rank 12 of 138 (ESPN FPI 18th, TeamRankings 2nd, SRS 15th), +26.6 a game vs FBS teams."
+  },
+  {
+   "label": "Utah",
+   "names": [
+    "utah",
+    "utah utes",
+    "utes"
+   ],
+   "line": "(2) Utah: schedule rank 37 of 138 (ESPN FPI 54th, TeamRankings 25th, SRS 31st), +15.6 a game vs FBS teams."
+  },
+  {
+   "label": "Notre Dame",
+   "names": [
+    "fighting irish",
+    "irish",
+    "notre dame",
+    "notre dame fighting irish"
+   ],
+   "line": "(3) Notre Dame: schedule rank 42 of 138 (ESPN FPI 58th, TeamRankings 19th, SRS 50th), +26.1 a game vs FBS teams."
+  },
+  {
+   "label": "Wake Forest",
+   "names": [
+    "deacs",
+    "demon deacons",
+    "wake",
+    "wake forest",
+    "wake forest demon deacons"
+   ],
+   "line": "(4) Wake Forest: schedule rank 44 of 138 (ESPN FPI 49th, TeamRankings 20th, SRS 63rd), +21.7 a game vs FBS teams."
+  },
+  {
+   "label": "Texas",
+   "names": [
+    "hook 'em",
+    "hook em",
+    "longhorns",
+    "texas",
+    "texas longhorns"
+   ],
+   "line": "(5) Texas: schedule rank 1 of 138 (ESPN FPI 1st, TeamRankings 1st, SRS 1st), +12.2 a game vs FBS teams."
+  },
+  {
+   "label": "Tennessee",
+   "names": [
+    "go vols",
+    "tennessee",
+    "tennessee volunteers",
+    "vols",
+    "volunteers"
+   ],
+   "line": "(6) Tennessee: schedule rank 17 of 138 (ESPN FPI 23rd, TeamRankings 11th, SRS 17th), +13.8 a game vs FBS teams."
+  },
+  {
+   "label": "Miami",
+   "names": [
+    "hurricanes",
+    "miami",
+    "miami hurricanes",
+    "the u"
+   ],
+   "line": "(7) Miami: schedule rank 30 of 138 (ESPN FPI 31st, TeamRankings 10th, SRS 48th), +17.7 a game vs FBS teams."
+  },
+  {
+   "label": "BYU",
+   "names": [
+    "byu",
+    "byu cougars",
+    "cougars"
+   ],
+   "line": "(8) BYU: schedule rank 31 of 138 (ESPN FPI 42nd, TeamRankings 22nd, SRS 29th), +9.1 a game vs FBS teams."
+  },
+  {
+   "label": "Indiana",
+   "names": [
+    "hoosiers",
+    "indiana",
+    "indiana hoosiers"
+   ],
+   "line": "(9) Indiana: schedule rank 39 of 138 (ESPN FPI 51st, TeamRankings 21st, SRS 46th), +14.4 a game vs FBS teams."
+  },
+  {
+   "label": "Texas Tech",
+   "names": [
+    "red raiders",
+    "texas tech",
+    "texas tech red raiders",
+    "wreck 'em",
+    "wreck em"
+   ],
+   "line": "(10) Texas Tech: schedule rank 45 of 138 (ESPN FPI 55th, TeamRankings 30th, SRS 49th), +12.8 a game vs FBS teams."
+  },
+  {
+   "label": "Iowa",
+   "names": [
+    "hawkeyes",
+    "iowa",
+    "iowa hawkeyes"
+   ],
+   "line": "(11) Iowa: schedule rank 36 of 138 (ESPN FPI 44th, TeamRankings 23rd, SRS 42nd), +13.4 a game vs FBS teams."
+  },
+  {
+   "label": "Boise State",
+   "names": [
+    "boise st",
+    "boise state",
+    "boise state broncos",
+    "broncos"
+   ],
+   "line": "(12) Boise State: schedule rank 79 of 138 (ESPN FPI 86th, TeamRankings 72nd, SRS 79th), +12.1 a game vs FBS teams."
+  }
+ ]
+}

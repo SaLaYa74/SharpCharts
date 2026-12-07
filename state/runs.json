@@ -1659,10 +1659,20 @@
     "detail": "8 snapshot files",
     "status": "done"
   },
+  "2026-12-07:cfp_resume": {
+    "at": "2026-12-07T15:00-08:00",
+    "detail": "https://www.instagram.com/reel/Dgqj90OBh6n/",
+    "status": "posted"
+  },
   "2026-12-07:nba_scorers": {
     "at": "2026-12-07T09:30-08:00",
     "detail": "https://www.instagram.com/reel/Dgp-M-UqQ5Y/",
     "status": "posted"
+  },
+  "2026-12-07:sel_bracket": {
+    "at": "2026-12-07T15:00-08:00",
+    "detail": "cfp-sel-bracket-2026 already posted",
+    "status": "skipped"
   },
   "2026-12-07:sel_field": {
     "at": "2026-12-07T09:30-08:00",

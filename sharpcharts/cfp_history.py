@@ -147,22 +147,37 @@ def seasons_label(games):
 
 
 # ------------------------------------------------------------------ post 1: underdogs by round
-def upsets_card(title, hl, sub, note, rows, callout, source, p=1.0):
-    """rows: [dict(label, small, w, n)]: underdog wins w of n. Bars grow with p."""
+def upsets_card(title, hl, sub, note, rows, callout, now, source, p=1.0):
+    """rows: [dict(label, small, w, n, winners=[dict(seed, logo, name)])]: w upsets in n games, with the logos of the
+    teams that pulled them. now: this year's matchups [dict(a=dict(seed, logo, name), b=...)].
+    Dec 7 (owner): "I want to know immediately this is college football playoff talk" -> the CFP pill, logos on every
+    round, and this year's first round along the bottom (like the bye card's "This year's byes")."""
     css = f"""<style>
-.ud{{flex:1;display:flex;flex-direction:column;justify-content:center;gap:52px;margin-top:10px;min-height:0}}
-.un{{font-size:24px;font-weight:800;color:#6B7280;text-align:center;margin-top:12px}}
-.ur{{display:grid;grid-template-columns:300px 1fr 150px;align-items:center;gap:18px}}
-.ul{{font-family:"Baloo 2";font-weight:800;font-size:46px;line-height:1}}
+.upill{{align-self:center;background:{INK};color:#FDE047;font-family:"Baloo 2";font-weight:800;font-size:30px;
+        letter-spacing:2px;border-radius:999px;padding:6px 28px;margin-bottom:16px}}
+.ud{{flex:1;display:flex;flex-direction:column;justify-content:center;gap:30px;margin-top:8px;min-height:0}}
+.un{{font-size:24px;font-weight:800;color:#6B7280;text-align:center;margin-top:10px}}
+.ur{{display:grid;grid-template-columns:300px 1fr 150px;grid-template-rows:auto auto;align-items:center;column-gap:18px;row-gap:8px}}
+.ul{{grid-row:span 2;font-family:"Baloo 2";font-weight:800;font-size:46px;line-height:1}}
 .ul small{{display:block;font-family:Nunito;font-size:22px;color:#6B7280;margin-top:6px;font-weight:800}}
-.ut{{height:92px;background:#EEF0F4;border-radius:16px;overflow:hidden}}
+.ut{{height:78px;background:#EEF0F4;border-radius:16px;overflow:hidden}}
 .ub{{height:100%;border-radius:14px;display:flex;align-items:center;justify-content:flex-end;padding-right:16px;
-     font-family:"Baloo 2";font-weight:800;font-size:34px;color:#fff}}
-.uv{{font-family:"Baloo 2";font-weight:800;font-size:52px;text-align:right;line-height:1}}
+     font-family:"Baloo 2";font-weight:800;font-size:32px;color:#fff}}
+.uv{{font-family:"Baloo 2";font-weight:800;font-size:50px;text-align:right;line-height:1}}
 .uv small{{display:block;font-family:Nunito;font-size:20px;color:#6B7280;margin-top:4px}}
-.uc{{align-self:center;background:{INK};color:#fff;font-family:"Baloo 2";font-weight:800;font-size:44px;
-     border-radius:999px;padding:10px 40px;margin-top:6px}}
+.uw{{grid-column:2 / 4;display:flex;align-items:center;gap:12px;min-height:50px}}
+.uw span{{position:relative;width:50px;height:50px;display:flex;align-items:center;justify-content:center}}
+.uw b{{position:absolute;right:-8px;bottom:-6px;background:{ORANGE};color:#fff;font-family:"Baloo 2";font-size:17px;
+       line-height:1;border-radius:999px;padding:3px 7px}}
+.uw em{{font-style:normal;font-size:20px;font-weight:800;color:#6B7280;margin-right:2px}}
+.uc{{align-self:center;background:{INK};color:#fff;font-family:"Baloo 2";font-weight:800;font-size:40px;
+     border-radius:999px;padding:8px 36px;margin-top:8px}}
 .uc em{{font-style:normal;color:#FDE047}}
+.unl{{text-align:center;font-family:"Baloo 2";font-weight:800;font-size:30px;color:{INK};margin-top:22px}}
+.unow{{display:flex;justify-content:center;gap:14px;margin-top:10px}}
+.unow div{{display:flex;align-items:center;gap:6px;background:#fff;border-radius:16px;padding:8px 12px;
+           box-shadow:0 2px 10px rgba(31,41,55,.08);font-family:"Baloo 2";font-weight:800;font-size:24px;color:#6B7280}}
+.unow i{{width:54px;height:54px;display:flex;align-items:center;justify-content:center}}
 </style>"""
     out = []
     for k, r in enumerate(rows):
@@ -171,13 +186,22 @@ def upsets_card(title, hl, sub, note, rows, callout, source, p=1.0):
         col = ORANGE if pct > .5 else "#94A3B8"
         bar = (f'<div class="ub" style="width:{max(8, 100 * pct) * q:.1f}%;background:{col}">'
                f'{round(100 * pct) if pct >= .2 and q > .9 else ""}{"%" if pct >= .2 and q > .9 else ""}</div>')
+        logos = "".join(f'<span title="{escape(t["name"])}">{L._logo(t["logo"], t["name"], 50, 100)}<b>{t["seed"]}</b></span>'
+                        for t in r["winners"])
+        win = (f'<div class="uw" style="opacity:{min(1, q * 1.4):.2f}"><em>Upsets by:</em>{logos}</div>' if r["winners"] else
+               '<div class="uw"><em>No upsets yet</em></div>')
         out.append(f'<div class="ur"><div class="ul">{escape(r["label"])}<small>{escape(r["small"])}</small></div>'
                    f'<div class="ut">{bar}</div><div class="uv" style="color:{col if pct > .5 else INK}">{r["w"]} of {r["n"]}'
-                   f'<small>upsets</small></div></div>')
+                   f'<small>upsets</small></div>{win}</div>')
+    chips = "".join(f'<div><i>{L._logo(m["a"]["logo"], m["a"]["name"], 54, 100)}</i>{m["a"]["seed"]} v {m["b"]["seed"]}'
+                    f'<i>{L._logo(m["b"]["logo"], m["b"]["name"], 54, 100)}</i></div>' for m in now)
     fs, t = L._title(title, hl, size=88)
-    call = f'<div class="uc" style="opacity:{1 if p >= .97 else 0}">{callout}</div>'
-    body = (f'{css}<div class="t" style="--hl:{ORANGE};font-size:{fs}px">{t}</div><div class="s">{escape(sub)}</div>'
-            f'<div class="un">{escape(note)}</div><div class="ud">{"".join(out)}</div>{call}')
+    shown = 1 if p >= .97 else 0
+    body = (f'{css}<div class="upill">COLLEGE FOOTBALL PLAYOFF</div>'
+            f'<div class="t" style="--hl:{ORANGE};font-size:{fs}px">{t}</div><div class="s">{escape(sub)}</div>'
+            f'<div class="un">{escape(note)}</div><div class="ud">{"".join(out)}</div>'
+            f'<div class="uc" style="opacity:{shown}">{callout}</div>'
+            f'<div class="unl" style="opacity:{shown}">This year\'s first round:</div><div class="unow" style="opacity:{shown}">{chips}</div>')
     return L._page(body, True, source)
 
 
@@ -208,10 +232,12 @@ def cfp_upsets(out_dir, today=None):
                           f"{(g['dog'] if g['dog_won'] else g['fav'])['name']} won it all" for g in champs)
     # this year's first round, with each matchup's seed history
     S = {i: s for i, s in F["seeds"].items()}
-    pair_lines, replies = [], []
+    pair_lines, replies, now = [], [], []
     for e in fr:
         a, b = sorted((c["team"]["id"] for c in CP._sides(e)), key=lambda i: S.get(i, 99))
         sa, sb = S.get(a), S.get(b)
+        now.append({"a": {"seed": sa, "name": F["names"].get(a, a), "logo": logo_uri(a, "ncaa")},
+                    "b": {"seed": sb, "name": F["names"].get(b, b), "logo": logo_uri(b, "ncaa")}})
         if not rep.require(sa and sb and sa + sb == 17, f"upsets: {F['names'].get(a)} vs {F['names'].get(b)} is a 5-12/6-11/7-10/8-9 game", f"{sa} vs {sb}"):
             continue
         same = [g for g in games if g["round"] == 1 and (g["fav"]["seed"], g["dog"]["seed"]) == (sa, sb)]
@@ -222,12 +248,16 @@ def cfp_upsets(out_dir, today=None):
         for i, s, o, so_ in ((a, sa, b, sb), (b, sb, a, sa)):
             replies.append((i, F["names"][i], f"({s}) {F['names'][i]} vs ({so_}) {F['names'][o]} in the first round: since "
                             f"2024, {hist}. Upsets: {fr_w} of {fr_n} first-round games, {later_w} of {later_n} after that."))
+    win = lambda rd: [{"seed": g["dog"]["seed"], "name": g["dog"]["name"], "logo": logo_uri(g["dog"]["id"], "ncaa")}
+                      for g in sorted(games, key=lambda g: (g["season"], g["date"])) if g["round"] == rd and g["dog_won"]]
+    rows = [{"label": ROUNDS[1], "small": "5v12 · 6v11 · 7v10 · 8v9", "w": fr_w, "n": fr_n, "winners": win(1)},
+            {"label": ROUNDS[2], "small": "bye teams (1-4) play", "w": br[2][0], "n": br[2][1], "winners": win(2)},
+            {"label": ROUNDS[3], "small": "", "w": br[3][0], "n": br[3][1], "winners": win(3)},
+            {"label": ROUNDS[4], "small": "", "w": br[4][0], "n": br[4][1], "winners": win(4)}]
+    for r in rows:
+        rep.require(len(r["winners"]) == r["w"], f"upsets: {r['label']} logos match its upset count", f"{len(r['winners'])} vs {r['w']}")
     if not rep.ok:
         raise DataError("Upset history checks failed: " + "; ".join(i["detail"] for i in rep.blocked)[:300])
-    rows = [{"label": ROUNDS[1], "small": "5v12 · 6v11 · 7v10 · 8v9", "w": fr_w, "n": fr_n},
-            {"label": ROUNDS[2], "small": "bye teams (1-4) play", "w": br[2][0], "n": br[2][1]},
-            {"label": ROUNDS[3], "small": "", "w": br[3][0], "n": br[3][1]},
-            {"label": ROUNDS[4], "small": "", "w": br[4][0], "n": br[4][1]}]
     cap = "\n".join([
         f"Favorites have won {fr_n - fr_w} of {fr_n} first-round games in the 12-team playoff. After that, the higher-"
         f"numbered seed has won {later_w} of {later_n}. 👀", "",
@@ -246,7 +276,8 @@ def cfp_upsets(out_dir, today=None):
     callout = f"After round one: <em>{later_w} upsets in {later_n} games</em>"
     return _post(out_dir, key, "cfp_upsets", lambda p: upsets_card(
         "Favorites Win Round One.\n{hl}", "Then It's Chaos.", f"How often the upset happens · {yrs} playoffs",
-        "Upset = the higher-numbered seed wins (a 9 over an 8, a 12 over a 5)", rows, callout, "ESPN · checked vs Wikipedia brackets",
+        "Upset = the higher-numbered seed wins (a 9 over an 8, a 12 over a 5)", rows, callout,
+        sorted(now, key=lambda m: m["a"]["seed"]), "ESPN · checked vs Wikipedia brackets",
         p=p), cap, rep, hold=6.0)
 
 

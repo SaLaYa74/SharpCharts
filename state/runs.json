@@ -1664,6 +1664,11 @@
     "detail": "cfp-sel-field-2026 already posted",
     "status": "skipped"
   },
+  "2026-12-07:sel_grid": {
+    "at": "2026-12-07T13:00-08:00",
+    "detail": "cfp-sel-grid-2026 already posted",
+    "status": "skipped"
+  },
   "2026-12-07:sel_snub": {
     "at": "2026-12-07T11:33-08:00",
     "detail": "cfp-sel-snub-2026 already posted",

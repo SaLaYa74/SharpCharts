@@ -39,7 +39,10 @@ JOBS = [
     # Half the volume. Kept only what sparked reactions: NBA big-scorer nights (up to 949 reach), the logo scatters
     # (10.8 s watch, 6 comments), CFP rankings (440 avg + comments), Champions League giants (1,076). Everything else
     # (fantasy usage, margins, offense bars, Find Your Team boards: ~60-140 reach, no shares) retired.
-    Job("nba_scorers", "nba_scorers", EVERY_DAY, "09:30", live=True, start="2026-11-01", note="Reel: last night's top NBA scorers"),
+    # Dec 7 (Jarvis weekly review): trimmed from daily to Mon/Sat/Sun. 25 posts in 30 days averaged 428 reach, 4.4 s
+    # watch, ~0 shares, vs 1.5K-18.6K reach for the every-team charts; it was filling the 3-a-day cap on Tue/Wed/Thu.
+    # It stays on the days nothing else regularly posts so the page still shows up every day.
+    Job("nba_scorers", "nba_scorers", (MON, SAT, SUN), "09:30", live=True, start="2026-11-01", note="Reel: last night's top NBA scorers"),
     Job("st_scatter",  "st_scatter",  (WED,), "12:00", live=True, note="Reel: NFL offense vs defense, every team as a logo"),
     # Nov 29 roundtable: NFL home vs road margin chart, Saturdays (the NBA version got 15.8K views on Nov 24).
     Job("st_homeroad", "st_homeroad", (SAT,), "10:00", live=True, start="2026-12-05",
@@ -111,6 +114,11 @@ JOBS = [
     # (Selection Sunday) ranking. One post per ranking; idles after the season's last ranking.
     Job("cfp_resume",  "cfp_resume",  (WED, MON), "15:00", live=True, start="2026-12-02", big=True,
         note="Reel: who's beaten anybody good? CFP Top 25 record vs the rest of the Top 25"),
+    # Dec 7 (Jarvis weekly review): the NFL version of "who's beaten anybody good?" (college: 43K views, 33 comments;
+    # the owner's inspiration was an NFL chart with 8.3K likes). Contenders (.500+) by record vs teams with a winning
+    # record now. Thursday afternoon, before Thursday Night Football, once the week is complete through Monday night.
+    Job("st_resume",   "st_resume",   (THU,), "15:00", live=True, start="2026-12-10",
+        note="Reel: NFL who's beaten anybody good? Contenders' record vs teams with a winning record"),
     Job("cfp_scatter", "cfp_scatter", (THU,), "12:00", live=True, start="2026-11-19", big=True,
         note="Reel: CFP Top 25 national rank in total offense vs total defense, logo scatter (NCAA.com, checked vs "
              "ESPN box scores; falls back to points per game if the yards sources disagree)"),

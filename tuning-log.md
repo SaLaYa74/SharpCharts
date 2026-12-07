@@ -246,3 +246,30 @@ predictor once the game is over). All six are commented out in schedule.py with 
 **Watch:** today's cfp_scatter (Dec 3) vs Nov 19's 30.5K; Dec 5 checkpoint (followers 10 → 33 so far, recommend keeping
 the page); first st_homeroad Sat Dec 5; Selection Sunday Dec 6. nba_scorers is now the page's weakest daily slot
 (~400 reach): candidate for trimming at the Monday review if the scatters keep carrying the page.
+
+## 2026-12-07 (Mon, Jarvis full review) + Dec 5 checkpoint
+
+**Numbers:** followers **41** (10 at the Nov 14 reset, 28 on Nov 29). Account reach 103K in 28 days (56.8K in the last 7).
+Last 7 days: cfp_resume 43.1K views / 18.6K reach / 33 comments / 16.8 s watch (page best); st_homeroad (first run, Sat)
+31.8K / 13.8K / 33 shares; nba_homeroad 31.1K / 14.3K / 116 shares; cfp_scatter 17.9K; sel_field 12.3K / 17 shares;
+st_scatter 5.6K; sel_snub 2.6K; sel_grid 775; sel_bracket 630; nba_scatter 315 (4-week avg 3.2K); nba_scorers avg 524
+views, 5 s watch, 0 shares. Followers per 1K reach this week: ~0.23 (13 new on 56.8K).
+**Dec 5 checkpoint verdict:** not flat. Reach per post is ~10-100x the Nov 14 baseline (110-140) and followers went
+10 → 41. Recommendation: keep the page, scatter/"every team on one chart" led. No pause.
+**Health:** no errors or blocks since the Dec 3 usc_ucla fix. sel_grid retried 4 times on Sunday (media re-committed
+13:00-14:00) and posted once at 14:03; no duplicate on Instagram.
+
+**Changed:**
+1. New `st_resume` (Thu 3pm PT from Dec 10): NFL "Who's Beaten Anybody Good?" Every team at .500 or better by its
+   record vs teams with a winning record now (the college version is the page's best post; the owner's Dec 1
+   inspiration was an NFL chart like this). Bars = win % vs winning teams, green winning / blue even / red losing; the
+   left column is each team's overall record. Checks: nflverse finals verified vs ESPN; each team's split adds up to its
+   record; league-wide wins over winning teams = losses by winning teams (and the reverse). Test build (thru Week 12):
+   687 checks, 0 blocking. Hand-checked 49ers 5-0 (beat LAR, DEN, SEA twice, MIN; lost only at ATL, a losing team) and
+   Broncos 5-3 (beat JAX, LAR, SEA, KC, CAR; lost to KC, SF, PIT). resume.chart gained kw / pct / rh options; the college
+   chart's defaults are unchanged.
+2. `nba_scorers` trimmed from daily to Mon/Sat/Sun: 25 posts in 30 days, 428 avg reach, 4.4 s watch, 0.2 shares vs
+   1.5K-18.6K reach for every other live format. It was taking one of the 3 daily slots on Tue/Wed/Thu.
+
+**Watch Thu Dec 10:** first st_resume vs the college résumé (43K) and st_homeroad (31.8K); last cfp_scatter on the final
+ranking; sos_scatter (today) finishing inside its Actions run (took ~15 min locally); nba_scatter (Fri) after its 315.

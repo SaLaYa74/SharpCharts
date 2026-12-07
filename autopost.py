@@ -134,6 +134,8 @@ class Runner:
             return RZ.BUILDERS[job.builder](out_dir)
         if job.builder in ST.BUILDERS_CTX:
             return ST.BUILDERS_CTX[job.builder](self.ctx, out_dir)
+        if job.builder in RZ.BUILDERS_CTX:                      # Dec 7: NFL "who's beaten anybody good?"
+            return RZ.BUILDERS_CTX[job.builder](self.ctx, out_dir)
         if job.builder in HOL.BUILDERS_CTX:
             return HOL.BUILDERS_CTX[job.builder](self.ctx, out_dir)
         if job.builder in NEWS.BUILDERS_CTX:
@@ -255,7 +257,7 @@ class Runner:
 
 def has_builder(name):
     """True if Runner.build can find this builder (keep in step with Runner.build)."""
-    return name == "archive" or any(name in m for m in (CFP.BUILDERS, UCL.BUILDERS, S.BUILDERS, NBA.BUILDERS, ST.BUILDERS, RIV.BUILDERS, RZ.BUILDERS, HOL.BUILDERS_CTX, NEWS.BUILDERS_CTX,
+    return name == "archive" or any(name in m for m in (CFP.BUILDERS, UCL.BUILDERS, S.BUILDERS, NBA.BUILDERS, ST.BUILDERS, RIV.BUILDERS, RZ.BUILDERS, RZ.BUILDERS_CTX, HOL.BUILDERS_CTX, NEWS.BUILDERS_CTX,
                                                         ST.BUILDERS_CTX, V2.BUILDERS, R.BUILDERS, P.BUILDERS))
 
 

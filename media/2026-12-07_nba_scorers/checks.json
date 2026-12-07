@@ -1,0 +1,440 @@
+{
+  "subject": "stats nba scorers",
+  "counts": {
+    "pass": 86,
+    "warn": 0,
+    "block": 0
+  },
+  "checks": [
+    {
+      "status": "pass",
+      "check": "PHX@HOU 2026-12-06: home score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHX@HOU 2026-12-06: away score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHX@HOU 2026-12-06: has a winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "MIL@UTAH 2026-12-06: home score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "MIL@UTAH 2026-12-06: away score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "MIL@UTAH 2026-12-06: has a winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@CLE 2026-12-06: home score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@CLE 2026-12-06: away score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@CLE 2026-12-06: has a winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "WSH@NY 2026-12-06: home score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "WSH@NY 2026-12-06: away score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "WSH@NY 2026-12-06: has a winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAC@MIN 2026-12-06: home score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAC@MIN 2026-12-06: away score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAC@MIN 2026-12-06: has a winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAL@OKC 2026-12-06: home score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAL@OKC 2026-12-06: away score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAL@OKC 2026-12-06: has a winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "SAC@DEN 2026-12-06: home score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "SAC@DEN 2026-12-06: away score equals its quarter scores",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "SAC@DEN 2026-12-06: has a winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHX@HOU 2026-12-06: box score for both teams",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHX@HOU 2026-12-06: PHX box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHX@HOU 2026-12-06: PHX player points add up to 110",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHX@HOU 2026-12-06: PHX top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHX@HOU 2026-12-06: HOU box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHX@HOU 2026-12-06: HOU player points add up to 121",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "PHX@HOU 2026-12-06: HOU top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "MIL@UTAH 2026-12-06: box score for both teams",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "MIL@UTAH 2026-12-06: MIL box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "MIL@UTAH 2026-12-06: MIL player points add up to 109",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "MIL@UTAH 2026-12-06: MIL top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "MIL@UTAH 2026-12-06: UTAH box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "MIL@UTAH 2026-12-06: UTAH player points add up to 136",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "MIL@UTAH 2026-12-06: UTAH top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@CLE 2026-12-06: box score for both teams",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@CLE 2026-12-06: ORL box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@CLE 2026-12-06: ORL player points add up to 118",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@CLE 2026-12-06: ORL top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@CLE 2026-12-06: CLE box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@CLE 2026-12-06: CLE player points add up to 105",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ORL@CLE 2026-12-06: CLE top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "WSH@NY 2026-12-06: box score for both teams",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "WSH@NY 2026-12-06: WSH box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "WSH@NY 2026-12-06: WSH player points add up to 115",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "WSH@NY 2026-12-06: WSH top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "WSH@NY 2026-12-06: NY box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "WSH@NY 2026-12-06: NY player points add up to 112",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "WSH@NY 2026-12-06: NY top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAC@MIN 2026-12-06: box score for both teams",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAC@MIN 2026-12-06: LAC box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAC@MIN 2026-12-06: LAC player points add up to 104",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAC@MIN 2026-12-06: LAC top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAC@MIN 2026-12-06: MIN box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAC@MIN 2026-12-06: MIN player points add up to 105",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAC@MIN 2026-12-06: MIN top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAL@OKC 2026-12-06: box score for both teams",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAL@OKC 2026-12-06: LAL box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAL@OKC 2026-12-06: LAL player points add up to 117",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAL@OKC 2026-12-06: LAL top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAL@OKC 2026-12-06: OKC box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAL@OKC 2026-12-06: OKC player points add up to 113",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "LAL@OKC 2026-12-06: OKC top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "SAC@DEN 2026-12-06: box score for both teams",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "SAC@DEN 2026-12-06: SAC box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "SAC@DEN 2026-12-06: SAC player points add up to 102",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "SAC@DEN 2026-12-06: SAC top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "SAC@DEN 2026-12-06: DEN box score has points",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "SAC@DEN 2026-12-06: DEN player points add up to 115",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "SAC@DEN 2026-12-06: DEN top scorer matches ESPN's scoreboard",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "box scores loaded for every final",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers.mp4: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers.mp4: file size",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers.mp4: duration",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers.mp4: 1080x1920",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers.mp4: has audio",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers.mp4: H.264 video",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers_cover.jpg: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers_cover.jpg: dimensions",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers_cover.jpg: not empty",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "nba_scorers_cover.jpg: has visible content",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: hashtag limit",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags or fewer",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    }
+  ]
+}

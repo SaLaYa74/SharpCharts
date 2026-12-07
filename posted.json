@@ -961,6 +961,16 @@
     "scheduled": "10:00",
     "trial": false
   },
+  "cfp-sos-scatter-2026-story": {
+    "images": 1,
+    "job": "sos_scatter_story",
+    "media": "story",
+    "media_id": "18107489324571909",
+    "permalink": null,
+    "posted_at": "2026-12-07T18:30:42+00:00",
+    "scheduled": "10:20",
+    "trial": false
+  },
   "cfp-yards-2026-11-24": {
     "images": 1,
     "job": "cfp_scatter",

@@ -1648,5 +1648,10 @@
     "at": "2026-12-06T13:15-08:00",
     "detail": "https://www.instagram.com/reel/DgnzGhmxSVF/",
     "status": "posted"
+  },
+  "2026-12-07:archive_am": {
+    "at": "2026-12-07T06:00-08:00",
+    "detail": "8 snapshot files",
+    "status": "done"
   }
 }

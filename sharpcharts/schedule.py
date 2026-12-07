@@ -81,7 +81,7 @@ JOBS = [
     Job("sel_bracket", "sel_bracket", (SUN, MON), "15:00", live=True, start="2026-12-06", big=True,
         note="Reel: Selection Sunday, all four first-round games on paper + upset alerts + byes"),
     # Nov 29 roundtable (owner: "Apply all"): one chart per playoff game day instead of a card per game (single-game
-    # cards: 240-740 views; everyone-on-one-chart scatters: 8-32K). Title game day falls back to the head-to-head card.
+    # cards: 240-740 views; everyone-on-one-chart scatters: 8-32K). Title game day: no post (Dec 7, owner dropped the head-to-head card).
     Job("cfp_day",     "cfp_day",     EVERY_DAY, "08:00", live=True, start="2026-12-18", big=True,
         note="Reel: playoff game day, every team still alive on the offense vs defense scatter + today's games"),
     # Nov 25 (owner: "a post about USC versus UCLA and show the odds... with and without Ty Dieffenbach"; "post it at

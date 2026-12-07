@@ -4,7 +4,7 @@ Sunday"; "each playoff game day, a head-to-head card"; "cause debates, stir up c
   sel_field     Selection Sunday: the 12-team field on the total offense vs total defense scatter.
   sel_snub      Selection Sunday: the highest-ranked team left OUT vs the lowest-ranked team that got IN, head to head.
   sel_bracket   Selection Sunday evening: all four first-round games, each side's edge, upset alerts, the byes.
-  cfp_game1..4  Each playoff game day: one head-to-head card per game (in kickoff order), before kickoff.
+  cfp_game1..4  RETIRED (no jobs; owner, Dec 7): one head-to-head card per game. Head-to-head cards lose every time.
 
 How the field is checked before anything posts:
   - ESPN's scoreboard lists the four first-round games (teams fill in when the bracket is announced; until then the
@@ -438,7 +438,7 @@ def cfp_day(out_dir, today=None):
     """Nov 29 roundtable (owner: "Apply all"): ONE post per playoff game day instead of a head-to-head card per game
     (single-game cards got 240-740 views over Thanksgiving week; the everyone-on-one-chart scatters got 8-32K).
     Every team still alive on the total offense vs total defense scatter, today's games in the caption. With fewer
-    than 4 teams left (the title game) it falls back to the head-to-head card."""
+    than 4 teams left (the title game) it posts nothing: head-to-head cards are retired (owner, Dec 7)."""
     today = today or _today()
     y = _season(today)
     games = sorted((e for e in cfp_games(today) if _known(e)), key=lambda e: e["date"])
@@ -459,7 +459,9 @@ def cfp_day(out_dir, today=None):
                 out |= {c["team"]["id"] for c in _sides(e) if not c.get("winner")}
     alive = [i for i in F["field"] if i not in out]
     if len(alive) < 4:
-        return cfp_gameday(out_dir, 0, today)
+        # Dec 7 (owner: "Yes, drop it"): head-to-head cards have lost every time (Thanksgiving 240-740 views, Selection
+        # Sunday's USC-vs-Boise card 2.8K vs the 12-team scatter's 15.9K), so title game day gets no card.
+        raise NoContent("Title game day: no head-to-head card (owner, Dec 7).")
     rep = C.Report(f"cfp day {today}")
     today_ids = {c["team"]["id"] for e in games for c in _sides(e)}
     rep.require(today_ids <= set(alive), "playoff: today's teams are all still alive", f"{today_ids - set(alive)}")

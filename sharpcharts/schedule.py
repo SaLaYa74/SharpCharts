@@ -82,6 +82,12 @@ JOBS = [
         note="Reel: Selection Sunday, all four first-round games on paper + upset alerts + byes"),
     # Nov 29 roundtable (owner: "Apply all"): one chart per playoff game day instead of a card per game (single-game
     # cards: 240-740 views; everyone-on-one-chart scatters: 8-32K). Title game day: no post (Dec 7, owner dropped the head-to-head card).
+    # Dec 7 (owner: "a historical trend analysis of what seeds win what games"; "Build both"): every game of every
+    # completed 12-team playoff, seeds and scores checked ESPN vs Wikipedia. Each refuses once its round has started.
+    Job("cfp_upsets",  "cfp_upsets",  (THU, FRI), "12:00", live=True, start="2026-12-17", big=True,
+        note="Reel: Favorites win round one, then it's chaos: how often the higher-numbered seed wins, by round"),
+    Job("cfp_byes",    "cfp_byes",    (TUE, WED), "12:00", live=True, start="2026-12-29", big=True,
+        note="Reel: Teams with a bye are 1-7 in their first playoff game, plus this year's byes"),
     Job("cfp_day",     "cfp_day",     EVERY_DAY, "08:00", live=True, start="2026-12-18", big=True,
         note="Reel: playoff game day, every team still alive on the offense vs defense scatter + today's games"),
     # Nov 25 (owner: "a post about USC versus UCLA and show the odds... with and without Ty Dieffenbach"; "post it at

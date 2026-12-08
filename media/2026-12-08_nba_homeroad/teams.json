@@ -1,0 +1,281 @@
+{
+ "league": "nba",
+ "what": "home vs road margin",
+ "teams": [
+  {
+   "label": "Pistons",
+   "names": [
+    "detroit",
+    "detroit pistons",
+    "pistons"
+   ],
+   "line": "Pistons: +2.5 a game at home, +7.5 on the road (good everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Celtics",
+   "names": [
+    "boston",
+    "boston celtics",
+    "celtics"
+   ],
+   "line": "Celtics: +10.3 a game at home, +7.1 on the road (good everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Knicks",
+   "names": [
+    "knicks",
+    "new york",
+    "new york knicks"
+   ],
+   "line": "Knicks: +4.8 a game at home, +0.6 on the road (good everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "76ers",
+   "names": [
+    "76ers",
+    "philadelphia",
+    "philadelphia 76ers",
+    "sixers"
+   ],
+   "line": "76ers: +3.2 a game at home, -0.2 on the road (only good at home, thru Dec\u00a07)."
+  },
+  {
+   "label": "Spurs",
+   "names": [
+    "san antonio",
+    "san antonio spurs",
+    "spurs"
+   ],
+   "line": "Spurs: +10.8 a game at home, +9.9 on the road (good everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Thunder",
+   "names": [
+    "okc",
+    "oklahoma city",
+    "oklahoma city thunder",
+    "thunder"
+   ],
+   "line": "Thunder: +5.9 a game at home, -1.6 on the road (only good at home, thru Dec\u00a07)."
+  },
+  {
+   "label": "Magic",
+   "names": [
+    "magic",
+    "orlando",
+    "orlando magic"
+   ],
+   "line": "Magic: -9.1 a game at home, +2.4 on the road (better on the road, thru Dec\u00a07)."
+  },
+  {
+   "label": "Hawks",
+   "names": [
+    "atlanta",
+    "atlanta hawks",
+    "hawks"
+   ],
+   "line": "Hawks: +0.9 a game at home, +5.4 on the road (good everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Wizards",
+   "names": [
+    "washington",
+    "washington wizards",
+    "wizards"
+   ],
+   "line": "Wizards: -6.5 a game at home, -6.1 on the road (outscored everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Bucks",
+   "names": [
+    "bucks",
+    "milwaukee",
+    "milwaukee bucks"
+   ],
+   "line": "Bucks: -7.6 a game at home, -11.7 on the road (outscored everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Heat",
+   "names": [
+    "heat",
+    "miami",
+    "miami heat"
+   ],
+   "line": "Heat: +4.5 a game at home, -4.4 on the road (only good at home, thru Dec\u00a07)."
+  },
+  {
+   "label": "Wolves",
+   "names": [
+    "minnesota",
+    "minnesota timberwolves",
+    "timberwolves",
+    "wolves"
+   ],
+   "line": "Wolves: +9.7 a game at home, +8.7 on the road (good everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Nets",
+   "names": [
+    "brooklyn",
+    "brooklyn nets",
+    "nets"
+   ],
+   "line": "Nets: -11.5 a game at home, -2.9 on the road (outscored everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Hornets",
+   "names": [
+    "charlotte",
+    "charlotte hornets",
+    "hornets"
+   ],
+   "line": "Hornets: -8.9 a game at home, -7.0 on the road (outscored everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Raptors",
+   "names": [
+    "raptors",
+    "toronto",
+    "toronto raptors"
+   ],
+   "line": "Raptors: +5.5 a game at home, -4.1 on the road (only good at home, thru Dec\u00a07)."
+  },
+  {
+   "label": "Bulls",
+   "names": [
+    "bulls",
+    "chicago",
+    "chicago bulls"
+   ],
+   "line": "Bulls: -3.4 a game at home, -10.2 on the road (outscored everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Grizzlies",
+   "names": [
+    "grizzlies",
+    "memphis",
+    "memphis grizzlies"
+   ],
+   "line": "Grizzlies: +6.7 a game at home, +7.7 on the road (good everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Jazz",
+   "names": [
+    "jazz",
+    "utah",
+    "utah jazz"
+   ],
+   "line": "Jazz: -4.7 a game at home, -6.0 on the road (outscored everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Pelicans",
+   "names": [
+    "new orleans",
+    "new orleans pelicans",
+    "pelicans"
+   ],
+   "line": "Pelicans: -4.1 a game at home, -9.6 on the road (outscored everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Pacers",
+   "names": [
+    "indiana",
+    "indiana pacers",
+    "pacers"
+   ],
+   "line": "Pacers: -2.4 a game at home, +0.3 on the road (better on the road, thru Dec\u00a07)."
+  },
+  {
+   "label": "Rockets",
+   "names": [
+    "houston",
+    "houston rockets",
+    "rockets"
+   ],
+   "line": "Rockets: +11.6 a game at home, +5.7 on the road (good everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Mavericks",
+   "names": [
+    "dallas",
+    "dallas mavericks",
+    "mavericks"
+   ],
+   "line": "Mavericks: +3.6 a game at home, -6.0 on the road (only good at home, thru Dec\u00a07)."
+  },
+  {
+   "label": "Lakers",
+   "names": [
+    "lakers",
+    "lal",
+    "los angeles",
+    "los angeles lakers"
+   ],
+   "line": "Lakers: +6.5 a game at home, +5.0 on the road (good everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Warriors",
+   "names": [
+    "dubs",
+    "golden state",
+    "golden state warriors",
+    "warriors"
+   ],
+   "line": "Warriors: +11.4 a game at home, -13.0 on the road (only good at home, thru Dec\u00a07)."
+  },
+  {
+   "label": "Blazers",
+   "names": [
+    "blazers",
+    "portland",
+    "portland trail blazers",
+    "trail blazers"
+   ],
+   "line": "Blazers: +4.0 a game at home, +6.8 on the road (good everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Suns",
+   "names": [
+    "phoenix",
+    "phoenix suns",
+    "suns"
+   ],
+   "line": "Suns: +0.0 a game at home, -3.8 on the road (outscored everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Clippers",
+   "names": [
+    "clippers",
+    "la clippers"
+   ],
+   "line": "Clippers: -0.2 a game at home, -10.1 on the road (outscored everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Kings",
+   "names": [
+    "kings",
+    "sacramento",
+    "sacramento kings"
+   ],
+   "line": "Kings: -12.1 a game at home, -14.3 on the road (outscored everywhere, thru Dec\u00a07)."
+  },
+  {
+   "label": "Cavaliers",
+   "names": [
+    "cavaliers",
+    "cleveland",
+    "cleveland cavaliers"
+   ],
+   "line": "Cavaliers: +1.2 a game at home, -3.1 on the road (only good at home, thru Dec\u00a07)."
+  },
+  {
+   "label": "Nuggets",
+   "names": [
+    "denver",
+    "denver nuggets",
+    "nuggets"
+   ],
+   "line": "Nuggets: -0.9 a game at home, -1.1 on the road (outscored everywhere, thru Dec\u00a07)."
+  }
+ ]
+}

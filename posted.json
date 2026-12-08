@@ -1501,6 +1501,16 @@
     "scheduled": "15:00",
     "trial": false
   },
+  "nba-2027-w2650-homeroad": {
+    "images": 1,
+    "job": "nba_homeroad",
+    "media": "reel",
+    "media_id": "18098419157180989",
+    "permalink": "https://www.instagram.com/reel/DgtIwy5BNMB/",
+    "posted_at": "2026-12-08T23:02:13+00:00",
+    "scheduled": "15:00",
+    "trial": false
+  },
   "news-2026-11-25-mccarthy-ou": {
     "images": 1,
     "job": "mccarthy_ou",

@@ -871,6 +871,16 @@
     "scheduled": "10:00",
     "trial": false
   },
+  "cfb-conf-vs-p4-2026-story": {
+    "images": 1,
+    "job": "sos_conf_story",
+    "media": "story",
+    "media_id": "18212756674370132",
+    "permalink": null,
+    "posted_at": "2026-12-08T18:30:43+00:00",
+    "scheduled": "10:20",
+    "trial": false
+  },
   "cfp-rankings-2026-11-03": {
     "images": 1,
     "job": "cfp_rankings",

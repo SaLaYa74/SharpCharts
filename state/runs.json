@@ -1709,9 +1709,19 @@
     "detail": "https://www.instagram.com/reel/DgsmfcqPA6l/",
     "status": "posted"
   },
+  "2026-12-08:sos_conf_story": {
+    "at": "2026-12-08T10:30-08:00",
+    "detail": "cfb-conf-vs-p4-2026-story",
+    "status": "posted"
+  },
   "2026-12-08:sos_scatter": {
     "at": "2026-12-08T10:00-08:00",
     "detail": "cfp-sos-scatter-2026 already posted",
+    "status": "skipped"
+  },
+  "2026-12-08:sos_scatter_story": {
+    "at": "2026-12-08T10:30-08:00",
+    "detail": "cfp-sos-scatter-2026-story already posted",
     "status": "skipped"
   }
 }

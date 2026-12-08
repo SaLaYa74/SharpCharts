@@ -18,6 +18,8 @@ OPENERS = {
     ],
 }
 
+GENERIC_TITLES = {"College football Saturday 🏈", "MLB tonight ⚾", "MLB playoffs tonight ⚾"}
+
 # Save/share prompt on every post: saves and shares are what push a post to non-followers.
 SAVE_SHARE = {
     "fantasy": ["📌 Save this for waivers. 📤 Send it to your league chat.",
@@ -42,7 +44,9 @@ def humanize(key, caption):
     h = int(hashlib.sha256(key.encode()).hexdigest(), 16)
     lines = [l for l in caption.split("\n") if not l.startswith("👉")]   # Instagram already shows Follow
     head = []
-    if kind in OPENERS:                 # their first line is a generic title; a person-sounding line replaces it
+    # Dec 8: only replace the line when it really is one of the generic titles (sports.py). Other keys contain "cfb"
+    # too (cfb-conf-vs-p4, cfb-2026-usc-ucla-*) and their first line is the hook; it must never be swapped out.
+    if kind in OPENERS and lines and lines[0].strip() in GENERIC_TITLES:
         head = [OPENERS[kind][h % len(OPENERS[kind])], ""]
         lines = lines[1:]
         while lines and not lines[0].strip():

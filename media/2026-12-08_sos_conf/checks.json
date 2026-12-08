@@ -1,0 +1,2205 @@
+{
+  "subject": "sos conference",
+  "counts": {
+    "pass": 430,
+    "warn": 9,
+    "block": 0
+  },
+  "checks": [
+    {
+      "status": "pass",
+      "check": "sos: USC record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: USC games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: USC points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: San Jos\u00e9 State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: San Jos\u00e9 State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: San Jos\u00e9 State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: TCU record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: TCU games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: TCU points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: North Carolina record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: North Carolina games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: North Carolina points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Virginia record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Virginia games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Virginia points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: NC State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: NC State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "warn",
+      "check": "sos: NC State points match NCAA.com exactly",
+      "detail": "ESPN 325-327 vs NCAA.com 325-321"
+    },
+    {
+      "status": "pass",
+      "check": "sos: North Dakota State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: North Dakota State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "warn",
+      "check": "sos: North Dakota State points match NCAA.com exactly",
+      "detail": "ESPN 370-206 vs NCAA.com 368-206"
+    },
+    {
+      "status": "pass",
+      "check": "sos: Jacksonville State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Jacksonville State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Jacksonville State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Eastern Michigan record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Eastern Michigan games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "warn",
+      "check": "sos: Eastern Michigan points match NCAA.com exactly",
+      "detail": "ESPN 243-312 vs NCAA.com 243-306"
+    },
+    {
+      "status": "pass",
+      "check": "sos: Sacramento State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Sacramento State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Sacramento State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Stanford record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Stanford games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Stanford points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Hawai'i record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Hawai'i games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Hawai'i points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Florida State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Florida State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Florida State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: New Mexico State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: New Mexico State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: New Mexico State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UNLV record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UNLV games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UNLV points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Memphis record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Memphis games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Memphis points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Utah record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Utah games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Utah points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Missouri record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Missouri games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "warn",
+      "check": "sos: Missouri points match NCAA.com exactly",
+      "detail": "ESPN 352-277 vs NCAA.com 352-271"
+    },
+    {
+      "status": "pass",
+      "check": "sos: Rutgers record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Rutgers games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Rutgers points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Massachusetts record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Massachusetts games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Massachusetts points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UCF record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UCF games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UCF points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Wake Forest record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Wake Forest games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Wake Forest points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Akron record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Akron games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Akron points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Delaware record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Delaware games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Delaware points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Kennesaw State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Kennesaw State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Kennesaw State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Buffalo record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Buffalo games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Buffalo points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia Tech record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia Tech games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia Tech points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Colorado record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Colorado games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Colorado points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Minnesota record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Minnesota games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Minnesota points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Illinois record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Illinois games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Illinois points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UAB record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UAB games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UAB points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Miami record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Miami games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Miami points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Oklahoma record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Oklahoma games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Oklahoma points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UTEP record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UTEP games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UTEP points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Fresno State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Fresno State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Fresno State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Purdue record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Purdue games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Purdue points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Kansas record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Kansas games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Kansas points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Michigan State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Michigan State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Michigan State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Toledo record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Toledo games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Toledo points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Ohio State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Ohio State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Ohio State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Ball State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Ball State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Ball State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Oregon record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Oregon games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Oregon points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Boise State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Boise State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Boise State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Indiana record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Indiana games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Indiana points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: North Texas record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: North Texas games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: North Texas points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas A&M record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas A&M games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas A&M points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Missouri State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Missouri State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Missouri State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: LSU record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: LSU games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: LSU points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Clemson record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Clemson games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Clemson points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas Tech record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas Tech games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Texas Tech points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Alabama record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Alabama games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Alabama points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: East Carolina record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: East Carolina games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: East Carolina points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: BYU record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: BYU games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: BYU points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Michigan record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Michigan games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Michigan points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Western Michigan record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Western Michigan games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Western Michigan points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Penn State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Penn State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Penn State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Marshall record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Marshall games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Marshall points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Tennessee record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Tennessee games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Tennessee points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Iowa record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Iowa games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Iowa points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Northern Illinois record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Northern Illinois games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Northern Illinois points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Houston record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Houston games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Houston points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Oregon State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Oregon State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Oregon State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: West Virginia record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: West Virginia games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: West Virginia points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Coastal Carolina record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Coastal Carolina games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Coastal Carolina points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Syracuse record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Syracuse games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Syracuse points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Nebraska record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Nebraska games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Nebraska points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Ohio record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Ohio games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Ohio points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UConn record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UConn games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UConn points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Army record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Army games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Army points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Bowling Green record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Bowling Green games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Bowling Green points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: James Madison record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: James Madison games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: James Madison points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Liberty record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Liberty games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Liberty points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Pittsburgh record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Pittsburgh games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Pittsburgh points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Miami (OH) record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Miami (OH) games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Miami (OH) points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: South Carolina record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: South Carolina games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: South Carolina points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Kent State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Kent State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Kent State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Kentucky record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Kentucky games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Kentucky points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Iowa State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Iowa State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Iowa State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Air Force record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Air Force games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Air Force points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Temple record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Temple games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Temple points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Auburn record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Auburn games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Auburn points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Baylor record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Baylor games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Baylor points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Cincinnati record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Cincinnati games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Cincinnati points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Boston College record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Boston College games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "warn",
+      "check": "sos: Boston College points match NCAA.com exactly",
+      "detail": "ESPN 242-344 vs NCAA.com 240-344"
+    },
+    {
+      "status": "pass",
+      "check": "sos: Duke record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Duke games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Duke points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Tulane record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Tulane games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Tulane points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Charlotte record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Charlotte games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Charlotte points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Navy record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Navy games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Navy points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UTSA record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UTSA games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UTSA points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: App State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: App State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: App State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Tulsa record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Tulsa games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Tulsa points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Oklahoma State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Oklahoma State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Oklahoma State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Arkansas record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Arkansas games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Arkansas points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Southern Miss record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Southern Miss games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Southern Miss points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Colorado State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Colorado State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Colorado State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Wyoming record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Wyoming games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Wyoming points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Old Dominion record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Old Dominion games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "warn",
+      "check": "sos: Old Dominion points match NCAA.com exactly",
+      "detail": "ESPN 199-314 vs NCAA.com 199-308"
+    },
+    {
+      "status": "pass",
+      "check": "sos: Vanderbilt record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Vanderbilt games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "warn",
+      "check": "sos: Vanderbilt points match NCAA.com exactly",
+      "detail": "ESPN 252-346 vs NCAA.com 250-346"
+    },
+    {
+      "status": "pass",
+      "check": "sos: Kansas State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Kansas State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Kansas State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Utah State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Utah State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Utah State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Arkansas State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Arkansas State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Arkansas State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Rice record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Rice games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Rice points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: South Florida record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: South Florida games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: South Florida points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Florida International record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Florida International games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Florida International points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia Southern record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia Southern games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Georgia Southern points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: South Alabama record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: South Alabama games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: South Alabama points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Troy record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Troy games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Troy points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Sam Houston record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Sam Houston games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Sam Houston points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Mississippi State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Mississippi State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Mississippi State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UL Monroe record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UL Monroe games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UL Monroe points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Virginia Tech record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Virginia Tech games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Virginia Tech points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Louisiana Tech record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Louisiana Tech games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Louisiana Tech points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Florida record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Florida games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Florida points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Florida Atlantic record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Florida Atlantic games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Florida Atlantic points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Middle Tennessee record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Middle Tennessee games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Middle Tennessee points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Maryland record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Maryland games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "warn",
+      "check": "sos: Maryland points match NCAA.com exactly",
+      "detail": "ESPN 320-365 vs NCAA.com 318-365"
+    },
+    {
+      "status": "pass",
+      "check": "sos: Northwestern record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Northwestern games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Northwestern points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Louisiana record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Louisiana games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Louisiana points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Arizona record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Arizona games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Arizona points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: San Diego State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: San Diego State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: San Diego State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Arizona State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Arizona State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Arizona State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: New Mexico record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: New Mexico games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: New Mexico points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Central Michigan record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Central Michigan games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Central Michigan points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: California record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: California games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: California points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UCLA record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UCLA games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: UCLA points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Nevada record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Nevada games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "warn",
+      "check": "sos: Nevada points match NCAA.com exactly",
+      "detail": "ESPN 245-261 vs NCAA.com 245-255"
+    },
+    {
+      "status": "pass",
+      "check": "sos: Western Kentucky record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Western Kentucky games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Western Kentucky points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Notre Dame record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Notre Dame games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Notre Dame points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Wisconsin record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Wisconsin games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Wisconsin points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Ole Miss record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Ole Miss games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Ole Miss points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Louisville record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Louisville games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Louisville points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Washington record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Washington games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Washington points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Washington State record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Washington State games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Washington State points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: SMU record matches NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: SMU games match NCAA.com, points within 8",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: SMU points match NCAA.com exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: nearly every FBS team found on NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: every team's conference matches ESPN's standings",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: a full FBS season",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: Notre Dame found (independent)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos: every conference has games vs Power 4 teams",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: hashtag limit",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags or fewer",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf.mp4: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf.mp4: file size",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf.mp4: duration",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf.mp4: 1080x1920",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf.mp4: has audio",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf.mp4: H.264 video",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf_cover.jpg: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf_cover.jpg: dimensions",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf_cover.jpg: not empty",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf_cover.jpg: has visible content",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: hashtag limit",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags or fewer",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    }
+  ]
+}

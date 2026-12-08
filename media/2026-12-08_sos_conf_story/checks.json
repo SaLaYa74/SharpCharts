@@ -1,0 +1,55 @@
+{
+  "subject": "sos_conf story",
+  "counts": {
+    "pass": 9,
+    "warn": 0,
+    "block": 0
+  },
+  "checks": [
+    {
+      "status": "pass",
+      "check": "story: the post's cover is saved",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf_story.png: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf_story.png: dimensions",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf_story.png: not empty",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf_story.png: has visible content",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf_story.jpg: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf_story.jpg: dimensions",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf_story.jpg: not empty",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "sos_conf_story.jpg: has visible content",
+      "detail": ""
+    }
+  ]
+}

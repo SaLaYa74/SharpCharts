@@ -1703,5 +1703,15 @@
     "at": "2026-12-08T06:00-08:00",
     "detail": "7 snapshot files",
     "status": "done"
+  },
+  "2026-12-08:sos_conf": {
+    "at": "2026-12-08T10:00-08:00",
+    "detail": "https://www.instagram.com/reel/DgsmfcqPA6l/",
+    "status": "posted"
+  },
+  "2026-12-08:sos_scatter": {
+    "at": "2026-12-08T10:00-08:00",
+    "detail": "cfp-sos-scatter-2026 already posted",
+    "status": "skipped"
   }
 }

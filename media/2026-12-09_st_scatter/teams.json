@@ -1,0 +1,159 @@
+{
+ "league": "nfl",
+ "what": "points scored vs allowed",
+ "teams": [
+  {
+   "label": "Seahawks",
+   "names": [
+    "seahawks",
+    "seattle",
+    "seattle seahawks"
+   ],
+   "line": "Seahawks: 23.0 points a game (13th) and 17.1 allowed (3rd fewest), defense first (thru Week 13)."
+  },
+  {
+   "label": "Patriots",
+   "names": [
+    "new england",
+    "new england patriots",
+    "patriots"
+   ],
+   "line": "Patriots: 23.5 points a game (11th) and 23.0 allowed (15th fewest), good at both (thru Week 13)."
+  },
+  {
+   "label": "Rams",
+   "names": [
+    "los angeles",
+    "los angeles rams",
+    "rams"
+   ],
+   "line": "Rams: 23.7 points a game (9th) and 18.1 allowed (6th fewest), good at both (thru Week 13)."
+  },
+  {
+   "label": "49ers",
+   "names": [
+    "49ers",
+    "san francisco",
+    "san francisco 49ers"
+   ],
+   "line": "49ers: 30.8 points a game (1st) and 20.5 allowed (9th fewest), good at both (thru Week 13)."
+  },
+  {
+   "label": "Panthers",
+   "names": [
+    "carolina",
+    "carolina panthers",
+    "panthers"
+   ],
+   "line": "Panthers: 25.8 points a game (7th) and 26.6 allowed (17th fewest), all offense (thru Week 13)."
+  },
+  {
+   "label": "Bears",
+   "names": [
+    "bears",
+    "chicago",
+    "chicago bears"
+   ],
+   "line": "Bears: 27.3 points a game (5th) and 20.1 allowed (7th fewest), good at both (thru Week 13)."
+  },
+  {
+   "label": "Bengals",
+   "names": [
+    "bengals",
+    "cincinnati",
+    "cincinnati bengals"
+   ],
+   "line": "Bengals: 27.2 points a game (6th) and 20.9 allowed (12th fewest), good at both (thru Week 13)."
+  },
+  {
+   "label": "Lions",
+   "names": [
+    "detroit",
+    "detroit lions",
+    "lions"
+   ],
+   "line": "Lions: 28.6 points a game (3rd) and 22.6 allowed (14th fewest), good at both (thru Week 13)."
+  },
+  {
+   "label": "Bills",
+   "names": [
+    "bills",
+    "buffalo",
+    "buffalo bills"
+   ],
+   "line": "Bills: 29.2 points a game (2nd) and 20.3 allowed (8th fewest), good at both (thru Week 13)."
+  },
+  {
+   "label": "Jaguars",
+   "names": [
+    "jacksonville",
+    "jacksonville jaguars",
+    "jaguars"
+   ],
+   "line": "Jaguars: 27.8 points a game (4th) and 17.8 allowed (4th fewest), good at both (thru Week 13)."
+  },
+  {
+   "label": "Browns",
+   "names": [
+    "browns",
+    "cleveland",
+    "cleveland browns"
+   ],
+   "line": "Browns: 19.0 points a game (17th) and 20.5 allowed (9th fewest), defense first (thru Week 13)."
+  },
+  {
+   "label": "Steelers",
+   "names": [
+    "pittsburgh",
+    "pittsburgh steelers",
+    "steelers"
+   ],
+   "line": "Steelers: 21.2 points a game (15th) and 18.0 allowed (5th fewest), defense first (thru Week 13)."
+  },
+  {
+   "label": "Vikings",
+   "names": [
+    "minnesota",
+    "minnesota vikings",
+    "vikings"
+   ],
+   "line": "Vikings: 20.3 points a game (16th) and 16.0 allowed (2nd fewest), defense first (thru Week 13)."
+  },
+  {
+   "label": "Packers",
+   "names": [
+    "green bay",
+    "green bay packers",
+    "packers"
+   ],
+   "line": "Packers: 22.7 points a game (14th) and 22.2 allowed (13th fewest), defense first (thru Week 13)."
+  },
+  {
+   "label": "Giants",
+   "names": [
+    "giants",
+    "new york",
+    "new york giants"
+   ],
+   "line": "Giants: 23.6 points a game (10th) and 23.1 allowed (16th fewest), all offense (thru Week 13)."
+  },
+  {
+   "label": "Chiefs",
+   "names": [
+    "chiefs",
+    "kansas city",
+    "kansas city chiefs"
+   ],
+   "line": "Chiefs: 24.8 points a game (8th) and 15.5 allowed (1st fewest), good at both (thru Week 13)."
+  },
+  {
+   "label": "Broncos",
+   "names": [
+    "broncos",
+    "denver",
+    "denver broncos"
+   ],
+   "line": "Broncos: 23.5 points a game (11th) and 20.6 allowed (11th fewest), good at both (thru Week 13)."
+  }
+ ]
+}

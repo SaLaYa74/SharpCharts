@@ -1743,5 +1743,10 @@
     "at": "2026-12-09T10:00-08:00",
     "detail": "cfb-conf-vs-p4-2026 already posted",
     "status": "skipped"
+  },
+  "2026-12-09:sos_conf_story": {
+    "at": "2026-12-09T10:30-08:00",
+    "detail": "cfb-conf-vs-p4-2026-story already posted",
+    "status": "skipped"
   }
 }

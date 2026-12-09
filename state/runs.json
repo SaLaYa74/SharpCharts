@@ -1738,5 +1738,10 @@
     "at": "2026-12-09T06:00-08:00",
     "detail": "5 snapshot files",
     "status": "done"
+  },
+  "2026-12-09:sos_conf": {
+    "at": "2026-12-09T10:00-08:00",
+    "detail": "cfb-conf-vs-p4-2026 already posted",
+    "status": "skipped"
   }
 }

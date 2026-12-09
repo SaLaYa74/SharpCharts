@@ -841,6 +841,16 @@
     "scheduled": "12:00",
     "trial": false
   },
+  "2026-wk13-st-scatter": {
+    "images": 1,
+    "job": "st_scatter",
+    "media": "reel",
+    "media_id": "18428451415159866",
+    "permalink": "https://www.instagram.com/reel/DgvY5w_KYHE/",
+    "posted_at": "2026-12-09T20:01:49+00:00",
+    "scheduled": "12:00",
+    "trial": false
+  },
   "cfb-2026-usc-ucla-qb": {
     "images": 1,
     "job": "usc_ucla",

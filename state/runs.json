@@ -1744,6 +1744,11 @@
     "detail": "5 snapshot files",
     "status": "done"
   },
+  "2026-12-09:cfp_resume": {
+    "at": "2026-12-09T15:00-08:00",
+    "detail": "cfp-resume-2026-12-06 already posted",
+    "status": "skipped"
+  },
   "2026-12-09:sos_conf": {
     "at": "2026-12-09T10:00-08:00",
     "detail": "cfb-conf-vs-p4-2026 already posted",

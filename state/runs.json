@@ -1733,5 +1733,10 @@
     "at": "2026-12-08T10:30-08:00",
     "detail": "cfp-sos-scatter-2026-story already posted",
     "status": "skipped"
+  },
+  "2026-12-09:archive_am": {
+    "at": "2026-12-09T06:00-08:00",
+    "detail": "5 snapshot files",
+    "status": "done"
   }
 }

@@ -1778,5 +1778,10 @@
     "at": "2026-12-10T12:00-08:00",
     "detail": "Final ranking: covered by the Selection Sunday posts.",
     "status": "skipped"
+  },
+  "2026-12-10:st_resume": {
+    "at": "2026-12-10T15:00-08:00",
+    "detail": "https://www.instagram.com/reel/DgySTjrOM1L/",
+    "status": "posted"
   }
 }

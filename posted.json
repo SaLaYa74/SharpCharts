@@ -841,6 +841,16 @@
     "scheduled": "12:00",
     "trial": false
   },
+  "2026-wk13-st-resume": {
+    "images": 1,
+    "job": "st_resume",
+    "media": "reel",
+    "media_id": "17913730719599412",
+    "permalink": "https://www.instagram.com/reel/DgySTjrOM1L/",
+    "posted_at": "2026-12-10T23:01:53+00:00",
+    "scheduled": "15:00",
+    "trial": false
+  },
   "2026-wk13-st-scatter": {
     "images": 1,
     "job": "st_scatter",

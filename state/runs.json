@@ -1768,5 +1768,10 @@
     "at": "2026-12-10T06:00-08:00",
     "detail": "6 snapshot files",
     "status": "done"
+  },
+  "2026-12-10:cfp_scatter": {
+    "at": "2026-12-10T12:00-08:00",
+    "detail": "Final ranking: covered by the Selection Sunday posts.",
+    "status": "skipped"
   }
 }

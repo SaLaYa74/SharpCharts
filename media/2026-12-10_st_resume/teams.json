@@ -1,0 +1,159 @@
+{
+ "league": "nfl",
+ "what": "record vs winning teams",
+ "teams": [
+  {
+   "label": "49ers",
+   "names": [
+    "49ers",
+    "san francisco",
+    "san francisco 49ers"
+   ],
+   "line": "49ers: 6-0 vs teams with a winning record right now (11-1 overall, thru Week 13)."
+  },
+  {
+   "label": "Bears",
+   "names": [
+    "bears",
+    "chicago",
+    "chicago bears"
+   ],
+   "line": "Bears: 4-2 vs teams with a winning record right now (10-2 overall, thru Week 13)."
+  },
+  {
+   "label": "Bills",
+   "names": [
+    "bills",
+    "buffalo",
+    "buffalo bills"
+   ],
+   "line": "Bills: 4-2 vs teams with a winning record right now (10-2 overall, thru Week 13)."
+  },
+  {
+   "label": "Lions",
+   "names": [
+    "detroit",
+    "detroit lions",
+    "lions"
+   ],
+   "line": "Lions: 3-2 vs teams with a winning record right now (9-3 overall, thru Week 13)."
+  },
+  {
+   "label": "Broncos",
+   "names": [
+    "broncos",
+    "denver",
+    "denver broncos"
+   ],
+   "line": "Broncos: 4-3 vs teams with a winning record right now (9-3 overall, thru Week 13)."
+  },
+  {
+   "label": "Jaguars",
+   "names": [
+    "jacksonville",
+    "jacksonville jaguars",
+    "jaguars"
+   ],
+   "line": "Jaguars: 3-3 vs teams with a winning record right now (8-4 overall, thru Week 13)."
+  },
+  {
+   "label": "Steelers",
+   "names": [
+    "pittsburgh",
+    "pittsburgh steelers",
+    "steelers"
+   ],
+   "line": "Steelers: 3-3 vs teams with a winning record right now (8-4 overall, thru Week 13)."
+  },
+  {
+   "label": "Vikings",
+   "names": [
+    "minnesota",
+    "minnesota vikings",
+    "vikings"
+   ],
+   "line": "Vikings: 3-3 vs teams with a winning record right now (9-3 overall, thru Week 13)."
+  },
+  {
+   "label": "Browns",
+   "names": [
+    "browns",
+    "cleveland",
+    "cleveland browns"
+   ],
+   "line": "Browns: 2-2 vs teams with a winning record right now (7-5 overall, thru Week 13)."
+  },
+  {
+   "label": "Chiefs",
+   "names": [
+    "chiefs",
+    "kansas city",
+    "kansas city chiefs"
+   ],
+   "line": "Chiefs: 2-3 vs teams with a winning record right now (9-3 overall, thru Week 13)."
+  },
+  {
+   "label": "Patriots",
+   "names": [
+    "new england",
+    "new england patriots",
+    "patriots"
+   ],
+   "line": "Patriots: 3-5 vs teams with a winning record right now (7-5 overall, thru Week 13)."
+  },
+  {
+   "label": "Packers",
+   "names": [
+    "green bay",
+    "green bay packers",
+    "packers"
+   ],
+   "line": "Packers: 2-4 vs teams with a winning record right now (7-5 overall, thru Week 13)."
+  },
+  {
+   "label": "Rams",
+   "names": [
+    "los angeles",
+    "los angeles rams",
+    "rams"
+   ],
+   "line": "Rams: 2-4 vs teams with a winning record right now (7-5 overall, thru Week 13)."
+  },
+  {
+   "label": "Seahawks",
+   "names": [
+    "seahawks",
+    "seattle",
+    "seattle seahawks"
+   ],
+   "line": "Seahawks: 2-4 vs teams with a winning record right now (7-5 overall, thru Week 13)."
+  },
+  {
+   "label": "Giants",
+   "names": [
+    "giants",
+    "new york",
+    "new york giants"
+   ],
+   "line": "Giants: 1-2 vs teams with a winning record right now (7-4-1 overall, thru Week 13)."
+  },
+  {
+   "label": "Bengals",
+   "names": [
+    "bengals",
+    "cincinnati",
+    "cincinnati bengals"
+   ],
+   "line": "Bengals: 1-3 vs teams with a winning record right now (8-4 overall, thru Week 13)."
+  },
+  {
+   "label": "Panthers",
+   "names": [
+    "carolina",
+    "carolina panthers",
+    "panthers"
+   ],
+   "line": "Panthers: 1-5 vs teams with a winning record right now (6-6 overall, thru Week 13)."
+  }
+ ]
+}

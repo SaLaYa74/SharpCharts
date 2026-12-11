@@ -1793,5 +1793,10 @@
     "at": "2026-12-11T14:00-08:00",
     "detail": "7 snapshot files",
     "status": "done"
+  },
+  "2026-12-11:nba_scatter": {
+    "at": "2026-12-11T15:00-08:00",
+    "detail": "https://www.instagram.com/reel/Dg03L9Bh8Z8/",
+    "status": "posted"
   }
 }

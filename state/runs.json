@@ -1803,5 +1803,10 @@
     "at": "2026-12-12T06:00-08:00",
     "detail": "7 snapshot files",
     "status": "done"
+  },
+  "2026-12-12:nba_scorers": {
+    "at": "2026-12-12T09:30-08:00",
+    "detail": "Only 1 NBA games on 2026-12-11.",
+    "status": "skipped"
   }
 }

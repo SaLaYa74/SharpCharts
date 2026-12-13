@@ -1834,6 +1834,11 @@
     "detail": "https://www.instagram.com/reel/Dg5a_pVACxA/",
     "status": "posted"
   },
+  "2026-12-13:sel_bracket": {
+    "at": "2026-12-13T15:00-08:00",
+    "detail": "cfp-sel-bracket-2026 already posted",
+    "status": "skipped"
+  },
   "2026-12-13:sel_field": {
     "at": "2026-12-13T09:30-08:00",
     "detail": "cfp-sel-field-2026 already posted",

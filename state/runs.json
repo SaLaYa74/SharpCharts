@@ -1823,5 +1823,15 @@
     "at": "2026-12-13T06:00-08:00",
     "detail": "9 snapshot files",
     "status": "done"
+  },
+  "2026-12-13:nba_scorers": {
+    "at": "2026-12-13T09:30-08:00",
+    "detail": "https://www.instagram.com/reel/Dg5a_pVACxA/",
+    "status": "posted"
+  },
+  "2026-12-13:sel_field": {
+    "at": "2026-12-13T09:30-08:00",
+    "detail": "cfp-sel-field-2026 already posted",
+    "status": "skipped"
   }
 }

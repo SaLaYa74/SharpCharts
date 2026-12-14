@@ -273,3 +273,26 @@ views, 5 s watch, 0 shares. Followers per 1K reach this week: ~0.23 (13 new on 5
 
 **Watch Thu Dec 10:** first st_resume vs the college résumé (43K) and st_homeroad (31.8K); last cfp_scatter on the final
 ranking; sos_scatter (today) finishing inside its Actions run (took ~15 min locally); nba_scatter (Fri) after its 315.
+
+## 2026-12-14 (Mon, Jarvis weekly review)
+
+**Numbers:** followers **40** (41 a week ago). Reach fell off a cliff after Selection Sunday: every post since Dec 7 sits
+at 130-510 reach (260-1,067 views), the same formats that did 10-30K the week before (nba_homeroad 31.1K -> 1,067;
+st_homeroad 31.8K -> 738; cfp_resume 43.1K -> 843, though that one still drew 28 shares on 404 reach). Watch time
+held at 8.4-10.8 s, so the posts aren't worse; Instagram stopped pushing them to non-followers. 30 days: cfp_scatter
+33.3K avg, cfp_resume 22.1K, sel_field 18K, st_homeroad 16.3K, nba_homeroad 16K; nba_scorers avg ~280-430 reach.
+The one pattern that changed: Dec 6 stacked 4 Reels in 2.5 hours (18K -> 3K -> 864 -> 665 views, each worse) and
+Dec 7 three more. Not proof, but it's the only cause we control.
+**Health:** no errors or blocks this week; skips are expected (NBA Cup week had 1-game nights; sel_* re-skipping).
+
+**Changed (all in schedule.py, reversible):**
+1. `nba_scorers` retired: weakest format by 2-3x for 6 weeks (this week 263 and 295 views vs 577-1,067 for charts).
+2. Season-finished jobs commented out (sel_field/snub/grid/bracket, sos_scatter + story, sos_conf + story,
+   cfp_resume, cfp_scatter): all posted or past the final ranking; they only woke up to skip. Builders kept.
+3. Slower big days: BIG_DAY_MAX 5 -> 3 and MIN_GAP_MINUTES 40 -> 120, so no day can stack Reels on the same audience
+   again. Nothing planned is dropped (cfp_upsets Thu Dec 17 + st_resume; cfp_day from Dec 18 is one a day).
+`autopost.py --list` shows 7 posting jobs: Tue nba_homeroad, Wed st_scatter, Thu cfp_upsets + st_resume, Fri cfp_upsets
+backup + nba_scatter, Sat st_homeroad, daily cfp_day from Dec 18, cfp_byes from Dec 29.
+
+**Watch Thu Dec 17:** does reach recover with fewer, spaced posts? If the next 3 charts are still under ~1,000 views,
+it's an account-level slump, not a format problem: tell the owner plainly. cfp_upsets (Thu) is the first CFP post since.

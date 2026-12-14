@@ -10,8 +10,10 @@ from dataclasses import dataclass
 
 WINDOW_HOURS = 12
 MAX_POSTS_PER_DAY = 3      # feed posts + Reels per day (Stories don't count); earliest jobs win
-BIG_DAY_MAX = 5            # Nov 20: "big" jobs (Selection Sunday, playoff game days) may go up to this many
-MIN_GAP_MINUTES = 40      # Dec 5: posts (not Stories) at least this far apart, so a cleared data delay can't stack them
+BIG_DAY_MAX = 3            # Nov 20: "big" jobs may go past the cap. Dec 14 (Jarvis): back to 3. Selection Sunday's 4 Reels
+                           # decayed 18K -> 3K -> 864 -> 665 views and every post since sits at ~130-500 reach.
+MIN_GAP_MINUTES = 120     # Dec 5: posts (not Stories) at least this far apart (40 min). Dec 14 (Jarvis): 2 hours, so a
+                          # big day can't stack Reels on the same audience (Dec 6: 4 Reels in 2.5 h).
 
 MON, TUE, WED, THU, FRI, SAT, SUN = range(7)
 EVERY_DAY = (MON, TUE, WED, THU, FRI, SAT, SUN)
@@ -42,7 +44,9 @@ JOBS = [
     # Dec 7 (Jarvis weekly review): trimmed from daily to Mon/Sat/Sun. 25 posts in 30 days averaged 428 reach, 4.4 s
     # watch, ~0 shares, vs 1.5K-18.6K reach for the every-team charts; it was filling the 3-a-day cap on Tue/Wed/Thu.
     # It stays on the days nothing else regularly posts so the page still shows up every day.
-    Job("nba_scorers", "nba_scorers", (MON, SAT, SUN), "09:30", live=True, start="2026-11-01", note="Reel: last night's top NBA scorers"),
+    # Job("nba_scorers", "nba_scorers", (MON, SAT, SUN), "09:30", live=True, start="2026-11-01", note="Reel: last night's top NBA scorers"),
+    # RETIRED Dec 14 (Jarvis weekly review): nba_scorers is the page's weakest format by 2-3x for 6 weeks (avg ~280-430
+    # reach, 4.4 s watch, ~0 shares; this week 263 and 295 views vs 577-1,067 for every chart). Builder kept in stats.py.
     Job("st_scatter",  "st_scatter",  (WED,), "12:00", live=True, note="Reel: NFL offense vs defense, every team as a logo"),
     # Nov 29 roundtable: NFL home vs road margin chart, Saturdays (the NBA version got 15.8K views on Nov 24).
     Job("st_homeroad", "st_homeroad", (SAT,), "10:00", live=True, start="2026-12-05",
@@ -57,29 +61,32 @@ JOBS = [
     # scatter is our take nobody else has, so it gets the slot.
     # ---- Nov 20, the playoff calendar (owner: "Selection Sunday, huge. We need multiple posts"; "each playoff game day,
     # a head-to-head card"). Each job waits until its data exists (bracket announced, game on today) and posts once.
-    Job("sel_field",   "sel_field",   (SUN, MON), "09:30", live=True, start="2026-12-06", big=True,
-        note="Reel: Selection Sunday, the 12-team field on the total offense vs defense scatter"),
-    Job("sel_snub",    "sel_snub",    (SUN, MON), "11:30", live=True, start="2026-12-06", big=True,
-        note="Reel: Selection Sunday, first team OUT vs last team IN, head to head"),
+    # RETIRED Dec 14 (Jarvis): the Selection Sunday, strength-of-schedule, CFP résumé and CFP scatter jobs (commented
+    # out here and below) have all posted for this season, and the season's last ranking is out, so they only woke up
+    # to skip. Builders kept; turn them back on next season.
+    # Job("sel_field",   "sel_field",   (SUN, MON), "09:30", live=True, start="2026-12-06", big=True,
+    # note="Reel: Selection Sunday, the 12-team field on the total offense vs defense scatter"),
+    # Job("sel_snub",    "sel_snub",    (SUN, MON), "11:30", live=True, start="2026-12-06", big=True,
+    # note="Reel: Selection Sunday, first team OUT vs last team IN, head to head"),
     # Dec 5 (owner: "be creative... what can we throw out there that's new that would garner some attention tomorrow
     # during the playoff bracket release?"): every game of all 12 playoff teams' seasons as squares, margin in each,
     # one-score games in gold, record in close games on the right. Sunday's 5th post (the big-day max).
-    Job("sel_grid",    "sel_grid",    (SUN, MON), "13:00", live=True, start="2026-12-06", big=True,
-        note="Reel: Dominant or Lucky? Every game of all 12 playoff teams' seasons, close games in gold"),
+    # Job("sel_grid",    "sel_grid",    (SUN, MON), "13:00", live=True, start="2026-12-06", big=True,
+    # note="Reel: Dominant or Lucky? Every game of all 12 playoff teams' seasons, close games in gold"),
     # Dec 5 (owner: "focus on strength of schedule... more fair... a combination of those... algorithms"; "both";
     # "spread them out... Monday, Tuesday"; "throw one story on there or two"). Schedule = ESPN FPI, TeamRankings and
     # SRS schedule ranks averaged. Each Story waits for its post, then shows its chart with a "NEW on our page" pill.
     # A day of slack each (MON, TUE / TUE, WED): every job posts once, then stops at already_posted.
-    Job("sos_scatter", "sos_scatter", (MON, TUE), "10:00", live=True, start="2026-12-07", big=True,
-        note="Reel: Who's played anybody? Playoff field, schedule rank (3 computer ratings) vs margin"),
-    Job("sos_scatter_story", "sos_scatter_story", (MON, TUE), "10:20", live=True, start="2026-12-07",
-        note="Story: the schedule scatter, after it posts"),
-    Job("sos_conf",    "sos_conf",    (TUE, WED), "10:00", live=True, start="2026-12-08", big=True,
-        note="Reel: Which conference is actually weak? Non-conference record vs Power 4 teams"),
-    Job("sos_conf_story", "sos_conf_story", (TUE, WED), "10:20", live=True, start="2026-12-08",
-        note="Story: the conference card, after it posts"),
-    Job("sel_bracket", "sel_bracket", (SUN, MON), "15:00", live=True, start="2026-12-06", big=True,
-        note="Reel: Selection Sunday, all four first-round games on paper + upset alerts + byes"),
+    # Job("sos_scatter", "sos_scatter", (MON, TUE), "10:00", live=True, start="2026-12-07", big=True,
+    # note="Reel: Who's played anybody? Playoff field, schedule rank (3 computer ratings) vs margin"),
+    # Job("sos_scatter_story", "sos_scatter_story", (MON, TUE), "10:20", live=True, start="2026-12-07",
+    # note="Story: the schedule scatter, after it posts"),
+    # Job("sos_conf",    "sos_conf",    (TUE, WED), "10:00", live=True, start="2026-12-08", big=True,
+    # note="Reel: Which conference is actually weak? Non-conference record vs Power 4 teams"),
+    # Job("sos_conf_story", "sos_conf_story", (TUE, WED), "10:20", live=True, start="2026-12-08",
+    # note="Story: the conference card, after it posts"),
+    # Job("sel_bracket", "sel_bracket", (SUN, MON), "15:00", live=True, start="2026-12-06", big=True,
+    # note="Reel: Selection Sunday, all four first-round games on paper + upset alerts + byes"),
     # Nov 29 roundtable (owner: "Apply all"): one chart per playoff game day instead of a card per game (single-game
     # cards: 240-740 views; everyone-on-one-chart scatters: 8-32K). Title game day: no post (Dec 7, owner dropped the head-to-head card).
     # Dec 7 (owner: "a historical trend analysis of what seeds win what games"; "Build both"): every game of every
@@ -118,16 +125,16 @@ JOBS = [
     # Dec 1 (owner: "something similar but for college football", after an NFL "record vs winning teams" chart did 8.3K
     # likes): every CFP Top 25 team's record vs the rest of the Top 25. Wed after Tuesday's ranking; Mon after the final
     # (Selection Sunday) ranking. One post per ranking; idles after the season's last ranking.
-    Job("cfp_resume",  "cfp_resume",  (WED, MON), "15:00", live=True, start="2026-12-02", big=True,
-        note="Reel: who's beaten anybody good? CFP Top 25 record vs the rest of the Top 25"),
+    # Job("cfp_resume",  "cfp_resume",  (WED, MON), "15:00", live=True, start="2026-12-02", big=True,
+    # note="Reel: who's beaten anybody good? CFP Top 25 record vs the rest of the Top 25"),
     # Dec 7 (Jarvis weekly review): the NFL version of "who's beaten anybody good?" (college: 43K views, 33 comments;
     # the owner's inspiration was an NFL chart with 8.3K likes). Contenders (.500+) by record vs teams with a winning
     # record now. Thursday afternoon, before Thursday Night Football, once the week is complete through Monday night.
     Job("st_resume",   "st_resume",   (THU,), "15:00", live=True, start="2026-12-10",
         note="Reel: NFL who's beaten anybody good? Contenders' record vs teams with a winning record"),
-    Job("cfp_scatter", "cfp_scatter", (THU,), "12:00", live=True, start="2026-11-19", big=True,
-        note="Reel: CFP Top 25 national rank in total offense vs total defense, logo scatter (NCAA.com, checked vs "
-             "ESPN box scores; falls back to points per game if the yards sources disagree)"),
+    # Job("cfp_scatter", "cfp_scatter", (THU,), "12:00", live=True, start="2026-11-19", big=True,
+    # note="Reel: CFP Top 25 national rank in total offense vs total defense, logo scatter (NCAA.com, checked vs "
+    # "ESPN box scores; falls back to points per game if the yards sources disagree)"),
     # Nov 6 (owner: "throw in some soccer... Champions League... the big names only"): the giants' table the morning
     # after each matchday finishes, the superstar scorers race the following Monday. Both idle between matchdays.
     # RETIRED Nov 29 (roundtable, owner: "Apply all"): the Matchday 5 table got 41 views. Builder kept in ucl.py.

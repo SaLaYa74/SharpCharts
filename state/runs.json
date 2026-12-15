@@ -1873,5 +1873,10 @@
     "at": "2026-12-14T09:30-08:00",
     "detail": "cfp-sel-field-2026 already posted",
     "status": "skipped"
+  },
+  "2026-12-15:archive_am": {
+    "at": "2026-12-15T06:00-08:00",
+    "detail": "8 snapshot files",
+    "status": "done"
   }
 }

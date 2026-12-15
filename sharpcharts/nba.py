@@ -94,7 +94,10 @@ def _game(day, e):
     side = {c["homeAway"]: c for c in comp["competitors"]}
     g = {"id": e["id"], "day": day, "tip": e["date"], "status": st.get("name"),
          "final": bool(st.get("completed")) and st.get("state") == "post",
-         "regular": (e.get("season") or {}).get("type") == 2, "neutral": bool(comp.get("neutralSite"))}
+         # The NBA Cup championship (competition type "CC") is played in the regular season but doesn't count in
+         # the standings or stats; ESPN's records skip it, so ours must too. Cup group/knockout games ("STD") count.
+         "regular": (e.get("season") or {}).get("type") == 2 and (comp.get("type") or {}).get("abbreviation") != "CC",
+         "neutral": bool(comp.get("neutralSite"))}
     for k in ("home", "away"):
         c = side[k]
         g[k] = c["team"]["abbreviation"]

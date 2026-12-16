@@ -1,0 +1,168 @@
+{
+ "league": "nfl",
+ "what": "points scored vs allowed",
+ "teams": [
+  {
+   "label": "Seahawks",
+   "names": [
+    "seahawks",
+    "seattle",
+    "seattle seahawks"
+   ],
+   "line": "Seahawks: 24.2 points a game (9th) and 16.5 allowed (2nd fewest), good at both (thru Week 14)."
+  },
+  {
+   "label": "Patriots",
+   "names": [
+    "new england",
+    "new england patriots",
+    "patriots"
+   ],
+   "line": "Patriots: 22.4 points a game (14th) and 22.0 allowed (13th fewest), defense first (thru Week 14)."
+  },
+  {
+   "label": "Rams",
+   "names": [
+    "los angeles",
+    "los angeles rams",
+    "rams"
+   ],
+   "line": "Rams: 22.8 points a game (12th) and 18.8 allowed (6th fewest), defense first (thru Week 14)."
+  },
+  {
+   "label": "49ers",
+   "names": [
+    "49ers",
+    "san francisco",
+    "san francisco 49ers"
+   ],
+   "line": "49ers: 30.5 points a game (1st) and 19.8 allowed (7th fewest), good at both (thru Week 14)."
+  },
+  {
+   "label": "Panthers",
+   "names": [
+    "carolina",
+    "carolina panthers",
+    "panthers"
+   ],
+   "line": "Panthers: 27.8 points a game (4th) and 27.2 allowed (18th fewest), all offense (thru Week 14)."
+  },
+  {
+   "label": "Bears",
+   "names": [
+    "bears",
+    "chicago",
+    "chicago bears"
+   ],
+   "line": "Bears: 27.5 points a game (6th) and 20.3 allowed (9th fewest), good at both (thru Week 14)."
+  },
+  {
+   "label": "Bengals",
+   "names": [
+    "bengals",
+    "cincinnati",
+    "cincinnati bengals"
+   ],
+   "line": "Bengals: 27.5 points a game (6th) and 20.8 allowed (11th fewest), good at both (thru Week 14)."
+  },
+  {
+   "label": "Lions",
+   "names": [
+    "detroit",
+    "detroit lions",
+    "lions"
+   ],
+   "line": "Lions: 28.8 points a game (3rd) and 22.7 allowed (14th fewest), good at both (thru Week 14)."
+  },
+  {
+   "label": "Bills",
+   "names": [
+    "bills",
+    "buffalo",
+    "buffalo bills"
+   ],
+   "line": "Bills: 30.0 points a game (2nd) and 21.6 allowed (12th fewest), good at both (thru Week 14)."
+  },
+  {
+   "label": "Jaguars",
+   "names": [
+    "jacksonville",
+    "jacksonville jaguars",
+    "jaguars"
+   ],
+   "line": "Jaguars: 27.7 points a game (5th) and 17.2 allowed (4th fewest), good at both (thru Week 14)."
+  },
+  {
+   "label": "Browns",
+   "names": [
+    "browns",
+    "cleveland",
+    "cleveland browns"
+   ],
+   "line": "Browns: 19.6 points a game (17th) and 19.9 allowed (8th fewest), defense first (thru Week 14)."
+  },
+  {
+   "label": "Steelers",
+   "names": [
+    "pittsburgh",
+    "pittsburgh steelers",
+    "steelers"
+   ],
+   "line": "Steelers: 20.2 points a game (16th) and 18.7 allowed (5th fewest), defense first (thru Week 14)."
+  },
+  {
+   "label": "Vikings",
+   "names": [
+    "minnesota",
+    "minnesota vikings",
+    "vikings"
+   ],
+   "line": "Vikings: 19.5 points a game (18th) and 15.5 allowed (1st fewest), defense first (thru Week 14)."
+  },
+  {
+   "label": "Packers",
+   "names": [
+    "green bay",
+    "green bay packers",
+    "packers"
+   ],
+   "line": "Packers: 23.8 points a game (10th) and 23.6 allowed (16th fewest), all offense (thru Week 14)."
+  },
+  {
+   "label": "Commanders",
+   "names": [
+    "commanders",
+    "washington",
+    "washington commanders"
+   ],
+   "line": "Commanders: 22.1 points a game (15th) and 23.5 allowed (15th fewest), below average at both (thru Week 14)."
+  },
+  {
+   "label": "Giants",
+   "names": [
+    "giants",
+    "new york",
+    "new york giants"
+   ],
+   "line": "Giants: 22.5 points a game (13th) and 24.2 allowed (17th fewest), below average at both (thru Week 14)."
+  },
+  {
+   "label": "Chiefs",
+   "names": [
+    "chiefs",
+    "kansas city",
+    "kansas city chiefs"
+   ],
+   "line": "Chiefs: 24.5 points a game (8th) and 16.6 allowed (3rd fewest), good at both (thru Week 14)."
+  },
+  {
+   "label": "Broncos",
+   "names": [
+    "broncos",
+    "denver",
+    "denver broncos"
+   ],
+   "line": "Broncos: 23.5 points a game (11th) and 20.7 allowed (10th fewest), good at both (thru Week 14)."
+  }
+ ]
+}

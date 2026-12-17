@@ -1,0 +1,86 @@
+{
+ "league": "cfb",
+ "what": "first-round seed history",
+ "teams": [
+  {
+   "label": "BYU",
+   "names": [
+    "byu",
+    "byu cougars",
+    "cougars"
+   ],
+   "line": "(8) BYU vs (9) Indiana in the first round: since 2024, 8 seeds are 1-1 vs 9 seeds. Upsets: 2 of 8 first-round games, 11 of 14 after that."
+  },
+  {
+   "label": "Indiana",
+   "names": [
+    "hoosiers",
+    "indiana",
+    "indiana hoosiers"
+   ],
+   "line": "(9) Indiana vs (8) BYU in the first round: since 2024, 8 seeds are 1-1 vs 9 seeds. Upsets: 2 of 8 first-round games, 11 of 14 after that."
+  },
+  {
+   "label": "Tennessee",
+   "names": [
+    "go vols",
+    "tennessee",
+    "tennessee volunteers",
+    "vols",
+    "volunteers"
+   ],
+   "line": "(6) Tennessee vs (11) Iowa in the first round: since 2024, 6 seeds are 2-0 vs 11 seeds. Upsets: 2 of 8 first-round games, 11 of 14 after that."
+  },
+  {
+   "label": "Iowa",
+   "names": [
+    "hawkeyes",
+    "iowa",
+    "iowa hawkeyes"
+   ],
+   "line": "(11) Iowa vs (6) Tennessee in the first round: since 2024, 6 seeds are 2-0 vs 11 seeds. Upsets: 2 of 8 first-round games, 11 of 14 after that."
+  },
+  {
+   "label": "Texas",
+   "names": [
+    "hook 'em",
+    "hook em",
+    "longhorns",
+    "texas",
+    "texas longhorns"
+   ],
+   "line": "(5) Texas vs (12) Boise State in the first round: since 2024, 5 seeds are 2-0 vs 12 seeds. Upsets: 2 of 8 first-round games, 11 of 14 after that."
+  },
+  {
+   "label": "Boise State",
+   "names": [
+    "boise st",
+    "boise state",
+    "boise state broncos",
+    "broncos"
+   ],
+   "line": "(12) Boise State vs (5) Texas in the first round: since 2024, 5 seeds are 2-0 vs 12 seeds. Upsets: 2 of 8 first-round games, 11 of 14 after that."
+  },
+  {
+   "label": "Miami",
+   "names": [
+    "hurricanes",
+    "miami",
+    "miami hurricanes",
+    "the u"
+   ],
+   "line": "(7) Miami vs (10) Texas Tech in the first round: since 2024, 7 seeds are 1-1 vs 10 seeds. Upsets: 2 of 8 first-round games, 11 of 14 after that."
+  },
+  {
+   "label": "Texas Tech",
+   "names": [
+    "red raiders",
+    "texas tech",
+    "texas tech red raiders",
+    "wreck 'em",
+    "wreck em"
+   ],
+   "line": "(10) Texas Tech vs (7) Miami in the first round: since 2024, 7 seeds are 1-1 vs 10 seeds. Upsets: 2 of 8 first-round games, 11 of 14 after that."
+  }
+ ]
+}

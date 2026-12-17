@@ -1,0 +1,620 @@
+{
+  "subject": "cfp upsets",
+  "counts": {
+    "pass": 122,
+    "warn": 0,
+    "block": 0
+  },
+  "checks": [
+    {
+      "status": "pass",
+      "check": "history 2024: Wikipedia bracket has 11 games (4/4/2/1)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: ESPN lists 11 playoff games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Ohio State vs Tennessee found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: (8) Ohio State 42, (9) Tennessee 17 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Ohio State vs Tennessee has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Texas vs Clemson found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: (5) Texas 38, (12) Clemson 24 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Texas vs Clemson has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Notre Dame vs Indiana found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: (7) Notre Dame 27, (10) Indiana 17 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Notre Dame vs Indiana has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Penn State vs SMU found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: (6) Penn State 38, (11) SMU 10 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Penn State vs SMU has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Oregon vs Ohio State found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: (1) Oregon 21, (8) Ohio State 41 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Oregon vs Ohio State has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Arizona State vs Texas found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: (4) Arizona State 31, (5) Texas 39 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Arizona State vs Texas has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Georgia vs Notre Dame found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: (2) Georgia 10, (7) Notre Dame 23 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Georgia vs Notre Dame has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Boise State vs Penn State found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: (3) Boise State 14, (6) Penn State 31 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Boise State vs Penn State has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Ohio State vs Texas found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: (8) Ohio State 28, (5) Texas 14 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Ohio State vs Texas has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Notre Dame vs Penn State found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: (7) Notre Dame 27, (6) Penn State 24 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Notre Dame vs Penn State has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Ohio State vs Notre Dame found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: (8) Ohio State 34, (7) Notre Dame 23 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Ohio State vs Notre Dame has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: seeds 1-12, one team each",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: byes skip the first round",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Ohio State won its previous game to reach round 2",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Texas won its previous game to reach round 2",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Notre Dame won its previous game to reach round 2",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Penn State won its previous game to reach round 2",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Texas won its previous game to reach round 3",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Ohio State won its previous game to reach round 3",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Penn State won its previous game to reach round 3",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Notre Dame won its previous game to reach round 3",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Notre Dame won its previous game to reach round 4",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2024: Ohio State won its previous game to reach round 4",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Wikipedia bracket has 11 games (4/4/2/1)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: ESPN lists 11 playoff games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Oregon vs James Madison found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: (5) Oregon 51, (12) James Madison 34 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Oregon vs James Madison has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Oklahoma vs Alabama found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: (8) Oklahoma 24, (9) Alabama 34 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Oklahoma vs Alabama has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Ole Miss vs Tulane found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: (6) Ole Miss 41, (11) Tulane 10 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Ole Miss vs Tulane has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Texas A&M vs Miami (FL) found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: (7) Texas A&M 3, (10) Miami (FL) 10 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Texas A&M vs Miami (FL) has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Texas Tech vs Oregon found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: (4) Texas Tech 0, (5) Oregon 23 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Texas Tech vs Oregon has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Indiana vs Alabama found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: (1) Indiana 38, (9) Alabama 3 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Indiana vs Alabama has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Georgia vs Ole Miss found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: (3) Georgia 34, (6) Ole Miss 39 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Georgia vs Ole Miss has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Ohio State vs Miami (FL) found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: (2) Ohio State 14, (10) Miami (FL) 24 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Ohio State vs Miami (FL) has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Oregon vs Indiana found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: (5) Oregon 22, (1) Indiana 56 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Oregon vs Indiana has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Ole Miss vs Miami (FL) found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: (6) Ole Miss 27, (10) Miami (FL) 31 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Ole Miss vs Miami (FL) has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Indiana vs Miami (FL) found on ESPN",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: (1) Indiana 27, (10) Miami (FL) 21 matches ESPN (round, seeds, score)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Indiana vs Miami (FL) has one winner",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: seeds 1-12, one team each",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: byes skip the first round",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Oregon won its previous game to reach round 2",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Alabama won its previous game to reach round 2",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Ole Miss won its previous game to reach round 2",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Miami won its previous game to reach round 2",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Indiana won its previous game to reach round 3",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Oregon won its previous game to reach round 3",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Ole Miss won its previous game to reach round 3",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Miami won its previous game to reach round 3",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Indiana won its previous game to reach round 4",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "history 2025: Miami won its previous game to reach round 4",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "upsets: BYU vs Indiana is a 5-12/6-11/7-10/8-9 game",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "upsets: Tennessee vs Iowa is a 5-12/6-11/7-10/8-9 game",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "upsets: Texas vs Boise State is a 5-12/6-11/7-10/8-9 game",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "upsets: Miami vs Texas Tech is a 5-12/6-11/7-10/8-9 game",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "upsets: First round logos match its upset count",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "upsets: Quarterfinals logos match its upset count",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "upsets: Semifinals logos match its upset count",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "upsets: Title game logos match its upset count",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: hashtag limit",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags or fewer",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_upsets.mp4: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_upsets.mp4: file size",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_upsets.mp4: duration",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_upsets.mp4: 1080x1920",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_upsets.mp4: has audio",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_upsets.mp4: H.264 video",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_upsets_cover.jpg: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_upsets_cover.jpg: dimensions",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_upsets_cover.jpg: not empty",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_upsets_cover.jpg: has visible content",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: hashtag limit",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags or fewer",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    }
+  ]
+}

@@ -1621,6 +1621,16 @@
     "scheduled": "15:00",
     "trial": false
   },
+  "nba-2027-w2651-scatter": {
+    "images": 1,
+    "job": "nba_scatter",
+    "media": "reel",
+    "media_id": "18158046832558358",
+    "permalink": "https://www.instagram.com/reel/DhG4o__BGqo/",
+    "posted_at": "2026-12-18T23:01:32+00:00",
+    "scheduled": "15:00",
+    "trial": false
+  },
   "news-2026-11-25-mccarthy-ou": {
     "images": 1,
     "job": "mccarthy_ou",

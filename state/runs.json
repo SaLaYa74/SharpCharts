@@ -1928,5 +1928,10 @@
     "at": "2026-12-18T06:00-08:00",
     "detail": "8 snapshot files",
     "status": "done"
+  },
+  "2026-12-18:cfp_day": {
+    "at": "2026-12-18T08:00-08:00",
+    "detail": "https://www.instagram.com/reel/DhGIpEbKP3L/",
+    "status": "posted"
   }
 }

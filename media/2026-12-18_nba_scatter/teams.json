@@ -1,0 +1,281 @@
+{
+ "league": "nba",
+ "what": "points scored vs allowed",
+ "teams": [
+  {
+   "label": "Pistons",
+   "names": [
+    "detroit",
+    "detroit pistons",
+    "pistons"
+   ],
+   "line": "Pistons: 110.6 points a game (22nd) and 106.8 allowed (4th fewest), defense first (thru Dec\u00a017)."
+  },
+  {
+   "label": "Celtics",
+   "names": [
+    "boston",
+    "boston celtics",
+    "celtics"
+   ],
+   "line": "Celtics: 112.6 points a game (18th) and 103.2 allowed (1st fewest), defense first (thru Dec\u00a017)."
+  },
+  {
+   "label": "Knicks",
+   "names": [
+    "knicks",
+    "new york",
+    "new york knicks"
+   ],
+   "line": "Knicks: 109.5 points a game (25th) and 106.5 allowed (3rd fewest), defense first (thru Dec\u00a017)."
+  },
+  {
+   "label": "76ers",
+   "names": [
+    "76ers",
+    "philadelphia",
+    "philadelphia 76ers",
+    "sixers"
+   ],
+   "line": "76ers: 111.2 points a game (20th) and 112.1 allowed (15th fewest), defense first (thru Dec\u00a017)."
+  },
+  {
+   "label": "Spurs",
+   "names": [
+    "san antonio",
+    "san antonio spurs",
+    "spurs"
+   ],
+   "line": "Spurs: 116.8 points a game (4th) and 106.5 allowed (2nd fewest), good at both (thru Dec\u00a017)."
+  },
+  {
+   "label": "Thunder",
+   "names": [
+    "okc",
+    "oklahoma city",
+    "oklahoma city thunder",
+    "thunder"
+   ],
+   "line": "Thunder: 113.2 points a game (14th) and 110.3 allowed (10th fewest), good at both (thru Dec\u00a017)."
+  },
+  {
+   "label": "Magic",
+   "names": [
+    "magic",
+    "orlando",
+    "orlando magic"
+   ],
+   "line": "Magic: 109.4 points a game (26th) and 109.6 allowed (8th fewest), defense first (thru Dec\u00a017)."
+  },
+  {
+   "label": "Hawks",
+   "names": [
+    "atlanta",
+    "atlanta hawks",
+    "hawks"
+   ],
+   "line": "Hawks: 114.4 points a game (10th) and 112.3 allowed (16th fewest), good at both (thru Dec\u00a017)."
+  },
+  {
+   "label": "Wizards",
+   "names": [
+    "washington",
+    "washington wizards",
+    "wizards"
+   ],
+   "line": "Wizards: 109.1 points a game (27th) and 115.9 allowed (21st fewest), below average at both (thru Dec\u00a017)."
+  },
+  {
+   "label": "Bucks",
+   "names": [
+    "bucks",
+    "milwaukee",
+    "milwaukee bucks"
+   ],
+   "line": "Bucks: 110.0 points a game (23rd) and 120.7 allowed (30th fewest), below average at both (thru Dec\u00a017)."
+  },
+  {
+   "label": "Heat",
+   "names": [
+    "heat",
+    "miami",
+    "miami heat"
+   ],
+   "line": "Heat: 118.5 points a game (1st) and 116.3 allowed (23rd fewest), all offense (thru Dec\u00a017)."
+  },
+  {
+   "label": "Wolves",
+   "names": [
+    "minnesota",
+    "minnesota timberwolves",
+    "timberwolves",
+    "wolves"
+   ],
+   "line": "Wolves: 116.0 points a game (6th) and 107.7 allowed (5th fewest), good at both (thru Dec\u00a017)."
+  },
+  {
+   "label": "Nets",
+   "names": [
+    "brooklyn",
+    "brooklyn nets",
+    "nets"
+   ],
+   "line": "Nets: 111.2 points a game (21st) and 116.7 allowed (25th fewest), below average at both (thru Dec\u00a017)."
+  },
+  {
+   "label": "Hornets",
+   "names": [
+    "charlotte",
+    "charlotte hornets",
+    "hornets"
+   ],
+   "line": "Hornets: 103.0 points a game (30th) and 108.5 allowed (6th fewest), defense first (thru Dec\u00a017)."
+  },
+  {
+   "label": "Raptors",
+   "names": [
+    "raptors",
+    "toronto",
+    "toronto raptors"
+   ],
+   "line": "Raptors: 111.9 points a game (19th) and 111.7 allowed (12th fewest), defense first (thru Dec\u00a017)."
+  },
+  {
+   "label": "Bulls",
+   "names": [
+    "bulls",
+    "chicago",
+    "chicago bulls"
+   ],
+   "line": "Bulls: 115.1 points a game (9th) and 119.0 allowed (28th fewest), all offense (thru Dec\u00a017)."
+  },
+  {
+   "label": "Grizzlies",
+   "names": [
+    "grizzlies",
+    "memphis",
+    "memphis grizzlies"
+   ],
+   "line": "Grizzlies: 116.2 points a game (5th) and 108.9 allowed (7th fewest), good at both (thru Dec\u00a017)."
+  },
+  {
+   "label": "Jazz",
+   "names": [
+    "jazz",
+    "utah",
+    "utah jazz"
+   ],
+   "line": "Jazz: 110.0 points a game (23rd) and 116.4 allowed (24th fewest), below average at both (thru Dec\u00a017)."
+  },
+  {
+   "label": "Pelicans",
+   "names": [
+    "new orleans",
+    "new orleans pelicans",
+    "pelicans"
+   ],
+   "line": "Pelicans: 114.2 points a game (11th) and 119.8 allowed (29th fewest), all offense (thru Dec\u00a017)."
+  },
+  {
+   "label": "Pacers",
+   "names": [
+    "indiana",
+    "indiana pacers",
+    "pacers"
+   ],
+   "line": "Pacers: 113.4 points a game (13th) and 113.6 allowed (17th fewest), all offense (thru Dec\u00a017)."
+  },
+  {
+   "label": "Rockets",
+   "names": [
+    "houston",
+    "houston rockets",
+    "rockets"
+   ],
+   "line": "Rockets: 118.0 points a game (2nd) and 109.7 allowed (9th fewest), good at both (thru Dec\u00a017)."
+  },
+  {
+   "label": "Mavericks",
+   "names": [
+    "dallas",
+    "dallas mavericks",
+    "mavericks"
+   ],
+   "line": "Mavericks: 113.2 points a game (14th) and 111.8 allowed (13th fewest), good at both (thru Dec\u00a017)."
+  },
+  {
+   "label": "Lakers",
+   "names": [
+    "lakers",
+    "lal",
+    "los angeles",
+    "los angeles lakers"
+   ],
+   "line": "Lakers: 117.3 points a game (3rd) and 111.9 allowed (14th fewest), good at both (thru Dec\u00a017)."
+  },
+  {
+   "label": "Warriors",
+   "names": [
+    "dubs",
+    "golden state",
+    "golden state warriors",
+    "warriors"
+   ],
+   "line": "Warriors: 113.2 points a game (16th) and 113.6 allowed (18th fewest), all offense (thru Dec\u00a017)."
+  },
+  {
+   "label": "Blazers",
+   "names": [
+    "blazers",
+    "portland",
+    "portland trail blazers",
+    "trail blazers"
+   ],
+   "line": "Blazers: 113.6 points a game (12th) and 110.5 allowed (11th fewest), good at both (thru Dec\u00a017)."
+  },
+  {
+   "label": "Suns",
+   "names": [
+    "phoenix",
+    "phoenix suns",
+    "suns"
+   ],
+   "line": "Suns: 112.9 points a game (17th) and 114.4 allowed (19th fewest), all offense (thru Dec\u00a017)."
+  },
+  {
+   "label": "Clippers",
+   "names": [
+    "clippers",
+    "la clippers"
+   ],
+   "line": "Clippers: 108.4 points a game (28th) and 115.0 allowed (20th fewest), below average at both (thru Dec\u00a017)."
+  },
+  {
+   "label": "Kings",
+   "names": [
+    "kings",
+    "sacramento",
+    "sacramento kings"
+   ],
+   "line": "Kings: 106.1 points a game (29th) and 118.4 allowed (27th fewest), below average at both (thru Dec\u00a017)."
+  },
+  {
+   "label": "Cavaliers",
+   "names": [
+    "cavaliers",
+    "cleveland",
+    "cleveland cavaliers"
+   ],
+   "line": "Cavaliers: 115.4 points a game (8th) and 117.7 allowed (26th fewest), all offense (thru Dec\u00a017)."
+  },
+  {
+   "label": "Nuggets",
+   "names": [
+    "denver",
+    "denver nuggets",
+    "nuggets"
+   ],
+   "line": "Nuggets: 115.5 points a game (7th) and 116.2 allowed (22nd fewest), all offense (thru Dec\u00a017)."
+  }
+ ]
+}

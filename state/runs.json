@@ -1923,5 +1923,10 @@
     "at": "2026-12-17T15:00-08:00",
     "detail": "https://www.instagram.com/reel/DhET2fcSxO6/",
     "status": "posted"
+  },
+  "2026-12-18:archive_am": {
+    "at": "2026-12-18T06:00-08:00",
+    "detail": "8 snapshot files",
+    "status": "done"
   }
 }

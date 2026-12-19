@@ -1,0 +1,435 @@
+{
+  "subject": "cfp day 2026-12-19",
+  "counts": {
+    "pass": 85,
+    "warn": 0,
+    "block": 0
+  },
+  "checks": [
+    {
+      "status": "pass",
+      "check": "playoff: today's teams are all still alive",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ncaa: full FBS total offense and defense tables",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ncaa: total offense ranks agree with yards per game",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ncaa: total defense ranks agree with yards per game",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ncaa: Georgia found on NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Georgia: games and yards agree (ESPN box scores vs NCAA.com)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Georgia: yards match exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Georgia: NCAA.com yards per game = yards / games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Georgia: yards per game plausible",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ncaa: Utah found on NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Utah: games and yards agree (ESPN box scores vs NCAA.com)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Utah: yards match exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Utah: NCAA.com yards per game = yards / games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Utah: yards per game plausible",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ncaa: Notre Dame found on NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Notre Dame: games and yards agree (ESPN box scores vs NCAA.com)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Notre Dame: yards match exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Notre Dame: NCAA.com yards per game = yards / games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Notre Dame: yards per game plausible",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ncaa: Wake Forest found on NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Wake Forest: games and yards agree (ESPN box scores vs NCAA.com)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Wake Forest: yards match exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Wake Forest: NCAA.com yards per game = yards / games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Wake Forest: yards per game plausible",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ncaa: Texas found on NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Texas: games and yards agree (ESPN box scores vs NCAA.com)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Texas: yards match exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Texas: NCAA.com yards per game = yards / games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Texas: yards per game plausible",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ncaa: Tennessee found on NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Tennessee: games and yards agree (ESPN box scores vs NCAA.com)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Tennessee: yards match exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Tennessee: NCAA.com yards per game = yards / games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Tennessee: yards per game plausible",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ncaa: Miami found on NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Miami: games and yards agree (ESPN box scores vs NCAA.com)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Miami: yards match exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Miami: NCAA.com yards per game = yards / games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Miami: yards per game plausible",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ncaa: BYU found on NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "BYU: games and yards agree (ESPN box scores vs NCAA.com)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "BYU: yards match exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "BYU: NCAA.com yards per game = yards / games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "BYU: yards per game plausible",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ncaa: Texas Tech found on NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Texas Tech: games and yards agree (ESPN box scores vs NCAA.com)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Texas Tech: yards match exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Texas Tech: NCAA.com yards per game = yards / games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Texas Tech: yards per game plausible",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ncaa: Iowa found on NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Iowa: games and yards agree (ESPN box scores vs NCAA.com)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Iowa: yards match exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Iowa: NCAA.com yards per game = yards / games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Iowa: yards per game plausible",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ncaa: Boise State found on NCAA.com",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Boise State: games and yards agree (ESPN box scores vs NCAA.com)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Boise State: yards match exactly",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Boise State: NCAA.com yards per game = yards / games",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "Boise State: yards per game plausible",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp yards scatter: all 11 teams plotted",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: hashtag limit",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags or fewer",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_day.mp4: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_day.mp4: file size",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_day.mp4: duration",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_day.mp4: 1080x1920",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_day.mp4: has audio",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_day.mp4: H.264 video",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_day_cover.jpg: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_day_cover.jpg: dimensions",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_day_cover.jpg: not empty",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "cfp_day_cover.jpg: has visible content",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: hashtag limit",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags or fewer",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: hashtag limit",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags or fewer",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    }
+  ]
+}

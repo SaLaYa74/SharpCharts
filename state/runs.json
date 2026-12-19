@@ -1953,5 +1953,10 @@
     "at": "2026-12-19T06:00-08:00",
     "detail": "9 snapshot files",
     "status": "done"
+  },
+  "2026-12-19:cfp_day": {
+    "at": "2026-12-19T08:00-08:00",
+    "detail": "https://www.instagram.com/reel/DhItkp0H_BB/",
+    "status": "posted"
   }
 }

@@ -54,6 +54,9 @@ JOBS = [
     Job("nba_scatter", "nba_scatter", (FRI,), "15:00", live=True, start="2026-11-07", note="Reel: NBA offense vs defense, every team as a logo"),
     # Jarvis Nov 24 (roundtable, owner: "Apply all"): the NBA scatter broke out (4,741 views, 16 shares, Nov 20), so a
     # second everyone-on-one-chart NBA Reel on Tuesdays: home vs road point margin ("who's only good at home?").
+    # Dec 21 (Jarvis): Christmas morning (7am PT / 10am ET, two hours before the first tip), only the 10 teams playing. Same
+    # key as nba_scatter, so that afternoon's regular one skips. One-off: delete after Dec 25.
+    Job("nba_xmas",    "nba_xmas",    (FRI,), "07:00", live=True, start="2026-12-25", note="Reel: NBA Christmas teams, offense vs defense"),
     Job("nba_homeroad", "nba_homeroad", (TUE,), "15:00", live=True, start="2026-11-24",
         note="Reel: NBA home vs road point margin, every team as a logo"),
     # CFP committee ranking (Tuesdays, final one a Sunday): checks every morning, posts once per new ranking.

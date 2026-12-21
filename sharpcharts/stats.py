@@ -345,7 +345,8 @@ def nba_scorers(out_dir, day=None):
 QUADS = ("GOOD AT BOTH", "DEFENSE FIRST", "ALL OFFENSE", "STRUGGLING")
 
 
-def _scatter(out_dir, key, name, t, team_name, logo, color, league, thru_label, source, data_line, tags, rep, race=False):
+def _scatter(out_dir, key, name, t, team_name, logo, color, league, thru_label, source, data_line, tags, rep, race=False,
+             only=None, group="", lead="", ask="", share=""):
     """Every team as a logo: points scored (x) vs points allowed (y, flipped so better defense is higher).
     race=True (NFL in December, owner Nov 20: "make the NFL chart a playoff race"): only teams at .500 or better are
     plotted and judged, still against the league-wide average."""
@@ -359,6 +360,9 @@ def _scatter(out_dir, key, name, t, team_name, logo, color, league, thru_label, 
     if race:
         t = {a: r for a, r in t.items() if r["w"] >= r["l"]}
         rep.require(4 <= len(t) < full, f"{league}: playoff race has a sensible number of teams", f"{len(t)} at .500+")
+    if only:       # Dec 21 (Jarvis): just the teams playing today, still judged against the league-wide average
+        t = {a: r for a, r in t.items() if a in only}
+        rep.require(set(t) == set(only), f"{league}: every {group} team has season stats", f"{set(only) - set(t)}")
     both = sorted((a for a, r in t.items() if r["ppg"] > avg and r["papg"] < avg), key=lambda a: -t[a]["diff"])
     worst = sorted((a for a, r in t.items() if r["ppg"] < avg and r["papg"] > avg), key=lambda a: t[a]["diff"])
     if not both:
@@ -373,6 +377,11 @@ def _scatter(out_dir, key, name, t, team_name, logo, color, league, thru_label, 
         intro = (f"The playoff race: all {len(t)} NFL teams at .500 or better. {'Only ' if few else ''}{n} of them score "
                  f"more AND allow less than the league average ({avg:.1f} points a game) 👀\n\n")
         ask, share = "Who's for real, and who's a January fraud? 👇", "📤 Send this to the fan who's already booking playoff tickets."
+    elif only:
+        title = f"{'Only ' if few else ''}{{hl}} {group} Team{' Is' if n == 1 else 's Are'} Good at Both"
+        intro = (f"{lead}\n\n{'Only ' if few else ''}{n} of the {len(t)} teams playing today "
+                 f"{'scores' if n == 1 else 'score'} more AND {'allows' if n == 1 else 'allow'} less than the league average "
+                 f"({avg:.1f} points a game) 👀\n\n")
     else:
         title = ("Only {hl} Teams Are Good at Both" if few else "{hl} Teams Are Good at Both")
         intro = (f"{'Only ' if few else ''}{n} {league.upper()} teams score more AND allow less than the league average "
@@ -397,6 +406,7 @@ def _scatter(out_dir, key, name, t, team_name, logo, color, league, thru_label, 
                               for a in t], what="points scored vs allowed")
     return _post(out_dir, key, name, lambda p: L.scatter(
         title, str(n), (f"Every team at .500 or better vs the NFL average · {thru_label}" if race else
+                        f"Every {group} team vs the {league.upper()} average · {thru_label}" if only else
                         f"Above the {league.upper()} average on offense and defense · {thru_label}"), pts,
         "Points scored per game →", "Points allowed per game (fewer = higher) →", source, (avg, avg), QUADS, p=p),
         cap, rep, hold=5.0)
@@ -421,6 +431,40 @@ def nba_scatter(out_dir):
     return _scatter(out_dir, N._week_key(thru, "scatter"), "nba_scatter", t, N.name, lambda a: logo_uri(a, "nba"),
                     lambda a: N.teams().get(a, {}).get("color", "#3A4A6B"), "nba", N._thru(thru),
                     "ESPN · scores verified", NBA_DATA, NBA_TAGS, rep)
+
+
+# Dec 21 (Jarvis): hand-checked against the announced NBA Christmas schedule (NBC, Fox Sports). ESPN's live scoreboard must
+# show exactly these five games, or the post blocks.
+XMAS_2026 = {("SA", "NY"), ("MIA", "BOS"), ("PHI", "LAL"), ("OKC", "MIN"), ("DEN", "GS")}
+
+
+def nba_xmas(out_dir, today=None):
+    """Christmas morning: the weekly NBA scatter with only the 10 teams playing that day. Shares the weekly scatter's key,
+    so Friday afternoon's regular one skips instead of repeating it. Posts only on Dec 25, 2026, before the first tip."""
+    from datetime import datetime, timezone
+    from zoneinfo import ZoneInfo
+    from .data import get_json
+    from .logos import logo_uri
+    today = today or datetime.now(ZoneInfo("America/Los_Angeles")).date()
+    if today != date(2026, 12, 25):
+        raise NoContent("Christmas Day only.")
+    ev = get_json("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225")["events"]
+    ev = sorted(ev, key=lambda e: e["date"])
+    side = lambda e, h: next(c["team"]["abbreviation"] for c in e["competitions"][0]["competitors"] if c["homeAway"] == h)
+    games = [(side(e, "away"), side(e, "home"), datetime.fromisoformat(e["date"].replace("Z", "+00:00"))) for e in ev]
+    if games and datetime.now(timezone.utc) >= games[0][2]:
+        raise NoContent("The first Christmas game has started.")
+    rep = C.Report("stats nba xmas")
+    rep.require({g[:2] for g in games} == XMAS_2026 and len(games) == 5, "nba: ESPN shows the announced Christmas games", f"{games}")
+    if not rep.ok:
+        raise DataError("Christmas schedule mismatch")
+    t, thru = nba_teams(rep)
+    when = lambda d: f"{d.astimezone(ZoneInfo('America/New_York')):%-I:%M %p} ET".replace(":00 ", " ")
+    lead = "Christmas Day in the NBA 🎄🏀\n" + "\n".join(f"🏀 {N.name(a)} at {N.name(h)}, {when(d)}" for a, h, d in games)
+    return _scatter(out_dir, N._week_key(thru, "scatter"), "nba_xmas", t, N.name, lambda a: logo_uri(a, "nba"),
+                    lambda a: N.teams().get(a, {}).get("color", "#3A4A6B"), "nba", N._thru(thru),
+                    "ESPN · scores verified", NBA_DATA, NBA_TAGS, rep, only={x for g in games for x in g[:2]}, group="Christmas",
+                    lead=lead, ask="Which Christmas team is for real? 👇", share="📤 Send this to whoever controls the TV today.")
 
 
 HR_QUADS = ("GOOD EVERYWHERE", "ROAD WARRIORS", "ONLY AT HOME", "BAD EVERYWHERE")
@@ -551,4 +595,4 @@ def nfl_homeroad(ctx, out_dir, sizes=None):
 
 
 BUILDERS_CTX = {"st_scatter": nfl_scatter, "st_homeroad": nfl_homeroad, "st_offense": nfl_offense, "st_margin": nfl_dominant, "st_board": nfl_board, "st_fantasy": nfl_fantasy_week}
-BUILDERS = {"nba_scatter": nba_scatter, "nba_homeroad": nba_homeroad, "nba_scorers": nba_scorers, "nba_offense": nba_offense, "nba_margin": nba_dominant, "nba_board": nba_board}
+BUILDERS = {"nba_scatter": nba_scatter, "nba_xmas": nba_xmas, "nba_homeroad": nba_homeroad, "nba_scorers": nba_scorers, "nba_offense": nba_offense, "nba_margin": nba_dominant, "nba_board": nba_board}

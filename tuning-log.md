@@ -296,3 +296,20 @@ backup + nba_scatter, Sat st_homeroad, daily cfp_day from Dec 18, cfp_byes from 
 
 **Watch Thu Dec 17:** does reach recover with fewer, spaced posts? If the next 3 charts are still under ~1,000 views,
 it's an account-level slump, not a format problem: tell the owner plainly. cfp_upsets (Thu) is the first CFP post since.
+
+## 2026-12-21 (Mon, Jarvis weekly review)
+
+**Numbers:** followers **41** (40 a week ago). Partial recovery from the Dec 7-14 slump: cfp_day (Fri, first playoff game day)
+16.3K views / 7,051 reach, the Saturday one 2.5K, st_scatter 3.6K / 8 comments. The rest are still small: st_homeroad 752,
+nba_homeroad 700, st_resume 376 (10 shares), cfp_upsets 319, nba_scatter 304 (three Fridays in a row near 300).
+**Health:** no errors or blocks. cfp_byes test-built for Tue Dec 29: 118 checks, 0 blocking (byes are 1-7).
+**Read:** fresh moments are what travel (playoff game day 16.3K vs the evergreen weekly charts at 300-750). Two game-day posts
+is thin evidence, so no format was cut.
+
+**Changed (1):** `nba_xmas`, one-off, Fri Dec 25 at 7am PT, two hours before the first tip: the weekly NBA scatter with only the
+10 teams playing that day, plus the five games in the caption. It shares the weekly scatter's key, so the 3pm one skips.
+ESPN's scoreboard must show exactly the five announced games or it blocks. Test build: 2,164 checks, 0 blocking.
+Hand-checked with ESPN's standings: Celtics 104.5 allowed, Heat 118.5 scored.
+
+**Watch:** nba_xmas vs the ~300-view Friday scatters. If a game-day version wins again, tie the weekly NBA charts to big slates.
+nba_scatter is the retirement candidate if January's stay near 300. Delete the nba_xmas job after Dec 25.

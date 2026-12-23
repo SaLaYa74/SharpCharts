@@ -2028,5 +2028,10 @@
     "at": "2026-12-23T08:00-08:00",
     "detail": "No playoff game today.",
     "status": "skipped"
+  },
+  "2026-12-23:st_scatter": {
+    "at": "2026-12-23T12:00-08:00",
+    "detail": "https://www.instagram.com/reel/DhTcHC0B3pG/",
+    "status": "posted"
   }
 }

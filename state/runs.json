@@ -2058,5 +2058,10 @@
     "at": "2026-12-24T12:00-08:00",
     "detail": "cfp-upsets-2026 already posted",
     "status": "skipped"
+  },
+  "2026-12-24:st_resume": {
+    "at": "2026-12-24T15:00-08:00",
+    "detail": "https://www.instagram.com/reel/DhWVc2wCNbD/",
+    "status": "posted"
   }
 }

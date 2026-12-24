@@ -2048,5 +2048,10 @@
     "at": "2026-12-24T08:00-08:00",
     "detail": "No playoff game today.",
     "status": "skipped"
+  },
+  "2026-12-24:cfp_upsets": {
+    "at": "2026-12-24T12:00-08:00",
+    "detail": "cfp-upsets-2026 already posted",
+    "status": "skipped"
   }
 }

@@ -1,0 +1,159 @@
+{
+ "league": "nfl",
+ "what": "record vs winning teams",
+ "teams": [
+  {
+   "label": "49ers",
+   "names": [
+    "49ers",
+    "san francisco",
+    "san francisco 49ers"
+   ],
+   "line": "49ers: 7-0 vs teams with a winning record right now (13-1 overall, thru Week 15)."
+  },
+  {
+   "label": "Bills",
+   "names": [
+    "bills",
+    "buffalo",
+    "buffalo bills"
+   ],
+   "line": "Bills: 6-2 vs teams with a winning record right now (12-2 overall, thru Week 15)."
+  },
+  {
+   "label": "Bears",
+   "names": [
+    "bears",
+    "chicago",
+    "chicago bears"
+   ],
+   "line": "Bears: 5-3 vs teams with a winning record right now (11-3 overall, thru Week 15)."
+  },
+  {
+   "label": "Broncos",
+   "names": [
+    "broncos",
+    "denver",
+    "denver broncos"
+   ],
+   "line": "Broncos: 5-3 vs teams with a winning record right now (11-3 overall, thru Week 15)."
+  },
+  {
+   "label": "Jaguars",
+   "names": [
+    "jacksonville",
+    "jacksonville jaguars",
+    "jaguars"
+   ],
+   "line": "Jaguars: 4-3 vs teams with a winning record right now (10-4 overall, thru Week 15)."
+  },
+  {
+   "label": "Lions",
+   "names": [
+    "detroit",
+    "detroit lions",
+    "lions"
+   ],
+   "line": "Lions: 4-3 vs teams with a winning record right now (11-3 overall, thru Week 15)."
+  },
+  {
+   "label": "Vikings",
+   "names": [
+    "minnesota",
+    "minnesota vikings",
+    "vikings"
+   ],
+   "line": "Vikings: 5-4 vs teams with a winning record right now (10-4 overall, thru Week 15)."
+  },
+  {
+   "label": "Browns",
+   "names": [
+    "browns",
+    "cleveland",
+    "cleveland browns"
+   ],
+   "line": "Browns: 3-3 vs teams with a winning record right now (8-6 overall, thru Week 15)."
+  },
+  {
+   "label": "Seahawks",
+   "names": [
+    "seahawks",
+    "seattle",
+    "seattle seahawks"
+   ],
+   "line": "Seahawks: 3-4 vs teams with a winning record right now (9-5 overall, thru Week 15)."
+  },
+  {
+   "label": "Steelers",
+   "names": [
+    "pittsburgh",
+    "pittsburgh steelers",
+    "steelers"
+   ],
+   "line": "Steelers: 3-4 vs teams with a winning record right now (8-5-1 overall, thru Week 15)."
+  },
+  {
+   "label": "Patriots",
+   "names": [
+    "new england",
+    "new england patriots",
+    "patriots"
+   ],
+   "line": "Patriots: 4-6 vs teams with a winning record right now (8-6 overall, thru Week 15)."
+  },
+  {
+   "label": "Giants",
+   "names": [
+    "giants",
+    "new york",
+    "new york giants"
+   ],
+   "line": "Giants: 2-3 vs teams with a winning record right now (8-5-1 overall, thru Week 15)."
+  },
+  {
+   "label": "Packers",
+   "names": [
+    "green bay",
+    "green bay packers",
+    "packers"
+   ],
+   "line": "Packers: 3-5 vs teams with a winning record right now (8-6 overall, thru Week 15)."
+  },
+  {
+   "label": "Bengals",
+   "names": [
+    "bengals",
+    "cincinnati",
+    "cincinnati bengals"
+   ],
+   "line": "Bengals: 2-4 vs teams with a winning record right now (9-5 overall, thru Week 15)."
+  },
+  {
+   "label": "Chiefs",
+   "names": [
+    "chiefs",
+    "kansas city",
+    "kansas city chiefs"
+   ],
+   "line": "Chiefs: 2-5 vs teams with a winning record right now (9-5 overall, thru Week 15)."
+  },
+  {
+   "label": "Panthers",
+   "names": [
+    "carolina",
+    "carolina panthers",
+    "panthers"
+   ],
+   "line": "Panthers: 2-5 vs teams with a winning record right now (8-6 overall, thru Week 15)."
+  },
+  {
+   "label": "Rams",
+   "names": [
+    "los angeles",
+    "los angeles rams",
+    "rams"
+   ],
+   "line": "Rams: 2-5 vs teams with a winning record right now (8-6 overall, thru Week 15)."
+  }
+ ]
+}

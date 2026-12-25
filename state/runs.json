@@ -2084,6 +2084,11 @@
     "detail": "cfp-upsets-2026 already posted",
     "status": "skipped"
   },
+  "2026-12-25:nba_scatter": {
+    "at": "2026-12-25T15:00-08:00",
+    "detail": "nba-2027-w2652-scatter already posted",
+    "status": "duplicate"
+  },
   "2026-12-25:nba_xmas": {
     "at": "2026-12-25T07:00-08:00",
     "detail": "https://www.instagram.com/reel/DhYDVCVgomH/",

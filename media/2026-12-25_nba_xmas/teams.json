@@ -1,0 +1,101 @@
+{
+ "league": "nba",
+ "what": "points scored vs allowed",
+ "teams": [
+  {
+   "label": "Celtics",
+   "names": [
+    "boston",
+    "boston celtics",
+    "celtics"
+   ],
+   "line": "Celtics: 113.6 points a game (6th) and 104.5 allowed (1st fewest), good at both (thru Dec\u00a024)."
+  },
+  {
+   "label": "Knicks",
+   "names": [
+    "knicks",
+    "new york",
+    "new york knicks"
+   ],
+   "line": "Knicks: 109.2 points a game (10th) and 107.3 allowed (3rd fewest), defense first (thru Dec\u00a024)."
+  },
+  {
+   "label": "76ers",
+   "names": [
+    "76ers",
+    "philadelphia",
+    "philadelphia 76ers",
+    "sixers"
+   ],
+   "line": "76ers: 110.3 points a game (9th) and 112.4 allowed (6th fewest), defense first (thru Dec\u00a024)."
+  },
+  {
+   "label": "Spurs",
+   "names": [
+    "san antonio",
+    "san antonio spurs",
+    "spurs"
+   ],
+   "line": "Spurs: 115.6 points a game (4th) and 105.7 allowed (2nd fewest), good at both (thru Dec\u00a024)."
+  },
+  {
+   "label": "Thunder",
+   "names": [
+    "okc",
+    "oklahoma city",
+    "oklahoma city thunder",
+    "thunder"
+   ],
+   "line": "Thunder: 113.2 points a game (7th) and 110.8 allowed (5th fewest), good at both (thru Dec\u00a024)."
+  },
+  {
+   "label": "Heat",
+   "names": [
+    "heat",
+    "miami",
+    "miami heat"
+   ],
+   "line": "Heat: 118.5 points a game (1st) and 116.8 allowed (10th fewest), all offense (thru Dec\u00a024)."
+  },
+  {
+   "label": "Wolves",
+   "names": [
+    "minnesota",
+    "minnesota timberwolves",
+    "timberwolves",
+    "wolves"
+   ],
+   "line": "Wolves: 115.5 points a game (5th) and 108.5 allowed (4th fewest), good at both (thru Dec\u00a024)."
+  },
+  {
+   "label": "Lakers",
+   "names": [
+    "lakers",
+    "lal",
+    "los angeles",
+    "los angeles lakers"
+   ],
+   "line": "Lakers: 117.1 points a game (2nd) and 112.4 allowed (7th fewest), good at both (thru Dec\u00a024)."
+  },
+  {
+   "label": "Warriors",
+   "names": [
+    "dubs",
+    "golden state",
+    "golden state warriors",
+    "warriors"
+   ],
+   "line": "Warriors: 113.2 points a game (7th) and 113.7 allowed (8th fewest), all offense (thru Dec\u00a024)."
+  },
+  {
+   "label": "Nuggets",
+   "names": [
+    "denver",
+    "denver nuggets",
+    "nuggets"
+   ],
+   "line": "Nuggets: 116.1 points a game (3rd) and 114.9 allowed (9th fewest), all offense (thru Dec\u00a024)."
+  }
+ ]
+}

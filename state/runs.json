@@ -2068,5 +2068,10 @@
     "at": "2026-12-25T06:00-08:00",
     "detail": "4 snapshot files",
     "status": "done"
+  },
+  "2026-12-25:nba_xmas": {
+    "at": "2026-12-25T07:00-08:00",
+    "detail": "https://www.instagram.com/reel/DhYDVCVgomH/",
+    "status": "posted"
   }
 }

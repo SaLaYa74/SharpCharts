@@ -2069,6 +2069,11 @@
     "detail": "4 snapshot files",
     "status": "done"
   },
+  "2026-12-25:cfp_day": {
+    "at": "2026-12-25T08:00-08:00",
+    "detail": "No playoff game today.",
+    "status": "skipped"
+  },
   "2026-12-25:nba_xmas": {
     "at": "2026-12-25T07:00-08:00",
     "detail": "https://www.instagram.com/reel/DhYDVCVgomH/",

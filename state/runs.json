@@ -2098,5 +2098,10 @@
     "at": "2026-12-26T06:00-08:00",
     "detail": "6 snapshot files",
     "status": "done"
+  },
+  "2026-12-26:cfp_day": {
+    "at": "2026-12-26T08:00-08:00",
+    "detail": "No playoff game today.",
+    "status": "skipped"
   }
 }

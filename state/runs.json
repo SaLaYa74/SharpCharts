@@ -2113,5 +2113,10 @@
     "at": "2026-12-26T10:00-08:00",
     "detail": "https://www.instagram.com/reel/Dha8zMCOAt_/",
     "status": "posted"
+  },
+  "2026-12-27:archive_am": {
+    "at": "2026-12-27T06:00-08:00",
+    "detail": "8 snapshot files",
+    "status": "done"
   }
 }

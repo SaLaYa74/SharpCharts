@@ -47,19 +47,25 @@ JOBS = [
     # Job("nba_scorers", "nba_scorers", (MON, SAT, SUN), "09:30", live=True, start="2026-11-01", note="Reel: last night's top NBA scorers"),
     # RETIRED Dec 14 (Jarvis weekly review): nba_scorers is the page's weakest format by 2-3x for 6 weeks (avg ~280-430
     # reach, 4.4 s watch, ~0 shares; this week 263 and 295 views vs 577-1,067 for every chart). Builder kept in stats.py.
-    Job("st_scatter",  "st_scatter",  (WED,), "12:00", live=True, note="Reel: NFL offense vs defense, every team as a logo"),
+    # Dec 29 (owner: "still struggling to convert views"; "Yes, build both"): the five charts commented out below ran every
+    # week and faded (NBA home/road: 15.8K, 31K, then about 1,100, 700, 700). They now share four rotating slots with four new
+    # questions (sharpcharts/weekly.py): never-run first, then longest ago, no repeat within 13 days.
+    Job("nba_question", "nba_question", (TUE, FRI), "15:00", live=True, start="2026-12-29", note="Reel: this week's NBA question, every team as a logo"),
+    Job("nfl_wed",      "nfl_question", (WED,), "12:00", live=True, start="2026-12-30", note="Reel: this week's NFL question, every team as a logo"),
+    Job("nfl_sat",      "nfl_question", (SAT,), "10:00", live=True, start="2026-12-30", note="Reel: this week's NFL question, every team as a logo"),
+    # Job("st_scatter",  "st_scatter",  (WED,), "12:00", live=True, note="Reel: NFL offense vs defense, every team as a logo"),
     # Nov 29 roundtable: NFL home vs road margin chart, Saturdays (the NBA version got 15.8K views on Nov 24).
-    Job("st_homeroad", "st_homeroad", (SAT,), "10:00", live=True, start="2026-12-05",
-        note="Reel: NFL home vs road point margin, every team as a logo"),
-    Job("nba_scatter", "nba_scatter", (FRI,), "15:00", live=True, start="2026-11-07", note="Reel: NBA offense vs defense, every team as a logo"),
+    # Job("st_homeroad", "st_homeroad", (SAT,), "10:00", live=True, start="2026-12-05",
+    #     note="Reel: NFL home vs road point margin, every team as a logo"),
+    # Job("nba_scatter", "nba_scatter", (FRI,), "15:00", live=True, start="2026-11-07", note="Reel: NBA offense vs defense, every team as a logo"),
     # Jarvis Nov 24 (roundtable, owner: "Apply all"): the NBA scatter broke out (4,741 views, 16 shares, Nov 20), so a
     # second everyone-on-one-chart NBA Reel on Tuesdays: home vs road point margin ("who's only good at home?").
     # Dec 21 (Jarvis): Christmas morning (7am PT / 10am ET, two hours before the first tip), only the 10 teams playing. Same
     # key as nba_scatter, so that afternoon's regular one skips. One-off: delete after Dec 25.
     # RETIRED Dec 29 (Jarvis): posted Dec 25.
     # Job("nba_xmas",    "nba_xmas",    (FRI,), "07:00", live=True, start="2026-12-25", note="Reel: NBA Christmas teams, offense vs defense"),
-    Job("nba_homeroad", "nba_homeroad", (TUE,), "15:00", live=True, start="2026-11-24",
-        note="Reel: NBA home vs road point margin, every team as a logo"),
+    # Job("nba_homeroad", "nba_homeroad", (TUE,), "15:00", live=True, start="2026-11-24",
+    #     note="Reel: NBA home vs road point margin, every team as a logo"),
     # CFP committee ranking (Tuesdays, final one a Sunday): checks every morning, posts once per new ranking.
     # Nov 20 (owner): the Top 10 ladder is retired (234 views on Nov 18; ESPN already shows everyone the Top 10). The
     # scatter is our take nobody else has, so it gets the slot.
@@ -134,8 +140,8 @@ JOBS = [
     # Dec 7 (Jarvis weekly review): the NFL version of "who's beaten anybody good?" (college: 43K views, 33 comments;
     # the owner's inspiration was an NFL chart with 8.3K likes). Contenders (.500+) by record vs teams with a winning
     # record now. Thursday afternoon, before Thursday Night Football, once the week is complete through Monday night.
-    Job("st_resume",   "st_resume",   (THU,), "15:00", live=True, start="2026-12-10",
-        note="Reel: NFL who's beaten anybody good? Contenders' record vs teams with a winning record"),
+    # Job("st_resume",   "st_resume",   (THU,), "15:00", live=True, start="2026-12-10",
+    #     note="Reel: NFL who's beaten anybody good? Contenders' record vs teams with a winning record"),
     # Job("cfp_scatter", "cfp_scatter", (THU,), "12:00", live=True, start="2026-11-19", big=True,
     # note="Reel: CFP Top 25 national rank in total offense vs total defense, logo scatter (NCAA.com, checked vs "
     # "ESPN box scores; falls back to points per game if the yards sources disagree)"),

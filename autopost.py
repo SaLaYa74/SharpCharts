@@ -39,6 +39,7 @@ from sharpcharts import rivalry as RIV
 from sharpcharts import holiday as HOL
 from sharpcharts import news as NEWS
 from sharpcharts import resume as RZ
+from sharpcharts import weekly as WK            # Dec 29: the weekly question rotation (no chart repeats within ~2 weeks)
 from sharpcharts import reels as R
 from sharpcharts import sports as S
 from sharpcharts import v2 as V2
@@ -133,6 +134,10 @@ class Runner:
             return RIV.BUILDERS[job.builder](out_dir)
         if job.builder in RZ.BUILDERS:
             return RZ.BUILDERS[job.builder](out_dir)
+        if job.builder in WK.BUILDERS:
+            return WK.BUILDERS[job.builder](out_dir)
+        if job.builder in WK.BUILDERS_CTX:
+            return WK.BUILDERS_CTX[job.builder](self.ctx, out_dir)
         if job.builder in ST.BUILDERS_CTX:
             return ST.BUILDERS_CTX[job.builder](self.ctx, out_dir)
         if job.builder in RZ.BUILDERS_CTX:                      # Dec 7: NFL "who's beaten anybody good?"

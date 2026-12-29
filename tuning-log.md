@@ -334,3 +334,14 @@ Bills 29.9 scored, Vikings 16.3 allowed, Jaguars +24.6 home / +3.4 road.
 **Not changed:** the format mix. nba_scatter stays the retirement candidate if January's posts are near 300.
 **Watch Thu Dec 31:** cfp_byes (today), cfp_day on quarterfinal days (Dec 30, Jan 1). For Mon Jan 4: plan an NFL playoff-field scatter for when
 the bracket is set (the college version, sel_field, got 18K).
+
+## 2026-12-29 (Tue, with the owner): a new question every time
+
+**Owner:** views aren't converting; "Yes, build both". The same charts ran every week and faded (NBA home/road: 15.8K, 31K, then ~1,100, 700, 700).
+Weekly slots now rotate (sharpcharts/weekly.py): NBA Tue + Fri 15:00, NFL Wed 12:00 + Sat 10:00. Never-run charts go first, then longest ago, nothing
+repeats within 13 days. The Thursday st_resume slot is gone (it's in the rotation).
+**New:** nba_fourth (Tue Dec 29), nfl_record (Wed Dec 30), nba_form (Fri Jan 1), nfl_form (Sat Jan 2). Same verified finals; quarter scores are ESPN only
+(NBA.com refuses automated requests), checked by quarters adding up to finals. The headline's corner is shaded, and teams within half a point of a
+line are faded and never counted.
+**To do in weekly reviews:** add one or two new questions a week to weekly.NBA / weekly.NFL. The NFL list needs playoff versions after Week 18.
+**Baseline to beat** (posts with 1,000+ reach, through Dec 29): 6.6 likes and 2.6 shares per 1K reach; about 0.2 new followers per 1K reach.

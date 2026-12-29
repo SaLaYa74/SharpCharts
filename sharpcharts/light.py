@@ -303,7 +303,7 @@ def _spread(xs, ys, gap=66, limit=26, rounds=80, lines=None):
 
 
 def scatter(title, highlight, subtitle, points, xlab, ylab, source, avg, quads, tall=True, p=1.0, hl_color="#16A34A",
-            flip_x=False, ticks=None, tf=None, flip_y=True):
+            flip_x=False, ticks=None, tf=None, flip_y=True, focus=None):
     """Logo scatter: every team is a dot. points: [dict(x, y, logo (data URI or None), abbr, color)].
     The y axis is flipped so fewer points allowed sits higher (up and right = good at both).
     avg: (x_avg, y_avg) dashed lines; quads: labels (top-right, top-left, bottom-right, bottom-left).
@@ -311,7 +311,9 @@ def scatter(title, highlight, subtitle, points, xlab, ylab, source, avg, quads, 
     ticks: fixed tick values for both axes (e.g. ranks 1, 5, 10, 25, 50, 100) instead of round-number ticks.
     tf: axis transform applied to every value, ticks and averages included (math.sqrt spreads out the top ranks,
     where the Top 25 crowds together; the printed tick labels stay in real units).
-    flip_y=False: high y values on top (e.g. road point margin, where more is better)."""
+    flip_y=False: high y values on top (e.g. road point margin, where more is better).
+    focus (Dec 29): 'tr'/'tl'/'br'/'bl', the corner the headline is about: it alone is shaded, in yellow, with a red label.
+    A point with dim=True is drawn faded (a team too close to a line to count in the headline)."""
     W, H, L0, R0, T0, B0 = 960, 1060, 96, 24, 24, 96
     tf = tf or (lambda v: v)
     points = [dict(q, x=tf(q["x"]), y=tf(q["y"])) for q in points]
@@ -341,6 +343,11 @@ def scatter(title, highlight, subtitle, points, xlab, ylab, source, avg, quads, 
     g.append(f'<line x1="{ax:.0f}" y1="{T0}" x2="{ax:.0f}" y2="{H - B0}" stroke="#1F2937" stroke-width="3" stroke-dasharray="12 10" opacity=".5"/>'
              f'<line x1="{L0}" y1="{ay:.0f}" x2="{W - R0}" y2="{ay:.0f}" stroke="#1F2937" stroke-width="3" stroke-dasharray="12 10" opacity=".5"/>')
     qc = ("#15803D", "#6B7280", "#6B7280", "#DC2626")
+    if focus:
+        bx = {"tr": (ax, T0, W - R0 - ax, ay - T0), "tl": (L0, T0, ax - L0, ay - T0),
+              "br": (ax, ay, W - R0 - ax, H - B0 - ay), "bl": (L0, ay, ax - L0, H - B0 - ay)}[focus]
+        g[0:2] = ['<rect x="{:.0f}" y="{:.0f}" width="{:.0f}" height="{:.0f}" fill="#FDE047" opacity=".32"/>'.format(*bx)]
+        qc = tuple("#DC2626" if c == focus else "#6B7280" for c in ("tr", "tl", "br", "bl"))
     for (tx, ty, anchor), text, col in zip(((W - R0 - 16, T0 + 44, "end"), (L0 + 16, T0 + 44, "start"),
                                             (W - R0 - 16, H - B0 - 20, "end"), (L0 + 16, H - B0 - 20, "start")), quads, qc):
         g.append(f'<text x="{tx}" y="{ty}" text-anchor="{anchor}" font-family="Baloo 2" font-size="34" font-weight="800" '
@@ -361,7 +368,7 @@ def scatter(title, highlight, subtitle, points, xlab, ylab, source, avg, quads, 
         k = max(0.0, min(1.0, (p - d) / .55))
         e = 1 - (1 - k) ** 3
         px, py = cx + (fx[i] - cx) * e, cy + (fy[i] - cy) * e
-        op = min(1, k * 1.8)
+        op = min(1, k * 1.8) * (.38 if q.get("dim") else 1)
         if q.get("logo"):
             dot = (f'<circle cx="{px:.1f}" cy="{py:.1f}" r="35" fill="#fff" stroke="#1F2937" stroke-width="3"/>'
                    f'<image href="{q["logo"]}" x="{px - 27:.1f}" y="{py - 27:.1f}" width="54" height="54"/>')
@@ -370,7 +377,7 @@ def scatter(title, highlight, subtitle, points, xlab, ylab, source, avg, quads, 
                    f'<text x="{px:.1f}" y="{py + 9:.1f}" text-anchor="middle" font-family="Baloo 2" font-size="26" font-weight="800" fill="#fff">{escape(q["abbr"])}</text>')
         g.append(f'<g opacity="{op:.2f}">{dot}</g>')
     t = escape(title).replace("{hl}", f"<em>{escape(highlight)}</em>")
-    body = f'''<div class="t" style="--hl:{hl_color};font-size:92px">{t}</div><div class="s">{escape(subtitle)}</div>
+    body = f'''<div class="t" style="--hl:{hl_color};font-size:92px;text-wrap:balance">{t}</div><div class="s">{escape(subtitle)}</div>
 <div style="flex:1;display:flex;align-items:center;justify-content:center;margin-top:18px;min-height:0">
 <svg viewBox="0 0 {W} {H}" style="width:100%;height:100%" font-family="Nunito, Arial, sans-serif">{"".join(g)}</svg></div>'''
     return _page(body, tall, source)

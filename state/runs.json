@@ -2153,5 +2153,10 @@
     "at": "2026-12-29T08:00-08:00",
     "detail": "No playoff game today.",
     "status": "skipped"
+  },
+  "2026-12-29:nfl_penalties": {
+    "at": "2026-12-29T09:00-08:00",
+    "detail": "https://www.instagram.com/reel/DhikQr-NkZp/",
+    "status": "posted"
   }
 }

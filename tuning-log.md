@@ -313,3 +313,24 @@ Hand-checked with ESPN's standings: Celtics 104.5 allowed, Heat 118.5 scored.
 
 **Watch:** nba_xmas vs the ~300-view Friday scatters. If a game-day version wins again, tie the weekly NBA charts to big slates.
 nba_scatter is the retirement candidate if January's stay near 300. Delete the nba_xmas job after Dec 25.
+
+## 2026-12-29 (Tue; Monday's Jarvis weekly review, run a day late)
+
+**Numbers (7 days):** followers **44** (41 a week ago), account reach 9.3K, about 0.3 new followers per 1K reach. st_homeroad (Sat)
+17.7K views / 7.9K reach / 10.6 s watch, after 759 the week before with the same format. Everything else is still small: nba_xmas
+993, st_scatter 805, nba_homeroad 724 (2 shares), st_resume 672.
+**Health:** no errors or blocks. The radar dry-built today's and tomorrow's posts and retired nba_xmas.
+**nba_xmas:** 993 views vs 310 / 268 / 318 for the three Friday scatters before it. Second sign that game-day versions travel further.
+
+**Fixed (light.py, used by every logo scatter):**
+1. Logos nudged apart to avoid overlaps could drift up to 26 px over a dashed average line, so a team just below average could be
+   drawn in the "good at both" corner. Captions and counts were always right (they come from the data, not the drawing). A logo's
+   center now can't cross a line, and the build stops if one does. Found on Paycheck Math's state scatter; past SharpCharts
+   posts were not re-checked one by one.
+2. Axis labels like "17.5" ran into the axis title on tomorrow's NFL scatter; the chart now leaves room for them.
+Tested: nba_homeroad, st_scatter and st_homeroad rebuilt with 0 blocking; 300 random charts with no crossing. Hand-counted from raw scores:
+Bills 29.9 scored, Vikings 16.3 allowed, Jaguars +24.6 home / +3.4 road.
+
+**Not changed:** the format mix. nba_scatter stays the retirement candidate if January's posts are near 300.
+**Watch Thu Dec 31:** cfp_byes (today), cfp_day on quarterfinal days (Dec 30, Jan 1). For Mon Jan 4: plan an NFL playoff-field scatter for when
+the bracket is set (the college version, sel_field, got 18K).

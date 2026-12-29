@@ -270,9 +270,12 @@ def _ticks(lo, hi, n=5):
     return out
 
 
-def _spread(xs, ys, gap=66, limit=26, rounds=80):
+def _spread(xs, ys, gap=66, limit=26, rounds=80, lines=None):
     """Nudge logo centers apart so no two overlap more than a sliver, moving none more than `limit` px from its
-    true spot (Nov 20: Georgia was hidden under Ohio State and Notre Dame). Pure layout; the data is untouched."""
+    true spot (Nov 20: Georgia was hidden under Ohio State and Notre Dame). Pure layout; the data is untouched.
+    lines=(ax, ay), Dec 29 (Jarvis): no logo's center may cross a dashed average line, so a team just below average is
+    never drawn in the "good at both" corner (found on Paycheck Math's state scatter)."""
+    side = lambda v, true, line: max(v, line + min(true - line, 8)) if true >= line else min(v, line - min(line - true, 8))
     ox, oy, xs, ys = list(xs), list(ys), list(xs), list(ys)
     for _ in range(rounds):
         moved = False
@@ -288,6 +291,8 @@ def _spread(xs, ys, gap=66, limit=26, rounds=80):
                 xs[i] -= dx * push; ys[i] -= dy * push; xs[j] += dx * push; ys[j] += dy * push
                 moved = True
         for i in range(len(xs)):          # never drift far from the real value
+            if lines:
+                xs[i], ys[i] = side(xs[i], ox[i], lines[0]), side(ys[i], oy[i], lines[1])
             ddx, ddy = xs[i] - ox[i], ys[i] - oy[i]
             dd = (ddx * ddx + ddy * ddy) ** .5
             if dd > limit:
@@ -317,6 +322,8 @@ def scatter(title, highlight, subtitle, points, xlab, ylab, source, avg, quads, 
     # (labels take the top ~55 px and bottom ~50 px; a logo is 35 px in radius). Nov 19: Iowa sat on DEFENSE FIRST.
     dpp = (max(ys) - min(ys)) / (H - T0 - B0 - 200) or .01
     x0, x1, y0, y1 = min(xs) - padx, max(xs) + padx, min(ys) - 100 * dpp, max(ys) + 100 * dpp
+    if not ticks and any(len(f"{v + 0:g}") > 3 for v in _ticks(y0, y1)):
+        L0 += 34           # Dec 29 (Jarvis): labels like "17.5" ran into the axis title
     X = lambda v: L0 + ((x1 - v) if flip_x else (v - x0)) / (x1 - x0) * (W - L0 - R0)
     Y = lambda v: T0 + ((v - y0) if flip_y else (y1 - v)) / (y1 - y0) * (H - T0 - B0)   # flip_y: low values on top
     ax, ay = X(avg[0]), Y(avg[1])
@@ -344,7 +351,11 @@ def scatter(title, highlight, subtitle, points, xlab, ylab, source, avg, quads, 
     cx, cy = (L0 + W - R0) / 2, (T0 + H - B0) / 2
     n = len(points)
     pts = sorted(points, key=lambda q: q["abbr"])
-    fx, fy = _spread([X(q["x"]) for q in pts], [Y(q["y"]) for q in pts])
+    rx, ry = [X(q["x"]) for q in pts], [Y(q["y"]) for q in pts]
+    fx, fy = _spread(rx, ry, lines=(ax, ay))
+    crossed = [q["abbr"] for q, a, b, c, d in zip(pts, rx, fx, ry, fy) if (a >= ax) != (b >= ax) or (c >= ay) != (d >= ay)]
+    if crossed:            # a logo on the wrong side of an average line is a wrong chart: never publish it
+        raise ValueError(f"scatter: logos drawn on the wrong side of an average line: {crossed}")
     for i, q in enumerate(pts):
         d = i / n * .45
         k = max(0.0, min(1.0, (p - d) / .55))

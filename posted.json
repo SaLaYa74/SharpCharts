@@ -1721,6 +1721,16 @@
     "scheduled": "07:00",
     "trial": false
   },
+  "nba-2027-w2653-fourth": {
+    "images": 1,
+    "job": "nba_question",
+    "media": "reel",
+    "media_id": "18423900118093877",
+    "permalink": "https://www.instagram.com/reel/DhjNewaSHGW/",
+    "posted_at": "2026-12-29T23:02:42+00:00",
+    "scheduled": "15:00",
+    "trial": false
+  },
   "news-2026-11-25-mccarthy-ou": {
     "images": 1,
     "job": "mccarthy_ou",

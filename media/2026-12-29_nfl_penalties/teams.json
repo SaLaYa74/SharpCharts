@@ -1,0 +1,290 @@
+{
+ "league": "nfl",
+ "what": "penalty yard gap",
+ "teams": [
+  {
+   "label": "Seahawks",
+   "names": [
+    "seahawks",
+    "seattle",
+    "seattle seahawks"
+   ],
+   "line": "Seahawks: 21st of 32. 101 penalties for 869 yards, opponents 110 for 809 (thru Week 16)."
+  },
+  {
+   "label": "Patriots",
+   "names": [
+    "new england",
+    "new england patriots",
+    "patriots"
+   ],
+   "line": "Patriots: 13th of 32. 105 penalties for 810 yards, opponents 97 for 831 (thru Week 16)."
+  },
+  {
+   "label": "Rams",
+   "names": [
+    "los angeles rams",
+    "rams"
+   ],
+   "line": "Rams: 16th of 32. 100 penalties for 796 yards, opponents 93 for 795 (thru Week 16)."
+  },
+  {
+   "label": "49ers",
+   "names": [
+    "49ers",
+    "san francisco",
+    "san francisco 49ers"
+   ],
+   "line": "49ers: 30th of 32. 104 penalties for 891 yards, opponents 90 for 700 (thru Week 16)."
+  },
+  {
+   "label": "Panthers",
+   "names": [
+    "carolina",
+    "carolina panthers",
+    "panthers"
+   ],
+   "line": "Panthers: 32nd of 32. 124 penalties for 1070 yards, opponents 107 for 737 (thru Week 16)."
+  },
+  {
+   "label": "Bears",
+   "names": [
+    "bears",
+    "chicago",
+    "chicago bears"
+   ],
+   "line": "Bears: 15th of 32. 106 penalties for 816 yards, opponents 114 for 820 (thru Week 16)."
+  },
+  {
+   "label": "Bengals",
+   "names": [
+    "bengals",
+    "cincinnati",
+    "cincinnati bengals"
+   ],
+   "line": "Bengals: 9th of 32. 105 penalties for 898 yards, opponents 121 for 951 (thru Week 16)."
+  },
+  {
+   "label": "Buccaneers",
+   "names": [
+    "buccaneers",
+    "tampa bay",
+    "tampa bay buccaneers"
+   ],
+   "line": "Buccaneers: 6th of 32. 103 penalties for 732 yards, opponents 96 for 898 (thru Week 16)."
+  },
+  {
+   "label": "Lions",
+   "names": [
+    "detroit",
+    "detroit lions",
+    "lions"
+   ],
+   "line": "Lions: 24th of 32. 96 penalties for 798 yards, opponents 88 for 707 (thru Week 16)."
+  },
+  {
+   "label": "Saints",
+   "names": [
+    "new orleans",
+    "new orleans saints",
+    "saints"
+   ],
+   "line": "Saints: 7th of 32. 88 penalties for 653 yards, opponents 107 for 796 (thru Week 16)."
+  },
+  {
+   "label": "Texans",
+   "names": [
+    "houston",
+    "houston texans",
+    "texans"
+   ],
+   "line": "Texans: 17th of 32. 104 penalties for 838 yards, opponents 93 for 832 (thru Week 16)."
+  },
+  {
+   "label": "Bills",
+   "names": [
+    "bills",
+    "buffalo",
+    "buffalo bills"
+   ],
+   "line": "Bills: 26th of 32. 112 penalties for 922 yards, opponents 105 for 808 (thru Week 16)."
+  },
+  {
+   "label": "Colts",
+   "names": [
+    "colts",
+    "indianapolis",
+    "indianapolis colts"
+   ],
+   "line": "Colts: 4th of 32. 90 penalties for 669 yards, opponents 98 for 871 (thru Week 16)."
+  },
+  {
+   "label": "Ravens",
+   "names": [
+    "baltimore",
+    "baltimore ravens",
+    "ravens"
+   ],
+   "line": "Ravens: 27th of 32. 107 penalties for 797 yards, opponents 79 for 673 (thru Week 16)."
+  },
+  {
+   "label": "Jaguars",
+   "names": [
+    "jacksonville",
+    "jacksonville jaguars",
+    "jaguars"
+   ],
+   "line": "Jaguars: 18th of 32. 104 penalties for 830 yards, opponents 114 for 814 (thru Week 16)."
+  },
+  {
+   "label": "Browns",
+   "names": [
+    "browns",
+    "cleveland",
+    "cleveland browns"
+   ],
+   "line": "Browns: 23rd of 32. 118 penalties for 873 yards, opponents 101 for 809 (thru Week 16)."
+  },
+  {
+   "label": "Steelers",
+   "names": [
+    "pittsburgh",
+    "pittsburgh steelers",
+    "steelers"
+   ],
+   "line": "Steelers: 12th of 32. 89 penalties for 764 yards, opponents 104 for 797 (thru Week 16)."
+  },
+  {
+   "label": "Falcons",
+   "names": [
+    "atlanta",
+    "atlanta falcons",
+    "falcons"
+   ],
+   "line": "Falcons: 25th of 32. 107 penalties for 889 yards, opponents 100 for 796 (thru Week 16)."
+  },
+  {
+   "label": "Titans",
+   "names": [
+    "tennessee",
+    "tennessee titans",
+    "titans"
+   ],
+   "line": "Titans: 2nd of 32. 83 penalties for 648 yards, opponents 104 for 903 (thru Week 16)."
+  },
+  {
+   "label": "Jets",
+   "names": [
+    "jets",
+    "new york jets"
+   ],
+   "line": "Jets: 22nd of 32. 110 penalties for 842 yards, opponents 93 for 780 (thru Week 16)."
+  },
+  {
+   "label": "Chargers",
+   "names": [
+    "chargers",
+    "los angeles chargers"
+   ],
+   "line": "Chargers: 14th of 32. 110 penalties for 838 yards, opponents 102 for 848 (thru Week 16)."
+  },
+  {
+   "label": "Cardinals",
+   "names": [
+    "arizona",
+    "arizona cardinals",
+    "cardinals"
+   ],
+   "line": "Cardinals: 31st of 32. 95 penalties for 828 yards, opponents 78 for 621 (thru Week 16)."
+  },
+  {
+   "label": "Raiders",
+   "names": [
+    "las vegas",
+    "las vegas raiders",
+    "raiders"
+   ],
+   "line": "Raiders: 8th of 32. 84 penalties for 634 yards, opponents 98 for 746 (thru Week 16)."
+  },
+  {
+   "label": "Dolphins",
+   "names": [
+    "dolphins",
+    "miami",
+    "miami dolphins"
+   ],
+   "line": "Dolphins: 10th of 32. 98 penalties for 747 yards, opponents 111 for 787 (thru Week 16)."
+  },
+  {
+   "label": "Vikings",
+   "names": [
+    "minnesota",
+    "minnesota vikings",
+    "vikings"
+   ],
+   "line": "Vikings: 3rd of 32. 76 penalties for 614 yards, opponents 107 for 820 (thru Week 16)."
+  },
+  {
+   "label": "Packers",
+   "names": [
+    "green bay",
+    "green bay packers",
+    "packers"
+   ],
+   "line": "Packers: 28th of 32. 117 penalties for 967 yards, opponents 92 for 828 (thru Week 16)."
+  },
+  {
+   "label": "Eagles",
+   "names": [
+    "eagles",
+    "philadelphia",
+    "philadelphia eagles"
+   ],
+   "line": "Eagles: 1st of 32. 93 penalties for 692 yards, opponents 114 for 965 (thru Week 16)."
+  },
+  {
+   "label": "Commanders",
+   "names": [
+    "commanders",
+    "washington",
+    "washington commanders"
+   ],
+   "line": "Commanders: 19th of 32. 91 penalties for 681 yards, opponents 89 for 631 (thru Week 16)."
+  },
+  {
+   "label": "Giants",
+   "names": [
+    "giants",
+    "new york giants"
+   ],
+   "line": "Giants: 11th of 32. 103 penalties for 886 yards, opponents 111 for 925 (thru Week 16)."
+  },
+  {
+   "label": "Cowboys",
+   "names": [
+    "cowboys",
+    "dallas",
+    "dallas cowboys"
+   ],
+   "line": "Cowboys: 20th of 32. 128 penalties for 1102 yards, opponents 129 for 1051 (thru Week 16)."
+  },
+  {
+   "label": "Chiefs",
+   "names": [
+    "chiefs",
+    "kansas city",
+    "kansas city chiefs"
+   ],
+   "line": "Chiefs: 29th of 32. 98 penalties for 880 yards, opponents 99 for 727 (thru Week 16)."
+  },
+  {
+   "label": "Broncos",
+   "names": [
+    "broncos",
+    "denver",
+    "denver broncos"
+   ],
+   "line": "Broncos: 5th of 32. 102 penalties for 771 yards, opponents 107 for 969 (thru Week 16)."
+  }
+ ]
+}

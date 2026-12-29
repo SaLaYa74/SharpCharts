@@ -1,0 +1,281 @@
+{
+ "league": "nba",
+ "what": "first three quarters vs the 4th",
+ "teams": [
+  {
+   "label": "Pistons",
+   "names": [
+    "detroit",
+    "detroit pistons",
+    "pistons"
+   ],
+   "line": "Pistons: +3.2 through three quarters, -0.0 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Celtics",
+   "names": [
+    "boston",
+    "boston celtics",
+    "celtics"
+   ],
+   "line": "Celtics: +10.3 through three quarters, -0.0 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Knicks",
+   "names": [
+    "knicks",
+    "new york",
+    "new york knicks"
+   ],
+   "line": "Knicks: -0.6 through three quarters, +2.5 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "76ers",
+   "names": [
+    "76ers",
+    "philadelphia",
+    "philadelphia 76ers",
+    "sixers"
+   ],
+   "line": "76ers: -1.1 through three quarters, -0.2 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Spurs",
+   "names": [
+    "san antonio",
+    "san antonio spurs",
+    "spurs"
+   ],
+   "line": "Spurs: +9.2 through three quarters, +0.9 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Thunder",
+   "names": [
+    "okc",
+    "oklahoma city",
+    "oklahoma city thunder",
+    "thunder"
+   ],
+   "line": "Thunder: +2.3 through three quarters, +0.7 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Magic",
+   "names": [
+    "magic",
+    "orlando",
+    "orlando magic"
+   ],
+   "line": "Magic: -0.1 through three quarters, +1.6 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Hawks",
+   "names": [
+    "atlanta",
+    "atlanta hawks",
+    "hawks"
+   ],
+   "line": "Hawks: +0.1 through three quarters, +1.5 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Wizards",
+   "names": [
+    "washington",
+    "washington wizards",
+    "wizards"
+   ],
+   "line": "Wizards: -4.8 through three quarters, -1.1 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Bucks",
+   "names": [
+    "bucks",
+    "milwaukee",
+    "milwaukee bucks"
+   ],
+   "line": "Bucks: -9.4 through three quarters, -1.6 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Heat",
+   "names": [
+    "heat",
+    "miami",
+    "miami heat"
+   ],
+   "line": "Heat: +1.8 through three quarters, -1.8 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Wolves",
+   "names": [
+    "minnesota",
+    "minnesota timberwolves",
+    "timberwolves",
+    "wolves"
+   ],
+   "line": "Wolves: +6.7 through three quarters, -0.1 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Nets",
+   "names": [
+    "brooklyn",
+    "brooklyn nets",
+    "nets"
+   ],
+   "line": "Nets: -4.2 through three quarters, -0.1 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Hornets",
+   "names": [
+    "charlotte",
+    "charlotte hornets",
+    "hornets"
+   ],
+   "line": "Hornets: +1.2 through three quarters, -4.0 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Raptors",
+   "names": [
+    "raptors",
+    "toronto",
+    "toronto raptors"
+   ],
+   "line": "Raptors: -1.0 through three quarters, +0.2 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Bulls",
+   "names": [
+    "bulls",
+    "chicago",
+    "chicago bulls"
+   ],
+   "line": "Bulls: -5.6 through three quarters, +2.4 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Grizzlies",
+   "names": [
+    "grizzlies",
+    "memphis",
+    "memphis grizzlies"
+   ],
+   "line": "Grizzlies: +4.4 through three quarters, +2.2 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Jazz",
+   "names": [
+    "jazz",
+    "utah",
+    "utah jazz"
+   ],
+   "line": "Jazz: -7.3 through three quarters, +2.2 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Pelicans",
+   "names": [
+    "new orleans",
+    "new orleans pelicans",
+    "pelicans"
+   ],
+   "line": "Pelicans: -1.9 through three quarters, -4.3 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Pacers",
+   "names": [
+    "indiana",
+    "indiana pacers",
+    "pacers"
+   ],
+   "line": "Pacers: -0.8 through three quarters, +1.2 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Rockets",
+   "names": [
+    "houston",
+    "houston rockets",
+    "rockets"
+   ],
+   "line": "Rockets: +9.6 through three quarters, -1.2 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Mavericks",
+   "names": [
+    "dallas",
+    "dallas mavericks",
+    "mavericks"
+   ],
+   "line": "Mavericks: -0.3 through three quarters, +3.0 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Lakers",
+   "names": [
+    "lakers",
+    "lal",
+    "los angeles",
+    "los angeles lakers"
+   ],
+   "line": "Lakers: +5.5 through three quarters, -1.5 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Warriors",
+   "names": [
+    "dubs",
+    "golden state",
+    "golden state warriors",
+    "warriors"
+   ],
+   "line": "Warriors: -3.5 through three quarters, +2.5 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Blazers",
+   "names": [
+    "blazers",
+    "portland",
+    "portland trail blazers",
+    "trail blazers"
+   ],
+   "line": "Blazers: -1.2 through three quarters, +2.8 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Suns",
+   "names": [
+    "phoenix",
+    "phoenix suns",
+    "suns"
+   ],
+   "line": "Suns: -0.8 through three quarters, -1.0 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Clippers",
+   "names": [
+    "clippers",
+    "la clippers"
+   ],
+   "line": "Clippers: -4.4 through three quarters, -3.2 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Kings",
+   "names": [
+    "kings",
+    "sacramento",
+    "sacramento kings"
+   ],
+   "line": "Kings: -12.0 through three quarters, +0.3 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Cavaliers",
+   "names": [
+    "cavaliers",
+    "cleveland",
+    "cleveland cavaliers"
+   ],
+   "line": "Cavaliers: +1.5 through three quarters, -2.8 in the 4th (thru Dec\u00a028)."
+  },
+  {
+   "label": "Nuggets",
+   "names": [
+    "denver",
+    "denver nuggets",
+    "nuggets"
+   ],
+   "line": "Nuggets: +2.2 through three quarters, -0.9 in the 4th (thru Dec\u00a028)."
+  }
+ ]
+}

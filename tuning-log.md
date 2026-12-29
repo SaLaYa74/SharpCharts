@@ -345,3 +345,7 @@ repeats within 13 days. The Thursday st_resume slot is gone (it's in the rotatio
 line are faded and never counted.
 **To do in weekly reviews:** add one or two new questions a week to weekly.NBA / weekly.NFL. The NFL list needs playoff versions after Week 18.
 **Baseline to beat** (posts with 1,000+ reach, through Dec 29): 6.6 likes and 2.6 shares per 1K reach; about 0.2 new followers per 1K reach.
+
+**Same day, breaking chatter:** nfl_penalties (Tue Dec 29, 9:00 PT). Owner: "everyone thinks the chiefs have the refs on their side... lets show what the data
+shows." Chiefs 98 flags / 880 yards, opponents 99 / 727 = 29th of 32 in penalty yard gap, right after an 11-to-2 flag count vs. the 49ers. ESPN and nflverse
+agree on 479 of 480 team-games. It also joins the NFL rotation. Watch: does a news-driven, every-team board beat the rotation charts?

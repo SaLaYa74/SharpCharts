@@ -50,6 +50,9 @@ JOBS = [
     # Dec 29 (owner: "still struggling to convert views"; "Yes, build both"): the five charts commented out below ran every
     # week and faded (NBA home/road: 15.8K, 31K, then about 1,100, 700, 700). They now share four rotating slots with four new
     # questions (sharpcharts/weekly.py): never-run first, then longest ago, no repeat within 13 days.
+    # Dec 29 (owner: "a lot of chatter about penalties... everyone thinks the chiefs have the refs on their side, maybe we can make a
+    # post today"): one-off this morning, noon ET, clear of cfp_byes (12:00) and nba_question (15:00). Then it joins the rotation.
+    Job("nfl_penalties", "nfl_penalties", (TUE,), "09:00", live=True, start="2026-12-29", note="Reel: do the refs help the Chiefs? All 32 teams by penalty yard gap"),
     Job("nba_question", "nba_question", (TUE, FRI), "15:00", live=True, start="2026-12-29", note="Reel: this week's NBA question, every team as a logo"),
     Job("nfl_wed",      "nfl_question", (WED,), "12:00", live=True, start="2026-12-30", note="Reel: this week's NFL question, every team as a logo"),
     Job("nfl_sat",      "nfl_question", (SAT,), "10:00", live=True, start="2026-12-30", note="Reel: this week's NFL question, every team as a logo"),

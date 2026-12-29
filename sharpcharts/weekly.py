@@ -22,6 +22,7 @@ from . import checks as C
 from . import data as D
 from . import light as L
 from . import nba as N
+from . import penalties as PEN
 from . import resume as RZ
 from . import stats as ST
 from .posts import DataError, NoContent
@@ -235,7 +236,7 @@ def nfl_form(ctx, out_dir, n=5):
 # (key ending in posted.json, builder)
 NBA = [("-fourth", nba_fourth), ("-form", nba_form), ("-homeroad", ST.nba_homeroad), ("-scatter", ST.nba_scatter)]
 NFL = [("-st-record", nfl_record), ("-st-form", nfl_form), ("-st-scatter", ST.nfl_scatter), ("-st-homeroad", ST.nfl_homeroad),
-       ("-st-resume", RZ.nfl_resume)]
+       ("-st-resume", RZ.nfl_resume), ("-st-penalties", PEN.nfl_penalties)]
 
 
 def order(questions, prefix, today=None, posted=None):
@@ -277,5 +278,12 @@ def nfl_question(ctx, out_dir):
     return _run(NFL, f"{ctx.season}-wk", lambda fn: fn(ctx, out_dir))
 
 
+def nfl_penalties_today(ctx, out_dir):
+    """Dec 29 one-off (owner: "maybe we can make a post today to take advantage of this chatter"). Afterwards it only runs in the rotation."""
+    if datetime.now().astimezone().date() > date(2026, 12, 30):
+        raise NoContent("The Dec 29 penalties one-off is over; it's in the NFL rotation now.")
+    return PEN.nfl_penalties(ctx, out_dir)
+
+
 BUILDERS = {"nba_question": nba_question}
-BUILDERS_CTX = {"nfl_question": nfl_question}
+BUILDERS_CTX = {"nfl_question": nfl_question, "nfl_penalties": nfl_penalties_today}

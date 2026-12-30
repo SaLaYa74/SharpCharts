@@ -540,7 +540,8 @@ def top25_yards_scatter(out_dir, rows, released, poll_label, rep, group="Top 25"
     weak = sorted((i for i, r in t.items() if r["orank"] > ELITE_RANK and r["drank"] > ELITE_RANK), key=lambda i: t[i]["rank"])
     best_o = min(t, key=lambda i: (t[i]["orank"], t[i]["rank"]))
     best_d = min(t, key=lambda i: (t[i]["drank"], t[i]["rank"]))
-    thru = datetime.fromisoformat(last.replace("Z", "+00:00")).astimezone(timezone(timedelta(hours=-5))).date()
+    # Dec 30: the caption dates the national table with NCAA.com's own "through" date (thru, above). It used to print the
+    # plotted teams' last game ("Dec 19"), though the ranks already counted the bowls played since.
     pts = [{"x": r["orank"], "y": r["drank"], "abbr": r["name"][:4].upper(), "logo": logo_uri(i, "ncaa"), "color": r["color"]}
            for i, r in t.items()]
     n = len(both)

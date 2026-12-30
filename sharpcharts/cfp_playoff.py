@@ -469,6 +469,8 @@ def cfp_day(out_dir, today=None):
     rows = [{"id": i, "name": F["names"][i], "rank": seeds.get(i, k + 1)} for k, i in enumerate(alive)]
     label = (lambda r: f"{r['rank']}-seed {r['name']}") if seeds else (lambda r: r["name"])
     rnd = _round(games[0])
+    if len(games) > 1:                            # Dec 30: Jan 1 has three bowls, so don't name the day after the first one
+        rnd = re.sub(r"^(Quarterfinal|Semifinal), .*", r"\1", rnd)
     # dated today, not Selection Sunday: teams drop out as rounds finish (12 were alive on Dec 6, 11 on Dec 19)
     post = X.top25_yards_scatter(out_dir, rows, today,
                                  f"College Football Playoff, {len(alive)} teams still alive", rep,

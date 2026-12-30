@@ -2179,9 +2179,19 @@
     "detail": "8 snapshot files",
     "status": "done"
   },
+  "2026-12-30:cfp_byes": {
+    "at": "2026-12-30T12:00-08:00",
+    "detail": "cfp-byes-2026 already posted",
+    "status": "skipped"
+  },
   "2026-12-30:cfp_day": {
     "at": "2026-12-30T08:00-08:00",
     "detail": "https://www.instagram.com/reel/DhlCN2yqt2E/",
+    "status": "posted"
+  },
+  "2026-12-30:nfl_wed": {
+    "at": "2026-12-30T12:00-08:00",
+    "detail": "https://www.instagram.com/reel/DhldnMqBNP8/",
     "status": "posted"
   }
 }

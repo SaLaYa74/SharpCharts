@@ -2179,6 +2179,11 @@
     "detail": "8 snapshot files",
     "status": "done"
   },
+  "2026-12-30:archive_pm": {
+    "at": "2026-12-30T14:00-08:00",
+    "detail": "8 snapshot files",
+    "status": "done"
+  },
   "2026-12-30:cfp_byes": {
     "at": "2026-12-30T12:00-08:00",
     "detail": "cfp-byes-2026 already posted",

@@ -1,0 +1,290 @@
+{
+ "league": "nfl",
+ "what": "record vs point margin",
+ "teams": [
+  {
+   "label": "Seahawks",
+   "names": [
+    "seahawks",
+    "seattle",
+    "seattle seahawks"
+   ],
+   "line": "Seahawks: 10-5, +7.6 points a game (thru Week 16)."
+  },
+  {
+   "label": "Patriots",
+   "names": [
+    "new england",
+    "new england patriots",
+    "patriots"
+   ],
+   "line": "Patriots: 8-7, -1.7 points a game (thru Week 16)."
+  },
+  {
+   "label": "Rams",
+   "names": [
+    "los angeles rams",
+    "rams"
+   ],
+   "line": "Rams: 8-7, +3.5 points a game (thru Week 16)."
+  },
+  {
+   "label": "49ers",
+   "names": [
+    "49ers",
+    "san francisco",
+    "san francisco 49ers"
+   ],
+   "line": "49ers: 13-2, +9.1 points a game (thru Week 16)."
+  },
+  {
+   "label": "Panthers",
+   "names": [
+    "carolina",
+    "carolina panthers",
+    "panthers"
+   ],
+   "line": "Panthers: 9-6, +2.8 points a game (thru Week 16)."
+  },
+  {
+   "label": "Bears",
+   "names": [
+    "bears",
+    "chicago",
+    "chicago bears"
+   ],
+   "line": "Bears: 12-3, +5.9 points a game (thru Week 16)."
+  },
+  {
+   "label": "Bengals",
+   "names": [
+    "bengals",
+    "cincinnati",
+    "cincinnati bengals"
+   ],
+   "line": "Bengals: 10-5, +5.3 points a game (thru Week 16)."
+  },
+  {
+   "label": "Buccaneers",
+   "names": [
+    "buccaneers",
+    "tampa bay",
+    "tampa bay buccaneers"
+   ],
+   "line": "Buccaneers: 6-9, +0.7 points a game (thru Week 16)."
+  },
+  {
+   "label": "Lions",
+   "names": [
+    "detroit",
+    "detroit lions",
+    "lions"
+   ],
+   "line": "Lions: 12-3, +5.9 points a game (thru Week 16)."
+  },
+  {
+   "label": "Saints",
+   "names": [
+    "new orleans",
+    "new orleans saints",
+    "saints"
+   ],
+   "line": "Saints: 5-10, -3.0 points a game (thru Week 16)."
+  },
+  {
+   "label": "Texans",
+   "names": [
+    "houston",
+    "houston texans",
+    "texans"
+   ],
+   "line": "Texans: 6-9, +2.1 points a game (thru Week 16)."
+  },
+  {
+   "label": "Bills",
+   "names": [
+    "bills",
+    "buffalo",
+    "buffalo bills"
+   ],
+   "line": "Bills: 13-2, +7.9 points a game (thru Week 16)."
+  },
+  {
+   "label": "Colts",
+   "names": [
+    "colts",
+    "indianapolis",
+    "indianapolis colts"
+   ],
+   "line": "Colts: 4-11, -5.8 points a game (thru Week 16)."
+  },
+  {
+   "label": "Ravens",
+   "names": [
+    "baltimore",
+    "baltimore ravens",
+    "ravens"
+   ],
+   "line": "Ravens: 5-9-1, -3.5 points a game (thru Week 16)."
+  },
+  {
+   "label": "Jaguars",
+   "names": [
+    "jacksonville",
+    "jacksonville jaguars",
+    "jaguars"
+   ],
+   "line": "Jaguars: 11-4, +9.9 points a game (thru Week 16)."
+  },
+  {
+   "label": "Browns",
+   "names": [
+    "browns",
+    "cleveland",
+    "cleveland browns"
+   ],
+   "line": "Browns: 8-7, -1.0 points a game (thru Week 16)."
+  },
+  {
+   "label": "Steelers",
+   "names": [
+    "pittsburgh",
+    "pittsburgh steelers",
+    "steelers"
+   ],
+   "line": "Steelers: 8-6-1, +0.7 points a game (thru Week 16)."
+  },
+  {
+   "label": "Falcons",
+   "names": [
+    "atlanta",
+    "atlanta falcons",
+    "falcons"
+   ],
+   "line": "Falcons: 4-11, -7.3 points a game (thru Week 16)."
+  },
+  {
+   "label": "Titans",
+   "names": [
+    "tennessee",
+    "tennessee titans",
+    "titans"
+   ],
+   "line": "Titans: 3-12, -7.3 points a game (thru Week 16)."
+  },
+  {
+   "label": "Jets",
+   "names": [
+    "jets",
+    "new york jets"
+   ],
+   "line": "Jets: 6-9, +0.5 points a game (thru Week 16)."
+  },
+  {
+   "label": "Chargers",
+   "names": [
+    "chargers",
+    "los angeles chargers"
+   ],
+   "line": "Chargers: 3-12, -7.7 points a game (thru Week 16)."
+  },
+  {
+   "label": "Cardinals",
+   "names": [
+    "arizona",
+    "arizona cardinals",
+    "cardinals"
+   ],
+   "line": "Cardinals: 4-11, -12.5 points a game (thru Week 16)."
+  },
+  {
+   "label": "Raiders",
+   "names": [
+    "las vegas",
+    "las vegas raiders",
+    "raiders"
+   ],
+   "line": "Raiders: 6-9, -4.5 points a game (thru Week 16)."
+  },
+  {
+   "label": "Dolphins",
+   "names": [
+    "dolphins",
+    "miami",
+    "miami dolphins"
+   ],
+   "line": "Dolphins: 1-14, -10.9 points a game (thru Week 16)."
+  },
+  {
+   "label": "Vikings",
+   "names": [
+    "minnesota",
+    "minnesota vikings",
+    "vikings"
+   ],
+   "line": "Vikings: 10-5, +2.9 points a game (thru Week 16)."
+  },
+  {
+   "label": "Packers",
+   "names": [
+    "green bay",
+    "green bay packers",
+    "packers"
+   ],
+   "line": "Packers: 8-7, +1.4 points a game (thru Week 16)."
+  },
+  {
+   "label": "Eagles",
+   "names": [
+    "eagles",
+    "philadelphia",
+    "philadelphia eagles"
+   ],
+   "line": "Eagles: 4-11, -7.3 points a game (thru Week 16)."
+  },
+  {
+   "label": "Commanders",
+   "names": [
+    "commanders",
+    "washington",
+    "washington commanders"
+   ],
+   "line": "Commanders: 7-7-1, -0.9 points a game (thru Week 16)."
+  },
+  {
+   "label": "Giants",
+   "names": [
+    "giants",
+    "new york giants"
+   ],
+   "line": "Giants: 8-6-1, -1.4 points a game (thru Week 16)."
+  },
+  {
+   "label": "Cowboys",
+   "names": [
+    "cowboys",
+    "dallas",
+    "dallas cowboys"
+   ],
+   "line": "Cowboys: 5-10, -1.0 points a game (thru Week 16)."
+  },
+  {
+   "label": "Chiefs",
+   "names": [
+    "chiefs",
+    "kansas city",
+    "kansas city chiefs"
+   ],
+   "line": "Chiefs: 10-5, +7.3 points a game (thru Week 16)."
+  },
+  {
+   "label": "Broncos",
+   "names": [
+    "broncos",
+    "denver",
+    "denver broncos"
+   ],
+   "line": "Broncos: 11-4, +2.3 points a game (thru Week 16)."
+  }
+ ]
+}

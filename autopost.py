@@ -38,6 +38,7 @@ from sharpcharts import posts as P
 from sharpcharts import rivalry as RIV
 from sharpcharts import holiday as HOL
 from sharpcharts import news as NEWS
+from sharpcharts import probowl  # noqa: F401  registers the Dec 31 Pro Bowl one-off in NEWS.BUILDERS_CTX
 from sharpcharts import resume as RZ
 from sharpcharts import weekly as WK            # Dec 29: the weekly question rotation (no chart repeats within ~2 weeks)
 from sharpcharts import reels as R
@@ -264,6 +265,7 @@ class Runner:
 def has_builder(name):
     """True if Runner.build can find this builder (keep in step with Runner.build)."""
     return name == "archive" or any(name in m for m in (CFP.BUILDERS, UCL.BUILDERS, S.BUILDERS, NBA.BUILDERS, ST.BUILDERS, RIV.BUILDERS, RZ.BUILDERS, RZ.BUILDERS_CTX, HOL.BUILDERS_CTX, NEWS.BUILDERS_CTX,
+                                                        WK.BUILDERS, WK.BUILDERS_CTX,
                                                         ST.BUILDERS_CTX, V2.BUILDERS, R.BUILDERS, P.BUILDERS))
 
 

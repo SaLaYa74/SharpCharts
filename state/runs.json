@@ -2208,5 +2208,10 @@
     "at": "2026-12-31T08:00-08:00",
     "detail": "No playoff game today.",
     "status": "skipped"
+  },
+  "2026-12-31:pro_bowl": {
+    "at": "2026-12-31T09:00-08:00",
+    "detail": "https://www.instagram.com/reel/Dhnt3JDNY0B/",
+    "status": "posted"
   }
 }

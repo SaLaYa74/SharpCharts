@@ -1,0 +1,290 @@
+{
+ "league": "nfl",
+ "what": "Pro Bowl picks",
+ "teams": [
+  {
+   "label": "Seahawks",
+   "names": [
+    "seahawks",
+    "seattle",
+    "seattle seahawks"
+   ],
+   "line": "Seahawks (10-5): 5 Pro Bowl picks: Jaxon Smith-Njigba, Quenton Nelson, Devon Witherspoon, Nick Emmanwori, Michael Dickson."
+  },
+  {
+   "label": "Patriots",
+   "names": [
+    "new england",
+    "new england patriots",
+    "patriots"
+   ],
+   "line": "Patriots (8-7): no Pro Bowl picks this year."
+  },
+  {
+   "label": "Rams",
+   "names": [
+    "los angeles rams",
+    "rams"
+   ],
+   "line": "Rams (8-7): 3 Pro Bowl picks: Myles Garrett, Nate Landman, Trent McDuffie."
+  },
+  {
+   "label": "49ers",
+   "names": [
+    "49ers",
+    "san francisco",
+    "san francisco 49ers"
+   ],
+   "line": "49ers (13-2): 10 Pro Bowl picks: Brock Purdy, Christian McCaffrey, Kyle Juszczyk, George Kittle, Trent Williams, Jake Brendel, Nick Bosa, Fred Warner, Siran Neal, Jon Weeks."
+  },
+  {
+   "label": "Panthers",
+   "names": [
+    "carolina",
+    "carolina panthers",
+    "panthers"
+   ],
+   "line": "Panthers (9-6): no Pro Bowl picks this year."
+  },
+  {
+   "label": "Bears",
+   "names": [
+    "bears",
+    "chicago",
+    "chicago bears"
+   ],
+   "line": "Bears (12-3): 4 Pro Bowl picks: Caleb Williams, Darnell Wright, Joe Thuney, Jeffery Simmons."
+  },
+  {
+   "label": "Bengals",
+   "names": [
+    "bengals",
+    "cincinnati",
+    "cincinnati bengals"
+   ],
+   "line": "Bengals (10-5): 7 Pro Bowl picks: Joe Burrow, Ja'Marr Chase, Tee Higgins, Amarius Mims, Boye Mafe, Dexter Lawrence, Evan McPherson."
+  },
+  {
+   "label": "Buccaneers",
+   "names": [
+    "buccaneers",
+    "tampa bay",
+    "tampa bay buccaneers"
+   ],
+   "line": "Buccaneers (6-9): 1 Pro Bowl pick: Chase McLaughlin."
+  },
+  {
+   "label": "Lions",
+   "names": [
+    "detroit",
+    "detroit lions",
+    "lions"
+   ],
+   "line": "Lions (12-3): 5 Pro Bowl picks: Jared Goff, Jahmyr Gibbs, Amon-Ra St. Brown, Penei Sewell, Aidan Hutchinson."
+  },
+  {
+   "label": "Saints",
+   "names": [
+    "new orleans",
+    "new orleans saints",
+    "saints"
+   ],
+   "line": "Saints (5-10): 1 Pro Bowl pick: Chase Young."
+  },
+  {
+   "label": "Texans",
+   "names": [
+    "houston",
+    "houston texans",
+    "texans"
+   ],
+   "line": "Texans (6-9): 2 Pro Bowl picks: Will Anderson Jr., Derek Stingley Jr.."
+  },
+  {
+   "label": "Bills",
+   "names": [
+    "bills",
+    "buffalo",
+    "buffalo bills"
+   ],
+   "line": "Bills (13-2): 6 Pro Bowl picks: Josh Allen, James Cook, Dion Dawkins, O'Cyrus Torrence, Gregory Rousseau, Amani Hooker."
+  },
+  {
+   "label": "Colts",
+   "names": [
+    "colts",
+    "indianapolis",
+    "indianapolis colts"
+   ],
+   "line": "Colts (4-11): 1 Pro Bowl pick: Jonathan Taylor."
+  },
+  {
+   "label": "Ravens",
+   "names": [
+    "baltimore",
+    "baltimore ravens",
+    "ravens"
+   ],
+   "line": "Ravens (5-9-1): 2 Pro Bowl picks: Zay Flowers, Kyle Hamilton."
+  },
+  {
+   "label": "Jaguars",
+   "names": [
+    "jacksonville",
+    "jacksonville jaguars",
+    "jaguars"
+   ],
+   "line": "Jaguars (11-4): 4 Pro Bowl picks: Parker Washington, Travis Hunter, Jessie Bates, Ross Matiscik."
+  },
+  {
+   "label": "Browns",
+   "names": [
+    "browns",
+    "cleveland",
+    "cleveland browns"
+   ],
+   "line": "Browns (8-7): 3 Pro Bowl picks: Harold Fannin Jr., Carson Schwesinger, Denzel Ward."
+  },
+  {
+   "label": "Steelers",
+   "names": [
+    "pittsburgh",
+    "pittsburgh steelers",
+    "steelers"
+   ],
+   "line": "Steelers (8-6-1): 2 Pro Bowl picks: Zach Frazier, T.J. Watt."
+  },
+  {
+   "label": "Falcons",
+   "names": [
+    "atlanta",
+    "atlanta falcons",
+    "falcons"
+   ],
+   "line": "Falcons (4-11): 2 Pro Bowl picks: Bijan Robinson, Chris Lindstrom."
+  },
+  {
+   "label": "Titans",
+   "names": [
+    "tennessee",
+    "tennessee titans",
+    "titans"
+   ],
+   "line": "Titans (3-12): no Pro Bowl picks this year."
+  },
+  {
+   "label": "Jets",
+   "names": [
+    "jets",
+    "new york jets"
+   ],
+   "line": "Jets (6-9): 1 Pro Bowl pick: David Bailey."
+  },
+  {
+   "label": "Chargers",
+   "names": [
+    "chargers",
+    "los angeles chargers"
+   ],
+   "line": "Chargers (3-12): no Pro Bowl picks this year."
+  },
+  {
+   "label": "Cardinals",
+   "names": [
+    "arizona",
+    "arizona cardinals",
+    "cardinals"
+   ],
+   "line": "Cardinals (4-11): 2 Pro Bowl picks: Trey McBride, Budda Baker."
+  },
+  {
+   "label": "Raiders",
+   "names": [
+    "las vegas",
+    "las vegas raiders",
+    "raiders"
+   ],
+   "line": "Raiders (6-9): 5 Pro Bowl picks: Connor Heyward, Brock Bowers, Maxx Crosby, AJ Cole, Dylan Laube."
+  },
+  {
+   "label": "Dolphins",
+   "names": [
+    "dolphins",
+    "miami",
+    "miami dolphins"
+   ],
+   "line": "Dolphins (1-14): no Pro Bowl picks this year."
+  },
+  {
+   "label": "Vikings",
+   "names": [
+    "minnesota",
+    "minnesota vikings",
+    "vikings"
+   ],
+   "line": "Vikings (10-5): 5 Pro Bowl picks: Justin Jefferson, Dallas Turner, Andrew Van Ginkel, Byron Murphy, Myles Price."
+  },
+  {
+   "label": "Packers",
+   "names": [
+    "green bay",
+    "green bay packers",
+    "packers"
+   ],
+   "line": "Packers (8-7): 1 Pro Bowl pick: Xavier McKinney."
+  },
+  {
+   "label": "Eagles",
+   "names": [
+    "eagles",
+    "philadelphia",
+    "philadelphia eagles"
+   ],
+   "line": "Eagles (4-11): 2 Pro Bowl picks: Jalen Carter, Quinyon Mitchell."
+  },
+  {
+   "label": "Commanders",
+   "names": [
+    "commanders",
+    "washington",
+    "washington commanders"
+   ],
+   "line": "Commanders (7-7-1): no Pro Bowl picks this year."
+  },
+  {
+   "label": "Giants",
+   "names": [
+    "giants",
+    "new york giants"
+   ],
+   "line": "Giants (8-6-1): no Pro Bowl picks this year."
+  },
+  {
+   "label": "Cowboys",
+   "names": [
+    "cowboys",
+    "dallas",
+    "dallas cowboys"
+   ],
+   "line": "Cowboys (5-10): 3 Pro Bowl picks: CeeDee Lamb, Cooper Beebe, Quinnen Williams."
+  },
+  {
+   "label": "Chiefs",
+   "names": [
+    "chiefs",
+    "kansas city",
+    "kansas city chiefs"
+   ],
+   "line": "Chiefs (10-5): 5 Pro Bowl picks: Patrick Mahomes, Kenneth Walker III, Trey Smith, Creed Humphrey, Chris Jones."
+  },
+  {
+   "label": "Broncos",
+   "names": [
+    "broncos",
+    "denver",
+    "denver broncos"
+   ],
+   "line": "Broncos (11-4): 6 Pro Bowl picks: Garett Bolles, Quinn Meinerz, Zach Allen, Alex Singleton, Patrick Surtain II, Devon Key."
+  }
+ ]
+}

@@ -52,7 +52,8 @@ JOBS = [
     # questions (sharpcharts/weekly.py): never-run first, then longest ago, no repeat within 13 days.
     # Dec 29 (owner: "a lot of chatter about penalties... everyone thinks the chiefs have the refs on their side, maybe we can make a
     # post today"): one-off this morning, noon ET, clear of cfp_byes (12:00) and nba_question (15:00). Then it joins the rotation.
-    Job("nfl_penalties", "nfl_penalties", (TUE,), "09:00", live=True, start="2026-12-29", note="Reel: do the refs help the Chiefs? All 32 teams by penalty yard gap"),
+    # RETIRED Dec 31 (Jarvis check-in): posted Dec 29, and it's in the NFL rotation now; the one-off only woke up to skip.
+    # Job("nfl_penalties", "nfl_penalties", (TUE,), "09:00", live=True, start="2026-12-29", note="Reel: do the refs help the Chiefs? All 32 teams by penalty yard gap"),
     # Dec 31 (radar): one-off, the morning after the rosters came out. Refuses after Dec 31; delete the job then.
     Job("pro_bowl", "pro_bowl", (THU,), "09:00", live=True, start="2026-12-31", note="Reel: Pro Bowl picks per team, winning teams with none"),
     Job("nba_question", "nba_question", (TUE, FRI), "15:00", live=True, start="2026-12-29", note="Reel: this week's NBA question, every team as a logo"),
@@ -106,10 +107,12 @@ JOBS = [
     # cards: 240-740 views; everyone-on-one-chart scatters: 8-32K). Title game day: no post (Dec 7, owner dropped the head-to-head card).
     # Dec 7 (owner: "a historical trend analysis of what seeds win what games"; "Build both"): every game of every
     # completed 12-team playoff, seeds and scores checked ESPN vs Wikipedia. Each refuses once its round has started.
-    Job("cfp_upsets",  "cfp_upsets",  (THU, FRI), "12:00", live=True, start="2026-12-17", big=True,
-        note="Reel: Favorites win round one, then it's chaos: how often the higher-numbered seed wins, by round"),
-    Job("cfp_byes",    "cfp_byes",    (TUE, WED), "12:00", live=True, start="2026-12-29", big=True,
-        note="Reel: Teams with a bye are 1-7 in their first playoff game, plus this year's byes"),
+    # RETIRED Dec 31 (Jarvis check-in): posted Dec 17, once a season; it only woke up to skip.
+    # Job("cfp_upsets",  "cfp_upsets",  (THU, FRI), "12:00", live=True, start="2026-12-17", big=True,
+    #     note="Reel: Favorites win round one, then it's chaos: how often the higher-numbered seed wins, by round"),
+    # RETIRED Dec 31 (Jarvis check-in): posted Dec 29, once a season; it only woke up to skip.
+    # Job("cfp_byes",    "cfp_byes",    (TUE, WED), "12:00", live=True, start="2026-12-29", big=True,
+    #     note="Reel: Teams with a bye are 1-7 in their first playoff game, plus this year's byes"),
     Job("cfp_day",     "cfp_day",     EVERY_DAY, "08:00", live=True, start="2026-12-18", big=True,
         note="Reel: playoff game day, every team still alive on the offense vs defense scatter + today's games"),
     # Nov 25 (owner: "a post about USC versus UCLA and show the odds... with and without Ty Dieffenbach"; "post it at

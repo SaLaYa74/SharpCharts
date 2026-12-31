@@ -95,7 +95,7 @@ def _page(body, tall, source):
     note = "21+ · Gamble responsibly · 1-800-GAMBLER" if betting else "Real stats · no picks"
     # Dec 1 (owner: "apply both"): ~100K views a week but few follows, so every card ends on a follow prompt.
     follow = ('<div style="background:#FDE047;color:#1F2937;font-family:\'Baloo 2\';font-weight:800;font-size:30px;'
-              'border-radius:999px;padding:4px 22px;white-space:nowrap">＋ Follow for a new chart every week</div>')
+              'border-radius:999px;padding:4px 22px;white-space:nowrap">+ Follow for a new chart every week</div>')
     return f'''<!doctype html><html><head><meta charset="utf-8">{FONTS}<style>{CSS}</style></head>
 <body><div class="f{' tall' if tall else ''}">{body}
 <div class="foot"><div class="brand">{mascot_svg(54)}SHARP CHARTS</div>{follow}</div>

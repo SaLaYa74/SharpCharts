@@ -349,3 +349,30 @@ line are faded and never counted.
 **Same day, breaking chatter:** nfl_penalties (Tue Dec 29, 9:00 PT). Owner: "everyone thinks the chiefs have the refs on their side... lets show what the data
 shows." Chiefs 98 flags / 880 yards, opponents 99 / 727 = 29th of 32 in penalty yard gap, right after an 11-to-2 flag count vs. the 49ers. ESPN and nflverse
 agree on 479 of 480 team-games. It also joins the NFL rotation. Watch: does a news-driven, every-team board beat the rotation charts?
+
+## 2026-12-31 (Thu, Jarvis check-in)
+
+**Numbers:** followers **44** (same as Tuesday). The five posts since Tuesday are all small: cfp_day 917 views / 470 reach, nfl_penalties 624 / 363
+(5 comments, 2 shares), nfl_wed 608 / 350 (3 comments), nba_question 557 / 320, cfp_byes 524 / 333; 7-8 s watch. They are 1-2 days old. Best of the
+week is still st_homeroad (Sat Dec 26): 17.7K views / 7.9K reach / 10.6 s.
+**Read:** the new-question rotation has only 2 posts, so nothing about the mix changed. The news-driven penalties chart did about the same as they did.
+**Health:** no errors or blocks this week.
+
+**Fixed:**
+- The yellow Follow button showed an empty box instead of a plus sign on published cards (since Dec 1: the posting server has no font with
+  the wide plus). Now a normal "+", which the page's own font has.
+- Fonts: every frame fetched its fonts from Google again, and a test build of Friday's playoff chart came out in Arial and Times with nothing
+  noticing. render.py (all three repos) now downloads them once per run, with retries, and builds them into the page; if they can't load, the build stops and the
+  next run tries again. The covers posted Dec 18-30 all had the right fonts.
+- The playoff game-day subtitle wrapped and left "teams" alone on a second line. Now "National rank in total yards, all 138 FBS teams".
+**Changed:**
+1. cfp_upsets, cfp_byes and the Dec 29 nfl_penalties one-off are commented out: all posted, they only woke up to skip. Builders kept, and
+   penalties stays in the NFL rotation.
+2. Captions of the rotating team charts now say overlapping logos are nudged slightly apart, as Paycheck Math's already do.
+Also insights.py (all three repos) asks for six numbers at once instead of one. Same requests; 7 days took 3-7 seconds.
+
+**Checked:** today's pro_bowl, Friday's cfp_day and nba_form and Saturday's nfl_form built with 0 blocking, covers viewed. Recomputed from ESPN's raw scores: Bengals
++8.3 then -0.8, Rams +6.1 then -1.8, Blazers +5.5 then -5.4, all matching (the NBA Cup final is correctly left out for Boston and San Antonio).
+
+**Watch Mon Jan 4:** nba_form (Fri) and nfl_form (Sat) against the ~550-600 views of the first two rotation charts. If all four stay under ~1,000,
+new questions alone aren't fixing reach. Plan the NFL playoff-field scatter for when the bracket is set. The radar should delete the pro_bowl job.

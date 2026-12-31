@@ -575,7 +575,7 @@ def top25_yards_scatter(out_dir, rows, released, poll_label, rep, group="Top 25"
     of = "the Top 25" if group == "Top 25" else f"the {len(t)}"
     return _post(out_dir, key, reel_name, lambda p: L.scatter(
         f"Only {{hl}} of {of}\nAre Top 30 at Both" if n <= 8 else f"{{hl}} of {of}\nAre Top 30 at Both",
-        str(n), f"National rank in total offense and total defense, all {nfbs} FBS teams", pts,
+        str(n), f"National rank in total yards, all {nfbs} FBS teams", pts,
         "Total offense rank (1 = most yards) →", "Total defense rank (1 = fewest allowed) →",
         "NCAA.com · checked vs ESPN box scores", (lim, lim), QUADS, p=p, flip_x=True,
         ticks=(1, 5, 10, 25, 50, 100), tf=math.sqrt), cap, rep, hold=5.0)

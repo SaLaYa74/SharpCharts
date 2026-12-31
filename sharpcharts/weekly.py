@@ -46,6 +46,7 @@ def _chart(out_dir, rep, league, key, reel, vals, title, hl, color, sub, xlab, y
         raise DataError(f"{key} checks failed: " + "; ".join(i["detail"] for i in rep.blocked)[:300])
     nm = N.name if league == "nba" else (lambda a: D.TEAMS[a][0])
     col = (lambda a: N.teams().get(a, {}).get("color", "#3A4A6B")) if league == "nba" else (lambda a: D.TEAMS[a][1])
+    caption += "\nLogos that would overlap are nudged slightly apart."      # Dec 31 (Jarvis): say so, like Paycheck Math does
     TR.save(out_dir, league, [(a, nm(a), line(a)) for a in vals], what=what)
     C.caption(rep, caption + "\n" + tags)
     pts = [{"x": x, "y": y, "abbr": a, "logo": logo_uri(a, league), "color": col(a), "dim": a in even}

@@ -385,3 +385,19 @@ Rams). The Steelers (2-2-1) get an asterisk and a note. The caption adds a headl
 **Checked:** all 32 last-5 and season records match ESPN's own team schedules; full runner build 871 passed, 0 blocked; a stress layout with 13 in a row fits.
 **Test:** Friday's nba_form is still a scatter on the same idea (recent form). Compare skip rate and watch time with Saturday's ladder on Mon Jan 4. If the ladder
 holds people 10+ s, rebuild nba_form and nfl_record the same way; if not, the Pro Bowl news did the work, not the layout.
+
+## 2027-01-01: one clear theme, "Is your team for real?" (owner asked whether the page needs more of a theme; "Yes, build it")
+**Why:** nearly every hit since November brought 1.5-3.5 followers per 10,000 reached, whatever the sport or chart type, and only about 1 in 1,000 people reached opens
+the profile. New topics alone don't change that, so this tests the page itself: one promise, a weekly series, a specific reason to follow.
+**New:** sharpcharts/forreal.py, in the Pro Bowl rows. Every team by how many of five tests it passes: season record, total points, vs winning teams, on the road, last 5
+(NBA 10). Red box = winning record but only 1 or 2 passed. Captions list who moved since a week ago. Jobs: nfl_real Tue 12:00 (Jan 5 and Jan 12, then the regular season is
+over), nba_real Fri 15:00 (from Jan 8). They replace nfl_wed and one NBA slot; nba_question is now Wed 12:00 (nba_wed). Same number of posts a week.
+**Replies:** comment your team, get its five results. A comment naming two teams gets both in full.
+**Follow line:** "+ Follow to see if your team's for real" on every card (the series: "...to see who moves next week"). Was "Follow for a new chart every week".
+**Covers:** the profile grid only shows rows 240-1680 of a cover, so the first headline line was cut off on every post. Covers are now drawn separately to fit
+(render.cover_jpg); the video is unchanged. A check warns if text lands outside. Same fix on PaycheckMath; LiftoffDaily's covers already fit.
+**Checked:** rebuilt from ESPN's team schedule pages: NFL 32 of 32 match on all five tests; NBA 28 of 30, and the other two (Celtics, Spurs) differ only by the NBA Cup
+final, which doesn't count in the standings. Each build also compares itself with ESPN's standings. Full builds of nfl_real, nba_real, cfp_day, nba_question: 0 blocked.
+**Judge Fri Jan 22** (3 weeks): followers per 10,000 reached, baseline 2-3, goal 5. RISK: our weekly repeats have faded before (NBA home/road 31K to 700 views). If a
+league's second and third boards both stay under about 1,000 reach, move that league to every other week instead of adding posts.
+**Open:** after Jan 12 the NFL series has no new regular-season games; decide on a playoff version then.

@@ -57,7 +57,7 @@ def teams_in(text, teams):
 def reply_text(teams, idx, comment_id):
     h = int(hashlib.sha256(comment_id.encode()).hexdigest(), 16)
     lines = [teams[i]["line"] for i in idx]
-    if len(lines) == 2:                     # "Miami: 1-1, Wake Forest: 0-1 vs teams in ..." instead of saying it twice
+    if len(lines) == 2 and not any(teams[i].get("whole") for i in idx):   # "Miami: 1-1, Wake Forest: 0-1 vs teams in ..." instead of saying it twice
         a, b = lines
         k = 0
         while k < min(len(a), len(b)) and a[-1 - k] == b[-1 - k]:

@@ -8,6 +8,7 @@ from . import data as D
 from . import light as L
 from .posts import DISCLAIMER, DataError, NoContent, Post, fantasy_board, usage_movers, with_question
 from .reels import make_countdown, make_reel, video_checks
+from .render import outside_grid
 
 GREEN, RED = "#16A34A", "#EF4444"
 COOL = ["#16A34A", "#22C55E", "#14B8A6", "#3B82F6", "#6366F1"]      # winners: greens → blues
@@ -92,6 +93,7 @@ def _post(out_dir, key, name, html_fn, caption, rep, hold=4.0, countdown=0):
         mp4, cover = make_reel(out_dir, name, ("", ""), html_fn, "", key, hold=hold)
     video_checks(rep, mp4)
     C.image(rep, cover, "reel")
+    rep.expect(not outside_grid(cover), "cover: headline fits the profile grid", "text or logos in the strips the grid cuts off")
     return Post(key=key, caption=caption, images=[{"reel": mp4, "cover": cover}], media="reel", checks=rep)
 
 

@@ -58,10 +58,12 @@ def aliases(league, key, label):
     return {n.strip().lower() for n in names if n and len(n.strip()) >= 3}
 
 
-def save(out_dir, league, entries, what=""):
-    """entries: [(team key, label, line)]. Writes teams.json; never fails the build."""
+def save(out_dir, league, entries, what="", whole=False):
+    """entries: [(team key, label, line)]. Writes teams.json; never fails the build. whole=True: a comment naming two teams gets both
+    lines in full (comments.reply_text shortens lines that end the same way)."""
     try:
-        teams = [{"label": label, "names": sorted(aliases(league, key, label)), "line": line} for key, label, line in entries]
+        teams = [{"label": label, "names": sorted(aliases(league, key, label)), "line": line,
+                  **({"whole": True} if whole else {})} for key, label, line in entries]
         seen = {}
         for t in teams:
             for n in t["names"]:

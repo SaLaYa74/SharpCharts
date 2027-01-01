@@ -16,7 +16,7 @@ from . import checks as C
 from . import posts as P
 from . import templates as T
 from .music import make_mood
-from .render import html_to_png
+from .render import cover_jpg, html_to_png, outside_grid
 
 FPS = 30
 
@@ -77,7 +77,7 @@ def make_reel(out_dir, name, hook, chart_html, tag, seed, hold=4.0):
                     "-crf", "14", "-profile:v", "high", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
                     "-shortest", "-movflags", "+faststart", mp4], check=True)
     cover = os.path.join(out_dir, f"{name}_cover.jpg")
-    Image.open(last_chart).convert("RGB").save(cover, "JPEG", quality=95, subsampling=0)
+    cover_jpg(chart_html(1.0), cover)                        # drawn to fit the profile grid (render.grid_safe)
     shutil.rmtree(work, ignore_errors=True)
     return mp4, cover
 
@@ -118,7 +118,7 @@ def make_countdown(out_dir, name, chart_html, n, seed, hold=3.5, tease="Can you 
                     "-crf", "14", "-profile:v", "high", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
                     "-shortest", "-movflags", "+faststart", mp4], check=True)
     cover = os.path.join(out_dir, f"{name}_cover.jpg")
-    Image.open(seq[-1][0]).convert("RGB").save(cover, "JPEG", quality=95, subsampling=0)
+    cover_jpg(plan[-1][0], cover)                            # drawn to fit the profile grid (render.grid_safe)
     shutil.rmtree(work, ignore_errors=True)
     return mp4, cover
 
@@ -160,6 +160,7 @@ def _share_kit(out_dir, reddit_title, body, x_text):
 def _post(key, mp4, cover, caption, rep):
     video_checks(rep, mp4)
     C.image(rep, cover, "reel")
+    rep.expect(not outside_grid(cover), "cover: headline fits the profile grid", "text or logos in the strips the grid cuts off")
     return P.Post(key=key, caption=caption, images=[{"reel": mp4, "cover": cover}], media="reel", checks=rep)
 
 

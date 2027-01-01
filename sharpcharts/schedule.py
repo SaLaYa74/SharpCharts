@@ -29,6 +29,7 @@ class Job:
     note: str = ""
     trial: bool = False   # Reels only: post as a Trial Reel (non-followers first)
     start: str = ""       # "YYYY-MM-DD": don't run before this date (lets a replacement job start the next day)
+    end: str = ""         # "YYYY-MM-DD": last day it runs (lets a job hand over to its replacement)
     big: bool = False     # a big moment: allowed past MAX_POSTS_PER_DAY, up to BIG_DAY_MAX
 
 
@@ -59,8 +60,14 @@ JOBS = [
     # Jan 1 (radar): one-off, the morning after the last bowl before the semifinals. Waits until every bowl is final; Monday is the
     # backup. Refuses after Jan 4: delete the job then.
     Job("bowl_conf", "bowl_conf", (SUN, MON), "09:00", live=True, start="2027-01-03", note="Reel: every conference's bowl record, playoff games included"),
-    Job("nba_question", "nba_question", (TUE, FRI), "15:00", live=True, start="2026-12-29", note="Reel: this week's NBA question, every team as a logo"),
-    Job("nfl_wed",      "nfl_question", (WED,), "12:00", live=True, start="2026-12-30", note="Reel: this week's NFL question, every team as a logo"),
+    # Jan 1, 2027 (owner: "Does it need to be more niche... have more of a theme?"; "Yes, build it"): the page's weekly series, "Is your team for
+    # real?" (sharpcharts/forreal.py): every team by how many of five simple tests it passes. NFL Tuesdays (power-rankings day, MNF is final),
+    # NBA Fridays. It takes two of the four rotation slots, so the page posts as often as before: a clearer theme, not more posts.
+    # KEEP WEEKLY through Jan 22, then judge by followers per 10,000 reached (baseline 2-3) as well as reach: our repeats have faded before.
+    Job("nfl_real",     "nfl_real",     (TUE,), "12:00", live=True, start="2027-01-05", note="Reel: Is Your NFL Team For Real? 32 teams, five tests"),
+    Job("nba_real",     "nba_real",     (FRI,), "15:00", live=True, start="2027-01-08", note="Reel: Is Your NBA Team For Real? 30 teams, five tests"),
+    Job("nba_question", "nba_question", (FRI,), "15:00", live=True, end="2027-01-01", note="Reel: this week's NBA question, every team as a logo"),
+    Job("nba_wed",      "nba_question", (WED,), "12:00", live=True, start="2027-01-06", note="Reel: this week's NBA question, every team as a logo"),
     Job("nfl_sat",      "nfl_question", (SAT,), "10:00", live=True, start="2026-12-30", note="Reel: this week's NFL question, every team as a logo"),
     # Job("st_scatter",  "st_scatter",  (WED,), "12:00", live=True, note="Reel: NFL offense vs defense, every team as a logo"),
     # Nov 29 roundtable: NFL home vs road margin chart, Saturdays (the NBA version got 15.8K views on Nov 24).

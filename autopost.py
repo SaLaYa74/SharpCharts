@@ -42,6 +42,7 @@ from sharpcharts import probowl  # noqa: F401  registers the Dec 31 Pro Bowl one
 from sharpcharts import bowls  # noqa: F401  registers the Jan 3 bowl record one-off in CFP.BUILDERS
 from sharpcharts import resume as RZ
 from sharpcharts import weekly as WK            # Dec 29: the weekly question rotation (no chart repeats within ~2 weeks)
+from sharpcharts import forreal as FR           # Jan 1: the weekly series, "Is your team for real?"
 from sharpcharts import reels as R
 from sharpcharts import sports as S
 from sharpcharts import v2 as V2
@@ -138,6 +139,10 @@ class Runner:
             return RZ.BUILDERS[job.builder](out_dir)
         if job.builder in WK.BUILDERS:
             return WK.BUILDERS[job.builder](out_dir)
+        if job.builder in FR.BUILDERS:
+            return FR.BUILDERS[job.builder](out_dir)
+        if job.builder in FR.BUILDERS_CTX:
+            return FR.BUILDERS_CTX[job.builder](self.ctx, out_dir)
         if job.builder in WK.BUILDERS_CTX:
             return WK.BUILDERS_CTX[job.builder](self.ctx, out_dir)
         if job.builder in ST.BUILDERS_CTX:
@@ -291,7 +296,7 @@ def due_jobs(now, runs):
     for job in JOBS:
         if now.weekday() not in job.days:
             continue
-        if job.start and now.date().isoformat() < job.start:
+        if job.start and now.date().isoformat() < job.start or job.end and now.date().isoformat() > job.end:
             continue
         hh, mm = map(int, job.time.split(":"))
         start = now.replace(hour=hh, minute=mm, second=0, microsecond=0)

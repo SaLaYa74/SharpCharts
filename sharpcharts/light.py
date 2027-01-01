@@ -90,12 +90,15 @@ def ramp(k, n, stops=GOOD_TO_BAD):
     return "#" + "".join(f"{round(x + (y - x) * f):02X}" for x, y in zip(a, b))
 
 
-def _page(body, tall, source):
+FOLLOW = "+ Follow to see if your team’s for real"      # Jan 1 (owner: "Yes, build it"): a reason to follow, not "a new chart every week"
+
+
+def _page(body, tall, source, follow=None):
     betting = any(w in source.lower() for w in ("line", "odds", "draftkings"))   # betting data keeps the 21+ line
     note = "21+ · Gamble responsibly · 1-800-GAMBLER" if betting else "Real stats · no picks"
     # Dec 1 (owner: "apply both"): ~100K views a week but few follows, so every card ends on a follow prompt.
     follow = ('<div style="background:#FDE047;color:#1F2937;font-family:\'Baloo 2\';font-weight:800;font-size:30px;'
-              'border-radius:999px;padding:4px 22px;white-space:nowrap">+ Follow for a new chart every week</div>')
+              'border-radius:999px;padding:4px 22px;white-space:nowrap">' + escape(follow or FOLLOW) + '</div>')
     return f'''<!doctype html><html><head><meta charset="utf-8">{FONTS}<style>{CSS}</style></head>
 <body><div class="f{' tall' if tall else ''}">{body}
 <div class="foot"><div class="brand">{mascot_svg(54)}SHARP CHARTS</div>{follow}</div>
@@ -472,12 +475,13 @@ def _title(title, highlight, size=104, width=930):
     return fs, escape(title).replace("{hl}", f"<em>{escape(highlight)}</em>").replace("\n", "<br>")
 
 
-def ladder(title, highlight, subtitle, rows, source, p=1.0, hl_color="#DC2626", unit="", per_line=8, note=""):
+def ladder(title, highlight, subtitle, rows, source, p=1.0, hl_color="#DC2626", unit="", per_line=8, note="", chips=None, colors=None,
+           follow=None):
     """Every team as a logo, in rows by one simple count (Jan 1: the Pro Bowl version held people 12.8 seconds and reached 16K in a
     day, while dense boards and scatters were skipped; owner: "Yes, rebuild it").
     rows: [(count, [dict(logo, name, rec, hit)])], best row first. hit = a headline team: boxed, first in its row, row shaded.
     A row with more than per_line teams wraps: headline teams on their own line when that fits. note: one small line under the rows,
-    for a team people would expect in the headline."""
+    for a team people would expect in the headline. chips: (label, [short phrases]) spelled out above the rows. colors: {count: color}."""
     laid = []
     for n, teams in rows:
         hit, rest = [t for t in teams if t["hit"]], [t for t in teams if not t["hit"]]
@@ -492,7 +496,7 @@ def ladder(title, highlight, subtitle, rows, source, p=1.0, hl_color="#DC2626", 
         laid.append((n, lines, bool(hit)))
     total = sum(len(lines) for _, lines, _ in laid)
     w = min(118, 816 // max(len(x) for _, lines, _ in laid for x in lines) - 2)
-    px = min(w - 18, int((940 if note else 980) / total) - 62)
+    px = min(w - 18, int(895 / total) - 49 if chips else int((940 if note else 980) / total) - 62)
     css = f"""<style>.ld{{flex:1;display:flex;flex-direction:column;gap:11px;margin-top:22px;min-height:0}}
 .lr{{display:flex;align-items:center;background:#fff;border-radius:20px;box-shadow:0 3px 0 rgba(0,0,0,.06);min-height:0}}
 .lr .n{{width:128px;text-align:center;font-family:"Baloo 2";font-weight:800;font-size:76px;line-height:.85}}
@@ -507,12 +511,16 @@ def ladder(title, highlight, subtitle, rows, source, p=1.0, hl_color="#DC2626", 
             f'<div class="c{" hit" if t["hit"] else ""}"><div class="g">{_logo(t["logo"], t["name"], px, 100)}</div>'
             f'<div class="r">{escape(t["rec"])}</div></div>' for t in line) + "</div>" for line in lines)
         u = f'<div class="u">{escape(unit if n != 1 else unit.rstrip("S"))}</div>' if unit else ""
-        out.append(f'<div class="lr" style="flex:{len(lines)};{"background:#FEF3C7;" if hot else ""}"><div class="n" style="color:{hl_color if hot else "#1F2937"}">{n}{u}</div>'
+        out.append(f'<div class="lr" style="flex:{len(lines)};{"background:#FEF3C7;" if hot else ""}"><div class="n" style="color:{(colors or {}).get(n) or (hl_color if hot else "#1F2937")}">{n}{u}</div>'
                    f'<div style="display:flex;flex-direction:column;gap:6px;opacity:{op:.2f}">{body}</div></div>')
     fs, t = _title(title, highlight, size=96)
     foot = f'<div style="text-align:center;font-size:26px;font-weight:800;color:#4B5563;margin-top:14px">{escape(note)}</div>' if note else ""
+    chip = ('<div style="margin-top:16px;text-align:center"><div style="font-family:\'Baloo 2\';font-weight:800;font-size:28px;letter-spacing:1px;'
+            f'line-height:1;color:#1F2937">{escape(chips[0])}</div><div style="display:flex;justify-content:center;gap:8px;margin-top:10px">' + "".join(
+                f'<div style="background:#1F2937;color:#fff;font-weight:800;font-size:24px;border-radius:999px;padding:5px 15px;white-space:nowrap">{escape(c)}</div>'
+                for c in chips[1]) + "</div></div>") if chips else ""
     return _page(f'''{css}<div style="--hl:{hl_color};display:flex;flex-direction:column;flex:1;min-height:0"><div class="t" style="font-size:{fs}px">{t}</div>
-<div class="s" style="color:#1F2937">{escape(subtitle)}</div><div class="ld">{"".join(out)}</div>{foot}</div>''', True, source)
+<div class="s" style="color:#1F2937">{escape(subtitle)}</div>{chip}<div class="ld">{"".join(out)}</div>{foot}</div>''', True, source, follow)
 
 
 def h2h(title, highlight, subtitle, left, right, rows, tally, source, tall=True, p=1.0, hl_color="#16A34A",

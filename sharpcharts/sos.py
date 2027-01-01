@@ -111,7 +111,7 @@ def conf_card(title, hl, sub, rows, source, p=1.0):
 .cn{font-weight:800;font-size:31px;white-space:nowrap;line-height:1}
 .cn small{display:block;font-size:22px;color:#6B7280;margin-top:5px}
 .ct{height:44px;background:#EEF0F4;border-radius:10px;overflow:hidden}
-.cb{height:100%;border-radius:10px;display:flex;align-items:center;justify-content:flex-end;padding-right:12px;
+.cb{height:100%;border-radius:10px;display:flex;align-items:center;justify-content:flex-end;
     font-family:"Baloo 2";font-weight:800;font-size:26px;color:#fff}
 .cv{font-family:"Baloo 2";font-weight:800;font-size:40px;text-align:right;line-height:1}
 </style>"""
@@ -121,7 +121,7 @@ def conf_card(title, hl, sub, rows, source, p=1.0):
         pct = r["w"] / n if n else 0
         q = max(0.0, min(1.0, (p - 0.08 * k) / 0.35))
         col = "#16A34A" if pct >= .5 else "#F59E0B" if pct >= .25 else "#DC2626"
-        bar = (f'<div class="cb" style="width:{max(6, 100 * pct) * q:.1f}%;background:{col}">'
+        bar = (f'<div class="cb" style="width:{(max(6, 100 * pct) if pct else 0) * q:.1f}%;background:{col};padding-right:{12 if pct else 0}px">'
                f'{round(100 * pct) if pct >= .12 else ""}{"%" if pct >= .12 else ""}</div>')
         out.append(f'<div class="cr" style="opacity:{min(1, q * 2):.2f}"><div class="cl">{L._logo(r["logo"], r["name"], 70, 100)}</div>'
                    f'<div class="cn">{escape(r["name"])}<small>{escape(r.get("sub", ""))}</small></div>'

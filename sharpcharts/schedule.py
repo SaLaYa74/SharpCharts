@@ -54,8 +54,11 @@ JOBS = [
     # post today"): one-off this morning, noon ET, clear of cfp_byes (12:00) and nba_question (15:00). Then it joins the rotation.
     # RETIRED Dec 31 (Jarvis check-in): posted Dec 29, and it's in the NFL rotation now; the one-off only woke up to skip.
     # Job("nfl_penalties", "nfl_penalties", (TUE,), "09:00", live=True, start="2026-12-29", note="Reel: do the refs help the Chiefs? All 32 teams by penalty yard gap"),
-    # Dec 31 (radar): one-off, the morning after the rosters came out. Refuses after Dec 31; delete the job then.
-    Job("pro_bowl", "pro_bowl", (THU,), "09:00", live=True, start="2026-12-31", note="Reel: Pro Bowl picks per team, winning teams with none"),
+    # RETIRED Jan 1 (radar): posted Dec 31, one day only.
+    # Job("pro_bowl", "pro_bowl", (THU,), "09:00", live=True, start="2026-12-31", note="Reel: Pro Bowl picks per team, winning teams with none"),
+    # Jan 1 (radar): one-off, the morning after the last bowl before the semifinals. Waits until every bowl is final; Monday is the
+    # backup. Refuses after Jan 4: delete the job then.
+    Job("bowl_conf", "bowl_conf", (SUN, MON), "09:00", live=True, start="2027-01-03", note="Reel: every conference's bowl record, playoff games included"),
     Job("nba_question", "nba_question", (TUE, FRI), "15:00", live=True, start="2026-12-29", note="Reel: this week's NBA question, every team as a logo"),
     Job("nfl_wed",      "nfl_question", (WED,), "12:00", live=True, start="2026-12-30", note="Reel: this week's NFL question, every team as a logo"),
     Job("nfl_sat",      "nfl_question", (SAT,), "10:00", live=True, start="2026-12-30", note="Reel: this week's NFL question, every team as a logo"),

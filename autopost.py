@@ -39,6 +39,7 @@ from sharpcharts import rivalry as RIV
 from sharpcharts import holiday as HOL
 from sharpcharts import news as NEWS
 from sharpcharts import probowl  # noqa: F401  registers the Dec 31 Pro Bowl one-off in NEWS.BUILDERS_CTX
+from sharpcharts import bowls  # noqa: F401  registers the Jan 3 bowl record one-off in CFP.BUILDERS
 from sharpcharts import resume as RZ
 from sharpcharts import weekly as WK            # Dec 29: the weekly question rotation (no chart repeats within ~2 weeks)
 from sharpcharts import reels as R

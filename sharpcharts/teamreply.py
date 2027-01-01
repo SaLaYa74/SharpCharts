@@ -23,6 +23,12 @@ CFB_EXTRA = {"Alabama": ["bama", "roll tide"], "Georgia": ["uga", "dawgs", "go d
              "Texas A&M": ["aggies", "gig em", "gig 'em"], "Florida": ["gators", "go gators"], "Oregon": ["ducks"],
              "Penn State": ["we are"], "Ohio State": ["buckeyes", "go bucks"], "Auburn": ["war eagle"],
              "Wake Forest": ["wake", "deacs"], "Texas Tech": ["wreck em", "wreck 'em"], "Utah": ["utes"]}
+# Jan 1: the weekly scoreboard asks fans to comment their team, and they type these.
+NFL_EXTRA = {"SF": ["niners"], "NE": ["pats"], "TB": ["bucs"], "JAX": ["jags", "duval"], "MIA": ["phins", "fins up"], "CIN": ["who dey"],
+             "PHI": ["go birds", "fly eagles fly"], "GB": ["go pack", "go pack go"], "MIN": ["vikes", "skol"], "SEA": ["hawks"],
+             "LAC": ["bolts", "bolt up"], "NYG": ["nyg", "big blue", "g men", "gmen"], "NYJ": ["nyj", "gang green"], "ARI": ["cards"],
+             "BUF": ["bills mafia"], "CHI": ["bear down", "da bears"], "NO": ["who dat"], "KC": ["chiefs kingdom"], "PIT": ["stillers"],
+             "DAL": ["dem boyz", "dem boys"], "LV": ["raider nation"], "WAS": ["httc"]}
 NBA_EXTRA = {"PHI": ["sixers"], "MIN": ["wolves"], "POR": ["blazers"], "GS": ["dubs"], "OKC": ["okc"], "LAL": ["lal"]}
 
 
@@ -55,6 +61,8 @@ def aliases(league, key, label):
         names |= {t.get("location", ""), t.get("name", ""), t.get("displayName", ""), t.get("shortDisplayName", "")}
         if league == "nba":
             names |= set(NBA_EXTRA.get(key, []))
+        if league == "nfl":
+            names |= set(NFL_EXTRA.get(key, []))
     return {n.strip().lower() for n in names if n and len(n.strip()) >= 3}
 
 

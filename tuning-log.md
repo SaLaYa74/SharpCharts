@@ -376,3 +376,12 @@ Also insights.py (all three repos) asks for six numbers at once instead of one. 
 
 **Watch Mon Jan 4:** nba_form (Fri) and nfl_form (Sat) against the ~550-600 views of the first two rotation charts. If all four stay under ~1,000,
 new questions alone aren't fixing reach. Plan the NFL playoff-field scatter for when the bracket is set. The radar should delete the pro_bowl job.
+
+## 2027-01-01: Saturday's nfl_form rebuilt as a ladder (owner: "Yes, rebuild it")
+**Why:** over the last 32 SharpCharts and PaycheckMath posts, all 6 that reached 7,000+ people averaged 10.6+ s watched; none of the 23 under 10 s passed 1,400. pro_bowl
+(rows of logos by one count): 12.8 s, 35% skipped, 16K reach in under a day. nfl_penalties (32 rows of numbers): 7.9 s, 53% skipped, 365 reach.
+**Changed:** nfl_form is now L.ladder(): wins in the last 5 games, headline teams boxed. "5 Winning Teams Are Losing Lately" (Chiefs, Giants, Browns, Packers,
+Rams). The Steelers (2-2-1) get an asterisk and a note. The caption adds a headline team's game that day (Chiefs at Chargers on Sat).
+**Checked:** all 32 last-5 and season records match ESPN's own team schedules; full runner build 871 passed, 0 blocked; a stress layout with 13 in a row fits.
+**Test:** Friday's nba_form is still a scatter on the same idea (recent form). Compare skip rate and watch time with Saturday's ladder on Mon Jan 4. If the ladder
+holds people 10+ s, rebuild nba_form and nfl_record the same way; if not, the Pro Bowl news did the work, not the layout.

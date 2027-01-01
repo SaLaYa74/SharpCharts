@@ -10,7 +10,7 @@ New questions, all from finals we already verify (no new sources):
   nba_fourth  margin through three quarters vs margin in the 4th: who leads, then fades?
   nba_form    margin in the last 10 games vs every game before them: who's hot, who's cold?
   nfl_record  point margin vs winning percentage: whose record lies?
-  nfl_form    margin in the last 5 games vs every game before them: who's peaking?
+  nfl_form    wins in the last 5 games, in rows like the Pro Bowl chart: whose record hides a slump?
 A team within EVEN points a game of zero on either number is "about even" and is never counted in a headline.
 """
 import json
@@ -207,30 +207,61 @@ def nfl_record(ctx, out_dir):
                   what="record vs point margin", focus="tl" if lucky else "br", even=even)
 
 
-def nfl_form(ctx, out_dir, n=5):
+def nfl_form(ctx, out_dir, n=5, today=None):
+    """Wins in the last n games, every team in rows like the Pro Bowl chart (owner, Jan 1: "Yes, rebuild it"). Headline: teams whose
+    season record and last-n record disagree. A team that split its last n (a tie) is neither hot nor cold."""
+    from zoneinfo import ZoneInfo
+    from . import teamreply as TR
+    from .logos import logo_uri
     rep = C.Report("weekly nfl form").extend(ctx.report)
     t = _nfl(ctx, rep)
     if min(map(len, t.values())) < 2 * n:
         raise NoContent(f"Too early for a last-{n} chart.")
-    vals = {a: (avg(v[:-n]), avg(v[-n:])) for a, v in t.items()}
     nm, wk = (lambda a: D.TEAMS[a][0]), ctx.thru_week
-    cold, hot, body, even = _form(vals, nm, n, "NFL")
-    lead_cold = len(cold) >= len(hot)
-    xs = cold if lead_cold else hot
-    f = lambda a: f"{vals[a][1]:+.1f} a game in the last {n}, {vals[a][0]:+.1f} before that"
-    rec = lambda a: ST._rec(sum(m > 0 for m in t[a][-n:]), sum(m < 0 for m in t[a][-n:]), t[a][-n:].count(0))
-    cap = "\n".join([
-        (f"{len(xs)} NFL teams were outscoring opponents, then went cold at the worst time 🥶" if lead_cold else
-         f"{len(xs)} NFL teams were getting outscored, then got hot at the right time 🔥"), "", body, "",
-        f"Biggest {'drop' if lead_cold else 'jump'}: {nm(xs[0])}, {f(xs[0])} ({rec(xs[0])} in the last {n}).", "",
-        "Who's peaking and who's cooked? Where's your team? 👇", "📤 Send this to a fan who needs to see it.", "",
-        f"Average point margin per game, thru Week {wk}. Each team's last {n} games vs. all its games before them.", ST.NFL_DATA])
-    return _chart(out_dir, rep, "nfl", f"{ctx.season}-wk{wk:02d}-st-form", "nfl_form", vals,
-                  "{hl} NFL Teams Are " + ("Fading Late" if lead_cold else "Peaking Late"), str(len(xs)), RED if lead_cold else GREEN,
-                  f"Point margin per game: last {n} games vs before · thru Week {wk}", f"Before the last {n} games →", f"Last {n} games →",
-                  ("GOOD ALL SEASON", "HEATING UP", "GONE COLD", "STRUGGLING"), cap,
-                  lambda a: f"{nm(a)}: {f(a)} ({rec(a)} in the last {n}, thru Week {wk}).", "nflverse, ESPN", ST.NFL_TAGS,
-                  what="recent form", focus="br" if lead_cold else "tl", even=even)
+    wlt = lambda v: (sum(m > 0 for m in v), sum(m < 0 for m in v), v.count(0))
+    full, last = {a: wlt(v) for a, v in t.items()}, {a: wlt(v[-n:]) for a, v in t.items()}
+    rep.require(all(sum(x) == n for x in last.values()), f"nfl: every team's last {n} adds up to {n} games", str(last))
+    R, Ln = (lambda a: ST._rec(*full[a])), (lambda a: ST._rec(*last[a]))
+    best = lambda a: (-full[a][0] - full[a][2] / 2, full[a][1], nm(a))
+    cold = sorted((a for a in t if full[a][0] > full[a][1] and last[a][0] < last[a][1]), key=best)
+    hot = sorted((a for a in t if full[a][0] < full[a][1] and last[a][0] > last[a][1]), key=lambda a: (-last[a][0], best(a)))
+    down = len(cold) >= max(2, len(hot))
+    xs = cold if down else hot
+    if len(xs) < 2:
+        raise NoContent("Too few teams have flipped for this chart.")
+    even = [a for a in sorted(t, key=best) if last[a][0] == last[a][1] and ((full[a][0] > full[a][1]) if down else (full[a][0] < full[a][1]))]
+    groups = defaultdict(list)
+    for a in sorted(t, key=best):
+        groups[last[a][0]].append({"logo": logo_uri(a), "name": nm(a), "rec": R(a) + ("*" if a in even else ""), "hit": a in xs})
+    rows = sorted(groups.items(), reverse=True)
+    rep.require(sum(len(v) for _, v in rows) == 32, "nfl: all 32 teams on the chart", "a team is missing")
+    if not rep.ok:
+        raise DataError("NFL form checks failed: " + "; ".join(i["detail"] for i in rep.blocked)[:300])
+    rec, top = (lambda a: f"{nm(a)} ({R(a)})"), max(x[0] for x in last.values())
+    lines = [(f"{len(xs)} NFL teams have a winning record but a losing one in their last {n} games: {', '.join(map(rec, xs))} 🥶" if down else
+              f"{len(xs)} NFL teams have a losing record but a winning one in their last {n} games: {', '.join(map(rec, xs))} 🔥"), ""]
+    other = (hot if down else cold)[:1]
+    for a in other:
+        lines += [f"Meanwhile the {rec(a)} are {Ln(a)} in their last {n}." + (" No team has more wins in that stretch." if last[a][0] == top else ""), ""]
+    today = today or datetime.now(ZoneInfo("America/Los_Angeles")).date()
+    for g in ctx.games:                          # a headline team plays today: say so
+        h, v = g["home_team"], g["away_team"]
+        if g["gameday"] == today.isoformat() and not g["final"] and (h in xs or v in xs):
+            same = f"Both are {Ln(h)} in their last {n}." if Ln(h) == Ln(v) else f"Last {n}: {nm(v)} {Ln(v)}, {nm(h)} {Ln(h)}."
+            lines += [f"🏈 Today: {rec(v)} at {rec(h)}. {same}", ""]
+    later = any(g["final"] and g["week"] > wk for g in ctx.games)
+    lines += ["Who's in trouble, and who turns it around? 👇" if down else "Too late, or dangerous? 👇", "📤 Send this to a fan who needs to see it.", "",
+              f"Rows: wins in each team's last {n} games. Under each logo: season record. Both thru Week {wk}"
+              + (f"; Week {wk + 1} games aren't counted yet." if later else "."),
+              *([f"Not counted: {', '.join(f'{nm(a)} ({Ln(a)}, an even split)' for a in even)}."] if even else []), ST.NFL_DATA]
+    cap = "\n".join(lines) + "\n" + ST.NFL_TAGS
+    C.caption(rep, cap)
+    TR.save(out_dir, "nfl", [(a, nm(a), f"{nm(a)}: {Ln(a)} in their last {n}, {R(a)} on the season (thru Week {wk}).") for a in t], what="recent form")
+    return _post(out_dir, f"{ctx.season}-wk{wk:02d}-st-form", "nfl_form", lambda p: L.ladder(
+        "{hl} Winning Teams\nAre Losing Lately" if down else "{hl} Losing Teams\nAre Winning Lately", str(len(xs)),
+        f"Wins in last {n} games · season records thru Week {wk}", rows, "nflverse, ESPN", p=p, hl_color=RED if down else GREEN, unit="WINS",
+        note="* " + ", ".join(f"{nm(a)} went {Ln(a)}" for a in even) + ": an even split, not counted" if even else ""),
+        cap, rep, hold=7.0)
 
 
 # ------------------------------------------------------------------ the rotation

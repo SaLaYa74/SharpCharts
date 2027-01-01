@@ -472,6 +472,49 @@ def _title(title, highlight, size=104, width=930):
     return fs, escape(title).replace("{hl}", f"<em>{escape(highlight)}</em>").replace("\n", "<br>")
 
 
+def ladder(title, highlight, subtitle, rows, source, p=1.0, hl_color="#DC2626", unit="", per_line=8, note=""):
+    """Every team as a logo, in rows by one simple count (Jan 1: the Pro Bowl version held people 12.8 seconds and reached 16K in a
+    day, while dense boards and scatters were skipped; owner: "Yes, rebuild it").
+    rows: [(count, [dict(logo, name, rec, hit)])], best row first. hit = a headline team: boxed, first in its row, row shaded.
+    A row with more than per_line teams wraps: headline teams on their own line when that fits. note: one small line under the rows,
+    for a team people would expect in the headline."""
+    laid = []
+    for n, teams in rows:
+        hit, rest = [t for t in teams if t["hit"]], [t for t in teams if not t["hit"]]
+        if len(teams) <= per_line:
+            lines = [hit + rest]
+        elif hit and max(len(hit), len(rest)) <= per_line:
+            lines = [hit, rest]
+        else:
+            k = -(-len(teams) // per_line)
+            size = -(-len(teams) // k)
+            lines = [(hit + rest)[i:i + size] for i in range(0, len(teams), size)]
+        laid.append((n, lines, bool(hit)))
+    total = sum(len(lines) for _, lines, _ in laid)
+    w = min(118, 816 // max(len(x) for _, lines, _ in laid for x in lines) - 2)
+    px = min(w - 18, int((940 if note else 980) / total) - 62)
+    css = f"""<style>.ld{{flex:1;display:flex;flex-direction:column;gap:11px;margin-top:22px;min-height:0}}
+.lr{{display:flex;align-items:center;background:#fff;border-radius:20px;box-shadow:0 3px 0 rgba(0,0,0,.06);min-height:0}}
+.lr .n{{width:128px;text-align:center;font-family:"Baloo 2";font-weight:800;font-size:76px;line-height:.85}}
+.lr .u{{font-family:Nunito;font-size:23px;font-weight:800;letter-spacing:1px;color:#6B7280;margin-top:4px}}
+.ll{{display:flex;gap:2px}}.ll .c{{width:{w}px;text-align:center;border-radius:16px;padding:6px 0 5px}}
+.ll .g{{height:{px}px;display:flex;align-items:center;justify-content:center}}.ll .r{{font-weight:800;font-size:27px;line-height:1.15;color:#4B5563}}
+.ll .hit{{outline:5px solid var(--hl);outline-offset:-3px;background:#fff}}.ll .hit .r{{color:var(--hl)}}</style>"""
+    out = []
+    for i, (n, lines, hot) in enumerate(laid):
+        op = max(0.0, min(1.0, (p - i / len(laid) * .65) / .35))
+        body = "".join('<div class="ll">' + "".join(
+            f'<div class="c{" hit" if t["hit"] else ""}"><div class="g">{_logo(t["logo"], t["name"], px, 100)}</div>'
+            f'<div class="r">{escape(t["rec"])}</div></div>' for t in line) + "</div>" for line in lines)
+        u = f'<div class="u">{escape(unit if n != 1 else unit.rstrip("S"))}</div>' if unit else ""
+        out.append(f'<div class="lr" style="flex:{len(lines)};{"background:#FEF3C7;" if hot else ""}"><div class="n" style="color:{hl_color if hot else "#1F2937"}">{n}{u}</div>'
+                   f'<div style="display:flex;flex-direction:column;gap:6px;opacity:{op:.2f}">{body}</div></div>')
+    fs, t = _title(title, highlight, size=96)
+    foot = f'<div style="text-align:center;font-size:26px;font-weight:800;color:#4B5563;margin-top:14px">{escape(note)}</div>' if note else ""
+    return _page(f'''{css}<div style="--hl:{hl_color};display:flex;flex-direction:column;flex:1;min-height:0"><div class="t" style="font-size:{fs}px">{t}</div>
+<div class="s" style="color:#1F2937">{escape(subtitle)}</div><div class="ld">{"".join(out)}</div>{foot}</div>''', True, source)
+
+
 def h2h(title, highlight, subtitle, left, right, rows, tally, source, tall=True, p=1.0, hl_color="#16A34A",
         tally_bg="#1F2937"):
     """Head-to-head card. left/right: dict(logo, name, sub, tag, tag_bg, tag_fg).

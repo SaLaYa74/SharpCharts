@@ -1,0 +1,77 @@
+{
+ "league": "cfb",
+ "what": "total offense and defense ranks",
+ "teams": [
+  {
+   "label": "Georgia",
+   "names": [
+    "bulldogs",
+    "dawgs",
+    "georgia",
+    "georgia bulldogs",
+    "go dawgs",
+    "uga"
+   ],
+   "line": "1-seed Georgia: 12th in total offense, 2nd in total defense (of 138 FBS teams)."
+  },
+  {
+   "label": "Utah",
+   "names": [
+    "utah",
+    "utah utes",
+    "utes"
+   ],
+   "line": "2-seed Utah: 9th in total offense, 42nd in total defense (of 138 FBS teams)."
+  },
+  {
+   "label": "Notre Dame",
+   "names": [
+    "fighting irish",
+    "irish",
+    "notre dame",
+    "notre dame fighting irish"
+   ],
+   "line": "3-seed Notre Dame: 14th in total offense, 1st in total defense (of 138 FBS teams)."
+  },
+  {
+   "label": "Wake Forest",
+   "names": [
+    "deacs",
+    "demon deacons",
+    "wake",
+    "wake forest",
+    "wake forest demon deacons"
+   ],
+   "line": "4-seed Wake Forest: 5th in total offense, 23rd in total defense (of 138 FBS teams)."
+  },
+  {
+   "label": "Texas",
+   "names": [
+    "hook 'em",
+    "hook em",
+    "longhorns",
+    "texas",
+    "texas longhorns"
+   ],
+   "line": "5-seed Texas: 92nd in total offense, 19th in total defense (of 138 FBS teams)."
+  },
+  {
+   "label": "BYU",
+   "names": [
+    "byu",
+    "byu cougars",
+    "cougars"
+   ],
+   "line": "8-seed BYU: 51st in total offense, 22nd in total defense (of 138 FBS teams)."
+  },
+  {
+   "label": "Iowa",
+   "names": [
+    "hawkeyes",
+    "iowa",
+    "iowa hawkeyes"
+   ],
+   "line": "11-seed Iowa: 76th in total offense, 13th in total defense (of 138 FBS teams)."
+  }
+ ]
+}

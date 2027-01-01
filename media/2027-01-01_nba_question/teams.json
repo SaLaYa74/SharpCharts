@@ -1,0 +1,281 @@
+{
+ "league": "nba",
+ "what": "recent form",
+ "teams": [
+  {
+   "label": "Pistons",
+   "names": [
+    "detroit",
+    "detroit pistons",
+    "pistons"
+   ],
+   "line": "Pistons: -0.5 a game in the last 10, +5.5 before that (5-5 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Celtics",
+   "names": [
+    "boston",
+    "boston celtics",
+    "celtics"
+   ],
+   "line": "Celtics: +15.6 a game in the last 10, +8.3 before that (10-0 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Knicks",
+   "names": [
+    "knicks",
+    "new york",
+    "new york knicks"
+   ],
+   "line": "Knicks: -3.0 a game in the last 10, +3.3 before that (4-6 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "76ers",
+   "names": [
+    "76ers",
+    "philadelphia",
+    "philadelphia 76ers",
+    "sixers"
+   ],
+   "line": "76ers: -4.1 a game in the last 10, +1.6 before that (4-6 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Spurs",
+   "names": [
+    "san antonio",
+    "san antonio spurs",
+    "spurs"
+   ],
+   "line": "Spurs: +12.4 a game in the last 10, +10.5 before that (9-1 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Thunder",
+   "names": [
+    "okc",
+    "oklahoma city",
+    "oklahoma city thunder",
+    "thunder"
+   ],
+   "line": "Thunder: +5.6 a game in the last 10, +2.4 before that (8-2 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Magic",
+   "names": [
+    "magic",
+    "orlando",
+    "orlando magic"
+   ],
+   "line": "Magic: +6.1 a game in the last 10, -0.8 before that (6-4 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Hawks",
+   "names": [
+    "atlanta",
+    "atlanta hawks",
+    "hawks"
+   ],
+   "line": "Hawks: -0.1 a game in the last 10, +2.6 before that (6-4 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Wizards",
+   "names": [
+    "washington",
+    "washington wizards",
+    "wizards"
+   ],
+   "line": "Wizards: -7.0 a game in the last 10, -6.0 before that (3-7 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Bucks",
+   "names": [
+    "bucks",
+    "milwaukee",
+    "milwaukee bucks"
+   ],
+   "line": "Bucks: -15.3 a game in the last 10, -9.6 before that (0-10 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Heat",
+   "names": [
+    "heat",
+    "miami",
+    "miami heat"
+   ],
+   "line": "Heat: -7.9 a game in the last 10, +2.4 before that (4-6 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Wolves",
+   "names": [
+    "minnesota",
+    "minnesota timberwolves",
+    "timberwolves",
+    "wolves"
+   ],
+   "line": "Wolves: -0.5 a game in the last 10, +8.8 before that (4-6 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Nets",
+   "names": [
+    "brooklyn",
+    "brooklyn nets",
+    "nets"
+   ],
+   "line": "Nets: +1.2 a game in the last 10, -5.8 before that (5-5 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Hornets",
+   "names": [
+    "charlotte",
+    "charlotte hornets",
+    "hornets"
+   ],
+   "line": "Hornets: +7.2 a game in the last 10, -7.5 before that (8-2 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Raptors",
+   "names": [
+    "raptors",
+    "toronto",
+    "toronto raptors"
+   ],
+   "line": "Raptors: -5.3 a game in the last 10, +1.6 before that (4-6 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Bulls",
+   "names": [
+    "bulls",
+    "chicago",
+    "chicago bulls"
+   ],
+   "line": "Bulls: +2.3 a game in the last 10, -6.0 before that (4-6 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Grizzlies",
+   "names": [
+    "grizzlies",
+    "memphis",
+    "memphis grizzlies"
+   ],
+   "line": "Grizzlies: +5.0 a game in the last 10, +6.3 before that (6-4 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Jazz",
+   "names": [
+    "jazz",
+    "utah",
+    "utah jazz"
+   ],
+   "line": "Jazz: -6.1 a game in the last 10, -5.3 before that (3-7 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Pelicans",
+   "names": [
+    "new orleans",
+    "new orleans pelicans",
+    "pelicans"
+   ],
+   "line": "Pelicans: -9.4 a game in the last 10, -5.6 before that (0-10 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Pacers",
+   "names": [
+    "indiana",
+    "indiana pacers",
+    "pacers"
+   ],
+   "line": "Pacers: +2.3 a game in the last 10, -1.4 before that (6-4 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Rockets",
+   "names": [
+    "houston",
+    "houston rockets",
+    "rockets"
+   ],
+   "line": "Rockets: +2.7 a game in the last 10, +9.3 before that (4-6 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Mavericks",
+   "names": [
+    "dallas",
+    "dallas mavericks",
+    "mavericks"
+   ],
+   "line": "Mavericks: +10.6 a game in the last 10, -0.5 before that (8-2 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Lakers",
+   "names": [
+    "lakers",
+    "lal",
+    "los angeles",
+    "los angeles lakers"
+   ],
+   "line": "Lakers: +2.6 a game in the last 10, +5.4 before that (8-2 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Warriors",
+   "names": [
+    "dubs",
+    "golden state",
+    "golden state warriors",
+    "warriors"
+   ],
+   "line": "Warriors: -4.1 a game in the last 10, +0.7 before that (3-7 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Blazers",
+   "names": [
+    "blazers",
+    "portland",
+    "portland trail blazers",
+    "trail blazers"
+   ],
+   "line": "Blazers: -5.4 a game in the last 10, +5.5 before that (3-7 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Suns",
+   "names": [
+    "phoenix",
+    "phoenix suns",
+    "suns"
+   ],
+   "line": "Suns: +4.2 a game in the last 10, -2.9 before that (8-2 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Clippers",
+   "names": [
+    "clippers",
+    "la clippers"
+   ],
+   "line": "Clippers: -11.8 a game in the last 10, -6.0 before that (1-9 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Kings",
+   "names": [
+    "kings",
+    "sacramento",
+    "sacramento kings"
+   ],
+   "line": "Kings: -13.2 a game in the last 10, -13.0 before that (2-8 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Cavaliers",
+   "names": [
+    "cavaliers",
+    "cleveland",
+    "cleveland cavaliers"
+   ],
+   "line": "Cavaliers: +3.6 a game in the last 10, -2.8 before that (6-4 in the last 10, thru Dec\u00a031)."
+  },
+  {
+   "label": "Nuggets",
+   "names": [
+    "denver",
+    "denver nuggets",
+    "nuggets"
+   ],
+   "line": "Nuggets: +9.6 a game in the last 10, -1.5 before that (7-3 in the last 10, thru Dec\u00a031)."
+  }
+ ]
+}

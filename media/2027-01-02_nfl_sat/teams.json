@@ -1,0 +1,324 @@
+{
+ "league": "nfl",
+ "what": "recent form",
+ "teams": [
+  {
+   "label": "Seahawks",
+   "names": [
+    "hawks",
+    "seahawks",
+    "seattle",
+    "seattle seahawks"
+   ],
+   "line": "Seahawks: 4-1 in their last 5, 10-5 on the season (thru Week 16)."
+  },
+  {
+   "label": "Patriots",
+   "names": [
+    "new england",
+    "new england patriots",
+    "patriots",
+    "pats"
+   ],
+   "line": "Patriots: 3-2 in their last 5, 8-7 on the season (thru Week 16)."
+  },
+  {
+   "label": "Rams",
+   "names": [
+    "los angeles rams",
+    "rams"
+   ],
+   "line": "Rams: 2-3 in their last 5, 8-7 on the season (thru Week 16)."
+  },
+  {
+   "label": "49ers",
+   "names": [
+    "49ers",
+    "niners",
+    "san francisco",
+    "san francisco 49ers"
+   ],
+   "line": "49ers: 4-1 in their last 5, 13-2 on the season (thru Week 16)."
+  },
+  {
+   "label": "Panthers",
+   "names": [
+    "carolina",
+    "carolina panthers",
+    "panthers"
+   ],
+   "line": "Panthers: 4-1 in their last 5, 9-6 on the season (thru Week 16)."
+  },
+  {
+   "label": "Bears",
+   "names": [
+    "bear down",
+    "bears",
+    "chicago",
+    "chicago bears",
+    "da bears"
+   ],
+   "line": "Bears: 4-1 in their last 5, 12-3 on the season (thru Week 16)."
+  },
+  {
+   "label": "Bengals",
+   "names": [
+    "bengals",
+    "cincinnati",
+    "cincinnati bengals",
+    "who dey"
+   ],
+   "line": "Bengals: 3-2 in their last 5, 10-5 on the season (thru Week 16)."
+  },
+  {
+   "label": "Buccaneers",
+   "names": [
+    "buccaneers",
+    "bucs",
+    "tampa bay",
+    "tampa bay buccaneers"
+   ],
+   "line": "Buccaneers: 3-2 in their last 5, 6-9 on the season (thru Week 16)."
+  },
+  {
+   "label": "Lions",
+   "names": [
+    "detroit",
+    "detroit lions",
+    "lions"
+   ],
+   "line": "Lions: 4-1 in their last 5, 12-3 on the season (thru Week 16)."
+  },
+  {
+   "label": "Saints",
+   "names": [
+    "new orleans",
+    "new orleans saints",
+    "saints",
+    "who dat"
+   ],
+   "line": "Saints: 2-3 in their last 5, 5-10 on the season (thru Week 16)."
+  },
+  {
+   "label": "Texans",
+   "names": [
+    "houston",
+    "houston texans",
+    "texans"
+   ],
+   "line": "Texans: 2-3 in their last 5, 6-9 on the season (thru Week 16)."
+  },
+  {
+   "label": "Bills",
+   "names": [
+    "bills",
+    "bills mafia",
+    "buffalo",
+    "buffalo bills"
+   ],
+   "line": "Bills: 4-1 in their last 5, 13-2 on the season (thru Week 16)."
+  },
+  {
+   "label": "Colts",
+   "names": [
+    "colts",
+    "indianapolis",
+    "indianapolis colts"
+   ],
+   "line": "Colts: 1-4 in their last 5, 4-11 on the season (thru Week 16)."
+  },
+  {
+   "label": "Ravens",
+   "names": [
+    "baltimore",
+    "baltimore ravens",
+    "ravens"
+   ],
+   "line": "Ravens: 1-3-1 in their last 5, 5-9-1 on the season (thru Week 16)."
+  },
+  {
+   "label": "Jaguars",
+   "names": [
+    "duval",
+    "jacksonville",
+    "jacksonville jaguars",
+    "jags",
+    "jaguars"
+   ],
+   "line": "Jaguars: 4-1 in their last 5, 11-4 on the season (thru Week 16)."
+  },
+  {
+   "label": "Browns",
+   "names": [
+    "browns",
+    "cleveland",
+    "cleveland browns"
+   ],
+   "line": "Browns: 2-3 in their last 5, 8-7 on the season (thru Week 16)."
+  },
+  {
+   "label": "Steelers",
+   "names": [
+    "pittsburgh",
+    "pittsburgh steelers",
+    "steelers",
+    "stillers"
+   ],
+   "line": "Steelers: 2-2-1 in their last 5, 8-6-1 on the season (thru Week 16)."
+  },
+  {
+   "label": "Falcons",
+   "names": [
+    "atlanta",
+    "atlanta falcons",
+    "falcons"
+   ],
+   "line": "Falcons: 1-4 in their last 5, 4-11 on the season (thru Week 16)."
+  },
+  {
+   "label": "Titans",
+   "names": [
+    "tennessee",
+    "tennessee titans",
+    "titans"
+   ],
+   "line": "Titans: 2-3 in their last 5, 3-12 on the season (thru Week 16)."
+  },
+  {
+   "label": "Jets",
+   "names": [
+    "gang green",
+    "jets",
+    "new york jets",
+    "nyj"
+   ],
+   "line": "Jets: 4-1 in their last 5, 6-9 on the season (thru Week 16)."
+  },
+  {
+   "label": "Chargers",
+   "names": [
+    "bolt up",
+    "bolts",
+    "chargers",
+    "los angeles chargers"
+   ],
+   "line": "Chargers: 2-3 in their last 5, 3-12 on the season (thru Week 16)."
+  },
+  {
+   "label": "Cardinals",
+   "names": [
+    "arizona",
+    "arizona cardinals",
+    "cardinals",
+    "cards"
+   ],
+   "line": "Cardinals: 1-4 in their last 5, 4-11 on the season (thru Week 16)."
+  },
+  {
+   "label": "Raiders",
+   "names": [
+    "las vegas",
+    "las vegas raiders",
+    "raider nation",
+    "raiders"
+   ],
+   "line": "Raiders: 2-3 in their last 5, 6-9 on the season (thru Week 16)."
+  },
+  {
+   "label": "Dolphins",
+   "names": [
+    "dolphins",
+    "fins up",
+    "miami",
+    "miami dolphins",
+    "phins"
+   ],
+   "line": "Dolphins: 0-5 in their last 5, 1-14 on the season (thru Week 16)."
+  },
+  {
+   "label": "Vikings",
+   "names": [
+    "minnesota",
+    "minnesota vikings",
+    "skol",
+    "vikes",
+    "vikings"
+   ],
+   "line": "Vikings: 3-2 in their last 5, 10-5 on the season (thru Week 16)."
+  },
+  {
+   "label": "Packers",
+   "names": [
+    "go pack",
+    "go pack go",
+    "green bay",
+    "green bay packers",
+    "packers"
+   ],
+   "line": "Packers: 2-3 in their last 5, 8-7 on the season (thru Week 16)."
+  },
+  {
+   "label": "Eagles",
+   "names": [
+    "eagles",
+    "fly eagles fly",
+    "go birds",
+    "philadelphia",
+    "philadelphia eagles"
+   ],
+   "line": "Eagles: 1-4 in their last 5, 4-11 on the season (thru Week 16)."
+  },
+  {
+   "label": "Commanders",
+   "names": [
+    "commanders",
+    "httc",
+    "washington",
+    "washington commanders"
+   ],
+   "line": "Commanders: 3-2 in their last 5, 7-7-1 on the season (thru Week 16)."
+  },
+  {
+   "label": "Giants",
+   "names": [
+    "big blue",
+    "g men",
+    "giants",
+    "gmen",
+    "new york giants",
+    "nyg"
+   ],
+   "line": "Giants: 2-3 in their last 5, 8-6-1 on the season (thru Week 16)."
+  },
+  {
+   "label": "Cowboys",
+   "names": [
+    "cowboys",
+    "dallas",
+    "dallas cowboys",
+    "dem boys",
+    "dem boyz"
+   ],
+   "line": "Cowboys: 1-4 in their last 5, 5-10 on the season (thru Week 16)."
+  },
+  {
+   "label": "Chiefs",
+   "names": [
+    "chiefs",
+    "chiefs kingdom",
+    "kansas city",
+    "kansas city chiefs"
+   ],
+   "line": "Chiefs: 2-3 in their last 5, 10-5 on the season (thru Week 16)."
+  },
+  {
+   "label": "Broncos",
+   "names": [
+    "broncos",
+    "denver",
+    "denver broncos"
+   ],
+   "line": "Broncos: 3-2 in their last 5, 11-4 on the season (thru Week 16)."
+  }
+ ]
+}

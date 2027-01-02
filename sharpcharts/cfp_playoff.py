@@ -67,11 +67,19 @@ def _season(day):
 _EV = {}
 
 
-def _events(day):
+def _listed(day):
     k = day.strftime("%Y%m%d")
     if k not in _EV:
         _EV[k] = json.loads(_get(SCORE.format(k))).get("events", [])
     return _EV[k]
+
+
+def _events(day):
+    """Games played on this day (Eastern). Jan 2, 2027: ESPN keeps a postponed game on its original day's page (the Rose
+    Bowl, rained out Jan 1, had Jan 2's date but was only listed under Jan 1), so go by each game's own date."""
+    out = {e["id"]: e for d in (day - timedelta(days=2), day - timedelta(days=1), day) for e in _listed(d)
+           if X.et_day(e["date"]) == day}
+    return list(out.values())
 
 
 def _notes(e):
@@ -380,7 +388,7 @@ def sel_bracket(out_dir):
 
 def _round(e):
     n = _notes(e)
-    m = re.search(r"College Football Playoff (.*?)(?: Presented by.*| Game)?$", n)
+    m = re.search(r"College Football Playoff (.*?)(?: Game)?(?: Pres(?:ented|\.) by.*)?$", n)
     r = (m.group(1) if m else "Playoff").strip()
     return re.sub(r"^(Quarterfinal|Semifinal) at the ", r"\1, ", r)
 
